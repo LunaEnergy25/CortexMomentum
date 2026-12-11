@@ -107,6 +107,29 @@ export function applyHubSectors(selected: string[]): void {
     g.querySelectorAll<HTMLElement>("[data-count]").forEach((c) => (c.textContent = String(shown)));
   });
   mergeShared(selected);
+  applyNextUp(selected);
+}
+
+/* Next up strip: per seat, several candidate gates are rendered. With project
+   types chosen, show the earliest candidate tied to one of them; otherwise (or
+   if none is) the default one. */
+export function applyNextUp(selected: string[]): void {
+  const root = document.getElementById("baaja-root");
+  if (!root) return;
+  const bySeat = new Map<string, HTMLElement[]>();
+  root.querySelectorAll<HTMLElement>("[data-nextup-variant]").forEach((el) => {
+    const k = el.dataset.nextupSeat ?? "";
+    bySeat.set(k, [...(bySeat.get(k) ?? []), el]);
+  });
+  bySeat.forEach((variants) => {
+    const hit = selected.length
+      ? variants.find((v) => (v.dataset.gateSectors || "").split(" ").some((s) => s && selected.includes(s)))
+      : undefined;
+    const pick = hit ?? variants.find((v) => v.dataset.nextupDefault === "1") ?? variants[0];
+    variants.forEach((v) => {
+      v.hidden = v !== pick;
+    });
+  });
 }
 
 /* Carry links: data-carry="/path" (optional data-open="P004") get the current

@@ -3,7 +3,7 @@ import provisionsJson from "@/content/baaja/provisions.json";
 import quotesJson from "@/content/baaja/quotes.json";
 import type { Gate, NotDecided, Provision, Seat, Sector, SectorRead, Source, TextVersion } from "./baajaShared";
 
-import { LAW_LINE_DEFAULT } from "./baajaShared";
+import { LAW_LINE_DEFAULT, asLine } from "./baajaShared";
 
 export * from "./baajaShared";
 
@@ -23,6 +23,7 @@ interface Tracker {
   sectors: Sector[];
   sectorReads?: Record<string, SectorRead>;
   seatNotes?: Record<string, { text: string; label?: string; ledger?: string[] }[]>;
+  priorOrders?: { text: string; section?: string; ledger?: string[] }[];
 }
 
 export const tracker = trackerJson as unknown as Tracker;
@@ -174,4 +175,29 @@ export function seatNotesFor(seat: string): { label: string; text: string }[] {
       label: typeof x.label === "string" && x.label.trim() !== "" ? x.label : "No dated gate",
       text: x.text as string,
     }));
+}
+
+/* Project types a gate is tied to: a gate id cited by that type's own read
+   (its lines or its next date). The general read ("all") does not count. */
+const GATE_ID = /^G\d{3}$/;
+const gateSectorMap: Record<string, string[]> = {};
+for (const [sector, r] of Object.entries(tracker.sectorReads ?? {})) {
+  if (sector === "all") continue;
+  const lines = [...(r.lines ?? []).map(asLine), ...(r.nextDate ? [asLine(r.nextDate)] : [])];
+  for (const l of lines) {
+    for (const id of l.ledger ?? []) {
+      if (GATE_ID.test(id) && !(gateSectorMap[id] ??= []).includes(sector)) gateSectorMap[id].push(sector);
+    }
+  }
+}
+export function gateSectors(gateId: string): string[] {
+  return gateSectorMap[gateId] ?? [];
+}
+
+export function priorOrdersList(): { text: string; section: string; ledger: string[] }[] {
+  const n = tracker.priorOrders;
+  if (!Array.isArray(n)) return [];
+  return n
+    .filter((x) => typeof x?.text === "string" && x.text.trim() !== "")
+    .map((x) => ({ text: x.text, section: typeof x.section === "string" ? x.section : "", ledger: Array.isArray(x.ledger) ? x.ledger : [] }));
 }

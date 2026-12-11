@@ -7,6 +7,8 @@ import {
   calHref,
   formatDate,
   gatesFor,
+  gateSectors,
+  priorOrdersList,
   hasAnyReopens,
   hideUnlessSeat,
   nextGates,
@@ -111,15 +113,34 @@ function shortTitle(title: string): string {
 
 function NextUpView({ seat }: { seat: string }) {
   const future = gatesFor(seat).filter((g) => g.date >= tracker.meta.asOf);
-  // The next future gate with at least one seat sentence (this seat's, or any seat's when none is chosen).
+  // Candidates: gates with a seat sentence (this seat's, or any seat's when none is chosen).
   const hasLine = (g: Gate) => (seat ? reopensFor(g, seat).length > 0 : seats.some((s) => reopensFor(g, s.id).length > 0));
-  const g = future.find(hasLine) || future[0];
-  if (!g) return null;
+  const withLine = future.filter(hasLine);
+  const first = withLine[0] || future[0];
+  if (!first) return null;
+  // The default, plus each later candidate tied to a project type (picked when that type is chosen).
+  const variants = [first, ...withLine.filter((g) => g !== first && gateSectors(g.id).length > 0)];
   const cls = seat ? showOnlySeat(seat) : "group-data-[seat]/baaja:hidden";
+  return (
+    <div className={cls}>
+      {variants.map((g, i) => (
+        <NextUpGate key={g.id} g={g} seat={seat} future={future} isDefault={i === 0} />
+      ))}
+    </div>
+  );
+}
+
+function NextUpGate({ g, seat, future, isDefault }: { g: Gate; seat: string; future: Gate[]; isDefault: boolean }) {
   const line = seat ? reopensFor(g, seat)[0] : undefined;
   const earlier = future.find((x) => x.date < g.date);
   return (
-    <div className={cls}>
+    <div
+      data-nextup-variant
+      data-nextup-seat={seat}
+      data-nextup-default={isDefault ? "1" : "0"}
+      data-gate-sectors={gateSectors(g.id).join(" ")}
+      hidden={!isDefault}
+    >
       <div className="md:flex md:flex-wrap md:items-start md:justify-between md:gap-x-6">
         <div className="min-w-0 md:flex-1">
           <p className="text-sm font-semibold text-cyan-300">
@@ -233,15 +254,15 @@ export default function BaajaPage() {
           <section className={`${section} !mt-5 !pt-4 !border-t-0 flex flex-col`} aria-labelledby="read" data-section="our_read">
             <h2 id="read" className={`${h2} [order:-3] !mb-2`}>What happens next under BAAJA: our read</h2>
             <p className="text-xs text-slate-400 mb-4 [order:-3]">This describes what the enacted text provides. It is not legal advice.</p>
-            <p data-read-hint className="text-slate-400 mb-4 group-data-[seat]/baaja:hidden">
-              Choose a seat or a project type to see our read of it.
-            </p>
             {reads.all && (
               <div data-read-all>
-                <h3 className={h3}>Every project</h3>
+                <h3 className={h3}>For every project</h3>
                 <SectorRead id="all" />
               </div>
             )}
+            <p data-read-hint className="text-slate-400 text-sm mb-4 group-data-[seat]/baaja:hidden">
+              Choose a seat or a project type above for the dates that reopen decisions for you.
+            </p>
             <div data-shared hidden>
               <h3 className={h3} data-shared-head></h3>
               <ul data-shared-list className="list-disc pl-6 space-y-2 text-slate-300 leading-relaxed mb-4"></ul>
@@ -400,6 +421,19 @@ export default function BaajaPage() {
               <li key={t.id}>{t.text}</li>
             ))}
           </ul>
+          {priorOrdersList().length > 0 && (
+            <>
+              <h3 className={`${h3} mt-8`}>Earlier FERC orders, and projects already in a queue</h3>
+              <ul className="space-y-3 text-slate-300 leading-relaxed list-disc pl-6">
+                {priorOrdersList().map((o, i) => (
+                  <li key={i} data-cite={citeKey(o.ledger)}>
+                    {o.section && <span className="text-slate-400 text-sm">{o.section}: </span>}
+                    {o.text}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </section>
 
         <section className={section} aria-labelledby="talk">
