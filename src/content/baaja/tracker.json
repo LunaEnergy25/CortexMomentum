@@ -1446,5 +1446,55 @@
         ]
       }
     ]
-  }
+  },
+  "priorOrders": [
+    {
+      "text": "The text provides that a Commission order or rulemaking on transmission planning that is effective on enactment, including orders published in the Federal Register on April 28, 2025, December 6, 2024, and June 11, 2024, constitutes compliance with the regional transmission planning and cost allocation requirements of the new planning section and relieves the Commission of the requirements under its subsection (c)(1).",
+      "ledger": [
+        "Q001",
+        "P067",
+        "R001"
+      ],
+      "section": "Sec. 2103 (FPA 225(h))"
+    },
+    {
+      "text": "The text provides that nothing in the consolidated planning section prevents the Commission from finding that the current generator interconnection and regional transmission planning processes are compliant with the rule it issues, or that a Transmission Organization achieves the section's objectives through comparable processes.",
+      "ledger": [
+        "Q002",
+        "P071",
+        "R002"
+      ],
+      "section": "Sec. 2106 (FPA 228(d))"
+    },
+    {
+      "text": "The text provides that its data center ratepayer provisions apply to a computational load site that interconnects on or after enactment, and that an arrangement to serve such a site approved by a State before enactment remains in effect, which a State may revise where State law permits to match those provisions.",
+      "ledger": [
+        "Q003",
+        "P073",
+        "R003"
+      ],
+      "section": "Sec. 2107(b) (FPA 229(f))"
+    },
+    {
+      "text": "We found no provision in the enacted text on how interconnection requests already in a queue are treated: our search of the enrolled text on December 11, 2026 found no transition, grandfathering or pending-request wording in Secs. 2101 to 2118, and its only queue wording is the Sec. 2110 rulemaking on queue management practices. This is our search result, not a legal conclusion.",
+      "ledger": [
+        "Q004",
+        "P071",
+        "P078",
+        "R004"
+      ],
+      "section": "Secs. 2101 to 2118"
+    },
+    {
+      "text": "We found no provision in the enacted text that names FERC Order No. 1920, 2023 or 2222: our search of the enrolled text on December 11, 2026 found \"Order No\" only in Secs. 2103 and 2104, naming Order No. 1000. This is our search result, not a legal conclusion.",
+      "ledger": [
+        "Q005",
+        "P067",
+        "P071",
+        "P074",
+        "R005"
+      ],
+      "section": "Secs. 2101 to 2118"
+    }
+  ]
 }
