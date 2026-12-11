@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { SECTORS } from "@/lib/sectors";
+import { ALERT_ONLY_KEY, SECTORS, SEAT_BRIEFS } from "@/lib/sectors";
 
 /* One-page read requests. Inserts into Supabase public.site_read_requests with
    the public anon key: that role may only INSERT into this table (no SELECT, no
@@ -19,6 +19,10 @@ const LIMITS = {
   utm_content: 120,
 } as const;
 type Field = keyof typeof LIMITS;
+
+/* `source` is chosen here, not trusted: known form sources only. */
+const SOURCES = new Set(["hub", "read-page", "home", "baaja", "baaja-alert", "baaja-brief-alert"]);
+const SOURCE_PATTERN = /^(snapshot|thread)-[a-z0-9-]{1,60}$/;
 
 const CONTACT = /^[^@\s]+@[^@\s]+\.[^@\s]+$|^(https?:\/\/)?([a-z]{2,3}\.)?linkedin\.com\//i;
 
@@ -55,8 +59,23 @@ export async function POST(req: Request) {
     (Object.keys(LIMITS) as Field[]).map((f) => [f, clean(data[f], LIMITS[f]) || null]),
   ) as Record<Field, string | null>;
 
-  if (!row.sector || !SECTORS.includes(row.sector) || !row.contact || !CONTACT.test(row.contact)) {
+  const sectorOk = !!row.sector && (SECTORS.includes(row.sector) ||
+      SEAT_BRIEFS.some((s) => s.key === row.sector) ||
+      // Project-type-only alert signups: accepted for alert-only submissions.
+      (row.sector === ALERT_ONLY_KEY && row.source === "baaja-alert"));
+  const sourceOk = !!row.source && (SOURCES.has(row.source) || SOURCE_PATTERN.test(row.source));
+  if (!sourceOk || !sectorOk || !row.contact || !CONTACT.test(row.contact)) {
     return NextResponse.json({ ok: false, error: "invalid_fields" }, { status: 400 });
+  }
+
+  // Date alerts go by email: a LinkedIn URL is accepted only for a brief-only request.
+  if ((row.source === "baaja-alert" || row.source === "baaja-brief-alert") && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(row.contact)) {
+    return NextResponse.json({ ok: false, error: "invalid_fields" }, { status: 400 });
+  }
+
+  // Non-production submissions are marked so they stay out of real counts.
+  if (row.source && process.env.VERCEL_ENV !== "production") {
+    row.source = (row.source + "-preview").slice(0, LIMITS.source);
   }
 
   let res: Response;

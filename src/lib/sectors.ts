@@ -15,3 +15,15 @@ export const SECTORS = [
   "Gas turbines, grid equipment and firm capacity",
   "Deep-tech or other",
 ];
+
+// Seat briefs for the BAAJA page (/interconnect/baaja). Kept apart from SECTORS so
+// existing forms are unchanged; the API accepts these keys as well.
+/* Option on the BAAJA form for readers with no seat: date alerts only, no brief. */
+export const ALERT_ONLY_KEY = "projects";
+
+export const SEAT_BRIEFS = [
+  { key: "utility", label: "Utility teams", pdf: "/reads/baaja-utility.pdf" },
+  { key: "developer", label: "Developers", pdf: "/reads/baaja-development.pdf" },
+  { key: "datacenter", label: "Data-center teams", pdf: "/reads/baaja-data-center.pdf" },
+  { key: "vendor", label: "Storage and grid-tech vendors", pdf: "/reads/baaja-grid-tech.pdf" },
+] as const;

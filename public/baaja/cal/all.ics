@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cortex Momentum//BAAJA dated gates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BAAJA dated gates (all seats)
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:G001-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[Statutory target\, about] EIA revises its utility survey (Form 861
+ ) to report data-center sites separately
+DESCRIPTION:Basis: 90 days before the first April 1 after enactment (comput
+ ed: April 1\, 2027 minus 90 days). Counted from enactment on December 3\, 
+ 2026. The agency may act earlier or later\, or miss this date. Not an agen
+ cy commitment. Not legal advice. Source: Sec. 2113-2116. Status as of 2026
+ -12-10: upcoming. https://www.cortexmomentum.com/interconnect/baaja?utm_so
+ urce=calendar#G001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G002-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:[Statutory target\, about] Agencies list their categorical exclusio
+ ns with CEQ
+DESCRIPTION:Basis: enactment + 30 days. Counted from enactment on December 
+ 3\, 2026. The agency may act earlier or later\, or miss this date. Not an 
+ agency commitment. Not legal advice. Source: Sec. 1108. Status as of 2026-
+ 12-10: upcoming. https://www.cortexmomentum.com/interconnect/baaja?utm_sou
+ rce=calendar#G002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G003-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:[Statutory target\, about] FERC revises data-center transmission pr
+ icing policy and issues a proposed rule
+DESCRIPTION:Basis: enactment + 90 days. Counted from enactment on December 
+ 3\, 2026. The agency may act earlier or later\, or miss this date. Not an 
+ agency commitment. Not legal advice. Source: Sec. 2107(a). Status as of 20
+ 26-12-10: upcoming. https://www.cortexmomentum.com/interconnect/baaja?utm_
+ source=calendar#G003
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G004-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:[Statutory target\, about] Agency review procedure updates\, federa
+ l-land categorical exclusions\, FERC regional and interregional planning r
+ ule\, RTO behind-the-meter filings\, DOE data-center community program\; f
+ irst disparate-treatment claims for projects with no environmental review
+DESCRIPTION:Basis: enactment + 180 days. Counted from enactment on December
+  3\, 2026. The agency may act earlier or later\, or miss this date. Not an
+  agency commitment. Not legal advice. Source: Sec. 1103\; Sec. 2213(c)\,(e
+ )\; Sec. 2214\; Sec. 1402\; Sec. 2103 (FPA 225)\; Sec. 2108 (FPA 3\, 230)\
+ ; Sec. 2117. Status as of 2026-12-10: upcoming. https://www.cortexmomentum
+ .com/interconnect/baaja?utm_source=calendar#G004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G005-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:[Statutory target\, about] Disparate-treatment claims open for proj
+ ects needing an environmental assessment or impact statement
+DESCRIPTION:Basis: enactment + 280 days. Counted from enactment on December
+  3\, 2026. The agency may act earlier or later\, or miss this date. Not an
+  agency commitment. Not legal advice. Source: Sec. 1402. Status as of 2026
+ -12-10: upcoming. https://www.cortexmomentum.com/interconnect/baaja?utm_so
+ urce=calendar#G005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G006-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:[Statutory target\, about] FERC rules on state referral of local tr
+ ansmission planning\, grid-enhancing technologies and grid data\; intercon
+ nection-queue rulemaking starts\; pilot of a shared federal permitting dat
+ a system
+DESCRIPTION:Basis: enactment + 1 year. Counted from enactment on December 3
+ \, 2026. The agency may act earlier or later\, or miss this date. Not an a
+ gency commitment. Not legal advice. Source: Sec. 2104 (FPA 226)\; Sec. 210
+ 9 (FPA 232)\; Sec. 2111 (FPA 233)\; Sec. 2110\; Sec. 1121. Status as of 20
+ 26-12-10: upcoming. https://www.cortexmomentum.com/interconnect/baaja?utm_
+ source=calendar#G006
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G007-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:[Statutory date] Deadline for state rules on extra water-quality ce
+ rtification materials
+DESCRIPTION:Basis: fixed date in the statute. Fixed date set in the statute
+  (enactment was December 3\, 2026). The agency may act earlier or later\, 
+ or miss this date. Not an agency commitment. Not legal advice. Source: Sec
+ . 1202. Status as of 2026-12-10: upcoming. https://www.cortexmomentum.com/
+ interconnect/baaja?utm_source=calendar#G007
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G008-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:[Statutory target\, about] FERC consolidated interconnection and pl
+ anning rule due\; the text deems RTO rules that keep qualifying behind-the
+ -meter units out of markets not just and reasonable
+DESCRIPTION:Basis: enactment + 18 months. Counted from enactment on Decembe
+ r 3\, 2026. The agency may act earlier or later\, or miss this date. Not a
+ n agency commitment. Not legal advice. Source: Sec. 2106 (FPA 228)\; Sec. 
+ 2108 (FPA 3\, 230). Status as of 2026-12-10: upcoming. https://www.cortexm
+ omentum.com/interconnect/baaja?utm_source=calendar#G008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:G009-all@cortexmomentum.com
+DTSTAMP:20261210T000000Z
+LAST-MODIFIED:20261210T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+SUMMARY:[Statutory target\, about] RTO consolidated interconnection and pla
+ nning filings and regional planning process filings due
+DESCRIPTION:Basis: enactment + 2 years. Counted from enactment on December 
+ 3\, 2026. The agency may act earlier or later\, or miss this date. Not an 
+ agency commitment. Not legal advice. Source: Sec. 2106 (FPA 228)\; Sec. 21
+ 03 (FPA 225). Status as of 2026-12-10: upcoming. https://www.cortexmomentu
+ m.com/interconnect/baaja?utm_source=calendar#G009
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

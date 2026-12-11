@@ -21,3 +21,45 @@ body {
     linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
   background-size: 64px 64px;
 }
+
+/* BAAJA pages: print as a plain document. Selectors, form and nav are hidden
+   with print: utilities in the markup; details are opened by PrintExpander. */
+@media print {
+  body:has(.baaja-page) {
+    background: #fff !important;
+    background-image: none !important;
+  }
+  body:has(.baaja-page) nav,
+  body:has(.baaja-page) footer {
+    display: none !important;
+  }
+  .baaja-page,
+  .baaja-page * {
+    color: #111 !important;
+    background: transparent !important;
+    border-color: #999 !important;
+  }
+  .baaja-page details > summary {
+    list-style: none;
+  }
+  .baaja-page li {
+    break-inside: avoid;
+  }
+}
+
+/* Provision rows (/interconnect/baaja/provisions): short class names keep the
+   repeated row markup, and its serialized copy, small. */
+.bp-d { @apply border border-slate-800 bg-slate-900/40 rounded-sm scroll-mt-28 open:border-slate-600; }
+.bp-s { @apply flex flex-wrap items-start gap-x-3 gap-y-0 cursor-pointer p-4 list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300; }
+.bp-s::-webkit-details-marker { display: none; }
+.bp-s::before { content: "\25B8"; @apply text-slate-400 leading-snug shrink-0 transition-transform; }
+.bp-d[open] > .bp-s::before { transform: rotate(90deg); }
+.bp-b { @apply block min-w-0 flex-1 m-0 text-base font-normal; }
+.bp-k { @apply text-sm text-slate-400 mr-1; }
+.bp-t { @apply block text-white leading-snug; }
+.bp-c { @apply flex flex-wrap gap-2 mt-2 basis-full pl-6; }
+.bp-chip { @apply text-xs border border-slate-700 text-slate-300 rounded-sm px-2 py-0.5; }
+.bp-e { @apply text-xs text-cyan-300 py-0.5; }
+.bp-m { @apply text-xs text-slate-300 py-0.5; }
+.bp-dl { @apply px-4 pb-4 space-y-3 text-slate-300 text-base leading-relaxed; }
+.bp-dt { @apply text-sm font-semibold text-white; }

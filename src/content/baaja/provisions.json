@@ -1,0 +1,3315 @@
+[
+  {
+    "id": "P001",
+    "anchor": "P001",
+    "section": "Sec. 1101",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "NEPA purposes; procedure-only savings clause",
+    "whatChanges": "Adds NEPA s.2(b)-(c): NEPA prescribes a procedure producing an informational document; nothing in NEPA mandates a particular outcome.",
+    "who": "All federal agencies; litigants",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NEPA sets a procedure that produces information and does not mandate any outcome",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P002",
+    "anchor": "P002",
+    "section": "Sec. 1102",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Major Federal action exclusions (non-federal projects, loans, grants, maintenance <$10M, lifeline infrastructure <=20% capacity, 216A transmission, NGA 7(i) covered activity, geothermal observation tests)",
+    "whatChanges": "New NEPA s.3 definitions. 'Major Federal action' excludes: non-federal projects with no/minimal federal funding or control; projects whose only federal involvement is a loan or loan guarantee (except TIFIA/RRIF); grants without predominant federal control (DOT deemed to control >$10M); routine admin/maintenance of federal facilities up to $10,000,000; lifeline infrastructure repair/replacement not increasing capacity >20%; geothermal observation test projects; transmission activities under new FPA 216A(b); NGA s.7(i) covered activities; actions whose effects another agency already evaluated under NEPA; Corps CAP/environmental infrastructure projects with federal share <= $50,000,000.",
+    "who": "Project sponsors relying on federal loans/loan guarantees (e.g. DOE LPO), grant recipients, utilities, pipeline operators, geothermal developers, broadband",
+    "agency": "CEQ; all agencies",
+    "sectors": [
+      "all",
+      "transmission",
+      "gas_pipeline",
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NEPA definition of major federal action excludes loan-only, minimally funded and some maintenance projects",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ",
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P003",
+    "anchor": "P003",
+    "section": "Sec. 1102",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Record of stakeholder engagement (20-page cap) and key permitting agency list",
+    "whatChanges": "Defines 'record of stakeholder engagement' (max 20 pages incl. appendices) listing sponsor pre-application meetings with federal, state, local, tribal and community entities; defines key permitting agencies (USDA, Commerce, DOI, DOE, DOT, DOD, EPA, FERC, NRC, DHS, HUD, USACE, ACHP, others per CEQ) each with an agency CERPO.",
+    "who": "Project sponsors; tribes; local governments; 13+ named agencies",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Stakeholder engagement record limited to 20 pages; key permitting agencies defined",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P004",
+    "anchor": "P004",
+    "section": "Sec. 1103",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Agency NEPA procedures update within 180 days",
+    "whatChanges": "Each federal agency must change its NEPA regulations, guidance, procedures or policies to implement the amended Act within 180 days of enactment; CEQ Chairman to standardize procedures and may provide technical assistance.",
+    "who": "All federal agencies",
+    "agency": "All agencies; CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment (procedures due enactment + 180 days)",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Federal agencies update NEPA procedures within 180 days of enactment",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P005",
+    "anchor": "P005",
+    "section": "Sec. 1105",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Categorical exclusions: combine multiple CEs, congressional CEs, state/tribal review and other-law substitution",
+    "whatChanges": "Agencies may rely on 1 or a combination of multiple CEs (but not stacking size/acreage/dollar-threshold CEs) and on CEs established by Congress. No environmental document needed where a state or tribal environmental review serves a similar function, or where compliance with another federal law serves a similar function. If the lead agency decides no document is needed, no other agency may prepare one.",
+    "who": "Project sponsors in states with mini-NEPA laws (e.g. CA CEQA, WA SEPA, NY SEQRA); tribes; all agencies",
+    "agency": "All agencies; CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Categorical exclusions can be combined; state or tribal review can replace NEPA documents",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P006",
+    "anchor": "P006",
+    "section": "Sec. 1105",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Sponsor may skip EA and go straight to EIS",
+    "whatChanges": "At a project sponsor's request, a lead agency that has begun an environmental assessment must discontinue it and proceed to an EIS.",
+    "who": "Project sponsors expecting significant impacts",
+    "agency": "All lead agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Project sponsor can move an environmental assessment straight to an environmental impact statement",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P007",
+    "anchor": "P007",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Lead agency designation; CEQ designation within 21 days, unreviewable",
+    "whatChanges": "If agencies cannot agree on a lead agency within 21 days of a request, an affected agency or sponsor may ask the CEQ Chairman, who must designate within 21 days of transmission (agencies may respond within 14 days); designation is final and not subject to judicial review.",
+    "who": "Multi-agency projects; project sponsors",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Lead agency disputes go to CEQ, which designates within 21 days, unreviewable",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P008",
+    "anchor": "P008",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Alternatives limited to sponsor goals; tribal no-action presumption",
+    "whatChanges": "Lead agency must eliminate any alternative (except no-action) that does not both fulfill purpose and need and meet the goals of a non-federal project sponsor; presumes no-action effects are negative for tribe-initiated actions on tribal trust resources.",
+    "who": "Non-federal project sponsors; tribes; NEPA challengers",
+    "agency": "All lead agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Alternatives that miss a non-federal sponsor's goals are dropped; tribal no-action effects presumed negative",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P009",
+    "anchor": "P009",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Cooperating agency invitations 30 days / 7-day acceptance; schedule within 30 days",
+    "whatChanges": "Within 30 days of NOI/EA decision lead agency must identify and invite all agencies needing to authorize; invitees must accept or deny within 7 days; schedule due within 30 days thereafter; late-identified agencies invited within 7 days, schedule updated within 14 days. Cooperating agency comments limited to their jurisdiction and bound by lead agency purpose/need and alternatives.",
+    "who": "Federal, state, tribal, local agencies; sponsors",
+    "agency": "All lead agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Cooperating agencies: invited in 30 days, answer in 7, schedule in 30 more",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P010",
+    "anchor": "P010",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Science cutoff at NOI; no delay for new research or late agency comment",
+    "whatChanges": "No agency must consider scientific or technical research that becomes public after the NOI/decision to prepare a document; agencies may not delay past the deadline awaiting comments, new research, or new information.",
+    "who": "Agencies; challengers; sponsors",
+    "agency": "All agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Agencies need not consider or wait for research released after the notice of intent",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P011",
+    "anchor": "P011",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "EIS scoping comment period 45-60 days (max 75)",
+    "whatChanges": "Each EIS NOI must be published in the Federal Register and request comment; comment period not less than 45 and not more than 60 days, extendable to 75 days only if lead agency and sponsor agree.",
+    "who": "Public commenters; NGOs; sponsors",
+    "agency": "All lead agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Environmental impact statement scoping comment period: 45 to 60 days, up to 75",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P012",
+    "anchor": "P012",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Adoption of existing federal, state or tribal documents on sponsor request",
+    "whatChanges": "On a sponsor's request the lead agency shall consider and, as appropriate, adopt, tier to, or incorporate by reference analysis prepared under federal law or state/tribal law that serves a similar function.",
+    "who": "Sponsors with prior state/tribal/federal reviews",
+    "agency": "All lead agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "On sponsor request, lead agency considers adopting existing federal, state or tribal analysis",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P013",
+    "anchor": "P013",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "EA 1-year deadline; FONSI 7 days; authorizations 90/120 days after EA",
+    "whatChanges": "EA due 1 year from earlier of EA determination or application-complete notice; FONSI within 7 days of EA (or NOI for EIS within 7 days); participating agencies must decide all outstanding authorizations within 90 days and non-participating agencies within 120 days of EA publication.",
+    "who": "All sponsors and permitting agencies",
+    "agency": "All lead and permitting agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Environmental assessments due in 1 year; authorizations follow in 90 or 120 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies",
+      "Permitting agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P014",
+    "anchor": "P014",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "EIS 2-year deadline; ROD in 45 days; authorizations 90/120 days after EIS",
+    "whatChanges": "EIS due 2 years from earlier of EIS determination or application-complete notice; ROD within 45 days of EIS publication; participating agencies decide all outstanding authorizations within 90 days and non-participating agencies within 120 days. EIS and ROD may be combined.",
+    "who": "All sponsors and permitting agencies",
+    "agency": "All lead and permitting agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Environmental impact statements due in 2 years, with record of decision 45 days later",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Lead agencies",
+      "Permitting agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P015",
+    "anchor": "P015",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "CEQ interagency dispute resolution (30 + 14 days), unreviewable",
+    "whatChanges": "On sponsor notification CEQ must facilitate resolution of an interagency dispute or delay within 30 days; if unresolved, CEQ determines a resolution within 14 more days and orders agencies to act; order is final, unreviewable and constitutes full compliance with interagency consultation/concurrence obligations. Deadline extensions now require sponsor approval.",
+    "who": "Sponsors; all agencies including consulting agencies (FWS, NMFS, ACHP)",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "CEQ resolves agency disputes in 30 days, then decides in 14 more days; unreviewable",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P016",
+    "anchor": "P016",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Missed-deadline penalties: 50% workweek; agency head 25-mile travel ban",
+    "whatChanges": "30 days after CEQ finds a key permitting agency ignored a dispute determination and missed a deadline, its CERPO and supervising SES must spend >=50% of workweek remedying; 60 days after a missed deadline the agency head may not travel >25 miles from duty station on official business until compliant (ASA(CW) for Corps; DOD exempt).",
+    "who": "Key permitting agencies and their senior staff",
+    "agency": "All key permitting agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Missed deadlines: 50% workweek remedy duty and 25 mile travel limit for agency heads",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Permitting agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P017",
+    "anchor": "P017",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Sponsor right to sue over missed NEPA deadlines; 120-day decision",
+    "whatChanges": "Project sponsors may petition a court of competent jurisdiction over missed EA/EIS/authorization deadlines; agency excused only by clear and convincing proof (disaster, emergency, statutory violation, sponsor fraud or withholding, appropriations lapse >2 weeks). Court must issue injunctive relief as appropriate, decide within 120 days, and order a decision within 60 days if granted.",
+    "who": "Project sponsors; federal agencies",
+    "agency": "Courts; all agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Project sponsors can sue over missed NEPA deadlines; court decision due within 120 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts",
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P018",
+    "anchor": "P018",
+    "section": "Sec. 1106",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Annual deadline-compliance reports (Apr 15 / Jun 15)",
+    "whatChanges": "Lead agencies report to CEQ by April 15 each year on missed deadlines, pre-FRA-2023 documents still incomplete, and on-time completion rates; CEQ compiles with recommendations to Senate EPW and House Natural Resources by June 15.",
+    "who": "Agencies; Congress",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "recurring",
+    "plainTitle": "Agencies report missed deadlines to CEQ by April 15; CEQ reports by June 15",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P019",
+    "anchor": "P019",
+    "section": "Sec. 1107",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Programmatic documents usable 10 years (was 5)",
+    "whatChanges": "Programmatic EA/EIS reliance period extended from 5 years to 10 years in NEPA s.108.",
+    "who": "Agencies with programmatic reviews (BLM solar/wind/geothermal PEISs, USFS, Corps)",
+    "agency": "All agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Programmatic environmental reviews can be relied on for 10 years instead of 5",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P020",
+    "anchor": "P020",
+    "section": "Sec. 1108",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "CE inventory to CEQ in 30 days; public CE record; cross-agency CE adoption",
+    "whatChanges": "Rewrites NEPA s.109: every agency must notify CEQ of all its CEs within 30 days of enactment (and new CEs within 7 days); CEQ keeps a public website record; any agency may adopt another agency's listed CE after consultation and public documentation (prior s.109 substantive limits replaced).",
+    "who": "All agencies; sponsors seeking CE coverage",
+    "agency": "CEQ; all agencies",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "guidance",
+    "noLabel": false,
+    "deadlineDate": "2027-01-02",
+    "deadlineLabel": "about January 2, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Agencies list categorical exclusions to CEQ within 30 days; public record and cross-agency adoption",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ",
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P021",
+    "anchor": "P021",
+    "section": "Sec. 1109",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "Application completeness in 60 days; level-of-review decision in 60 days; sponsor application contents",
+    "whatChanges": "Agencies must document receipt and declare an application complete or incomplete within 60 days, then within 60 more days decide CE/not major action/EA/EIS NOI (clock restarts on receipt of requested info). Sponsors must submit list of all required authorizations, record of stakeholder engagement, and brief purpose and need. Where other law has shorter periods, review starts at notice of staking.",
+    "who": "All project sponsors; agencies",
+    "agency": "All agencies",
+    "sectors": [
+      "all",
+      "oil_gas"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Applications judged complete within 60 days; level of environmental review chosen within 60 more",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P022",
+    "anchor": "P022",
+    "section": "Sec. 1110",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "NEPA claims: 150-day statute of limitations, comment exhaustion, direct-harm standing",
+    "whatChanges": "New NEPA s.111: NEPA claims against authorizations filed on/after enactment are barred unless filed within 150 days of Federal Register publication (EIS) or public release (other), filed by a party that submitted a sufficiently detailed substantive comment (where comment period occurs post-enactment), and alleging actual or imminent direct-harm injury.",
+    "who": "NGOs, tribes, states, landowners challenging projects; all sponsors",
+    "agency": "Courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "claims filed on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "NEPA claims: a 150 day filing limit, with a substantive comment and direct harm required",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P023",
+    "anchor": "P023",
+    "section": "Sec. 1110",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "NEPA venue: courts of appeals (circuit of project; DC Circuit for rules/no-location projects)",
+    "whatChanges": "Original and exclusive jurisdiction over NEPA claims moves to the court of appeals for the circuit where the project will be built (NGA 19(b)/FPA 313(b) review preserved); DC Circuit for challenges to rules and to projects with no physical location; random judge assignment; supplemental jurisdiction over related claims.",
+    "who": "Litigants; sponsors; district courts lose NEPA first-instance jurisdiction",
+    "agency": "Courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "claims filed on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NEPA lawsuits go to the court of appeals for the project's circuit",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P024",
+    "anchor": "P024",
+    "section": "Sec. 1110",
+    "title": "Div. A Title I Subtitle A - NEPA",
+    "provision": "NEPA remedy: remand without vacatur, 180-day fix; permit stays in effect; substantial deference",
+    "whatChanges": "Only remedy for a NEPA violation is remand without vacatur or injunction, with a schedule not exceeding 180 days; the authorization remains in effect and the activity may proceed during remand. Preliminary injunctions only for likely violations of laws other than NEPA and NHPA (54 USC div. A subtitle III). Courts give substantial deference to agency on scope/contents. Court-ordered supplemental documents get a new 150-day window limited to new information. No NEPA review of trust-resource authorizations except by the beneficiary tribe or for off-trust effects. No claim based on omissions in the stakeholder-engagement list.",
+    "who": "Sponsors; NGOs; tribes; courts",
+    "agency": "Courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "claims filed on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "NEPA violations get remand without vacatur and a fix schedule up to 180 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P025",
+    "anchor": "P025",
+    "section": "Sec. 1121",
+    "title": "Div. A Title I Subtitle B - CEQ",
+    "provision": "eNEPA data standards (60 d), guidance (120 d), agency gap reports (90 d), implementation (180 d)",
+    "whatChanges": "New NEPA s.209: CEQ publishes permitting data standards within 60 days and implementation guidance with minimum functional requirements (automated screening, comment analysis with AI, GIS, record tools) within 120 days; key permitting agencies compare systems and submit implementation plans within 90 days and begin implementing within 180 days; CIOs report twice yearly.",
+    "who": "Key permitting agencies; govtech vendors; sponsors",
+    "agency": "CEQ; OMB; GSA; FPISC",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "guidance",
+    "noLabel": false,
+    "deadlineDate": "2027-02-01",
+    "deadlineLabel": "about February 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "NEPA data standards in 60 days, agency plans in 90, guidance in 120",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ",
+      "OMB",
+      "GSA",
+      "FPISC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P026",
+    "anchor": "P026",
+    "section": "Sec. 1121",
+    "title": "Div. A Title I Subtitle B - CEQ",
+    "provision": "ePermit unified interagency data system and authorization portal (pilot 1 yr; full by Dec 1, 2028); CEQ authorization $5M/yr",
+    "whatChanges": "CEQ and agencies build a unified interagency permitting data system and a GSA-hosted cloud authorization portal (single submission, real-time status, public metrics, congressional access incl. AI prompt configurations); shared-services pilot within 1 year; full system by December 1, 2028 to the maximum extent practicable; outcome-based agency and personnel performance measures; annual report to EPW/HNR. Authorizes $5,000,000 per fiscal year for NEPA.",
+    "who": "Agencies; sponsors; public; Congress; IT vendors",
+    "agency": "CEQ; GSA",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Permitting data system and portal: pilot within 1 year, full by December 1, 2028",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ",
+      "GSA"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P027",
+    "anchor": "P027",
+    "section": "Sec. 1131-1132",
+    "title": "Div. A Title I Subtitle C - Federal Permitting Improvement",
+    "provision": "Environmental Review and Permitting Tracker for all EIS projects and late EAs",
+    "whatChanges": "FPISC Executive Director maintains a public Tracker (part of the FAST-41 Dashboard) covering every EIS project (entry within 14 days of NOI) and every EA not finished 13 months past its deadline (entry at 13 months + 14 days); quarterly schedule-compliance updates attributing delays to agency or sponsor, litigation status; info posted within 7 days. Rulemakings excluded.",
+    "who": "Sponsors; agencies; public; investors",
+    "agency": "FPISC; CEQ; GSA",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Public tracker covers every environmental impact statement project and late environmental assessments",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FPISC",
+      "CEQ",
+      "GSA"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P028",
+    "anchor": "P028",
+    "section": "Sec. 1133",
+    "title": "Div. A Title I Subtitle C - Federal Permitting Improvement",
+    "provision": "Permitting Improvement Fund: $20M/yr FY2027-2033 (authorization)",
+    "whatChanges": "Creates a Treasury fund the CEQ Chairman may transfer to key permitting agencies for detailees, training, project managers, standardization and public engagement; authorizes $20,000,000 for each of FY2027-FY2033.",
+    "who": "Key permitting agencies",
+    "agency": "CEQ",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment (subject to appropriations)",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Permitting Improvement Fund authorizes $20 million a year for fiscal years 2027 through 2033",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "CEQ"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P029",
+    "anchor": "P029",
+    "section": "Sec. 1134",
+    "title": "Div. A Title I Subtitle C - Federal Permitting Improvement",
+    "provision": "FAST-41 statute of limitations 2 years -> 150 days",
+    "whatChanges": "FAST-41 (42 USC 4370m-6(a)) limitations period for claims against covered-project authorizations cut from 2 years to 150 days, for authorizations whose final-action notice is published on/after enactment.",
+    "who": "FAST-41 covered project sponsors and challengers",
+    "agency": "FPISC; courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "authorizations noticed in Federal Register on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Deadline to sue over covered project authorizations cut from 2 years to 150 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FPISC",
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P030",
+    "anchor": "P030",
+    "section": "Sec. 1201",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "Water quality criteria via APA rulemaking; WOTUS definition and criteria reviewable in courts of appeals",
+    "whatChanges": "EPA must use notice-and-comment rulemaking (5 USC 553) to develop CWA 304(a) criteria; adds final 304(a) criteria and any definition of 'waters of the United States' to CWA 509(b)(1) (court of appeals review, 120-day filing window under existing 509(b)).",
+    "who": "EPA; states; dischargers; litigants over WOTUS",
+    "agency": "EPA",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "conditional",
+    "movingClass": "rulemaking",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "New requirements for finalizing water quality criteria and defining waters of the United States",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P031",
+    "anchor": "P031",
+    "section": "Sec. 1202",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "CWA 401 scope limited to water quality; denials/conditions need clear and convincing evidence",
+    "whatChanges": "New CWA 401(e)-(h): certification scope limited to water quality requirements (CWA 301/302/303/306/307 and implementing law). States/tribes may deny only on clear and convincing evidence that no condition could make it compliant (or application remains incomplete); conditions must be necessary and least burdensome; in court the certifying authority bears clear-and-convincing burden. Federal agencies must still include state-required conditions.",
+    "who": "States and tribes with 401 authority; pipelines, hydro relicensing, transmission, Corps 404 applicants",
+    "agency": "EPA; states/tribes; FERC; USACE",
+    "sectors": [
+      "gas_pipeline",
+      "hydro",
+      "transmission",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Water quality certification limited to water quality; denials need clear and convincing evidence",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA",
+      "States and tribes",
+      "FERC",
+      "Army Corps (USACE)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P032",
+    "anchor": "P032",
+    "section": "Sec. 1202",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "401 procedures: prefiling meeting 30/60 d; receipt 3 d; completeness 90 d; max 1 year then waiver",
+    "whatChanges": "Certifying authorities must answer prefiling requests in 30 days and meet within 60; acknowledge receipt in 3 days; declare complete or list missing items within 90 days; federal agency sets reasonable period up to 1 year, after which certification is waived (extensions only on applicant request with state concurrence). Statutory complete-application list; extra materials only by regulation (after Dec 31, 2027 a state without such regulations must accept the statutory list). Applicants may petition court; waivers unreviewable.",
+    "who": "Applicants for federal licenses/permits; state water agencies; tribes",
+    "agency": "EPA; states/tribes; federal licensing agencies",
+    "sectors": [
+      "all",
+      "gas_pipeline",
+      "hydro",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-31",
+    "deadlineLabel": "December 31, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Water quality certification: set steps and a one year limit, then waiver",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA",
+      "States and tribes",
+      "Federal licensing agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P033",
+    "anchor": "P033",
+    "section": "Sec. 1202",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "401 special rule for interstate gas pipelines and bulk-power transmission: point-source discharges only, 9-month limit",
+    "whatChanges": "For NGA s.7 pipelines and bulk-power-system interstate transmission projects, certification required only for direct point source discharges into WOTUS; certifying authority must act within a reasonable period not exceeding 9 months.",
+    "who": "Interstate gas pipelines; interstate transmission developers; states",
+    "agency": "FERC; EPA; states",
+    "sectors": [
+      "gas_pipeline",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Interstate gas pipelines and transmission: certification covers point source discharges only, within 9 months",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "EPA",
+      "States"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P034",
+    "anchor": "P034",
+    "section": "Sec. 1203",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "NPDES permit term 5 -> 10 years (state programs)",
+    "whatChanges": "Amends CWA 402(b)(1)(B), the state-program permit term, from 'five years' to '10 years'.",
+    "who": "NPDES permittees in delegated states (power plants, manufacturers, data centers with discharges, municipalities)",
+    "agency": "EPA; states",
+    "sectors": [
+      "all",
+      "manufacturing"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "rulemaking",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "State water discharge permits run 10 years instead of five",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA",
+      "States"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P035",
+    "anchor": "P035",
+    "section": "Sec. 1204",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "CWA 404(c) EPA veto window limited to application-to-issuance",
+    "whatChanges": "EPA may exercise 404(c) only between submission of a complete 404 application and Corps permit issuance (no pre-emptive or post-issuance vetoes), for applications submitted after enactment.",
+    "who": "Mines, pipelines, developers needing 404 permits; EPA",
+    "agency": "EPA; USACE",
+    "sectors": [
+      "mining",
+      "all"
+    ],
+    "effective": "404 applications submitted after enactment",
+    "effectClass": "conditional",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "EPA can block a permit only between a complete application and Corps issuance",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA",
+      "Army Corps (USACE)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P036",
+    "anchor": "P036",
+    "section": "Sec. 1204",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "Nationwide/general permits 5 -> 10 years; <2 acres = minimal effects; NWPs 12/14/27/43/57/58 must be maintained",
+    "whatChanges": "General permit term 5 -> 10 years (modifiable mid-term); Corps considers only water-quality effects and treats discharges <2 acres as minimal adverse effect; Corps must maintain nationwide permits for NWP 12 (utility lines/pipelines), 14, 27, 43, 57 (electric utility lines), 58 (utility lines for water) activities under 2 acres per single and complete project (2026 NWP rule). NWP reissuance exempt from ESA s.7 and NHPA s.106 consultation and needs only a programmatic EA, if pre-construction notice requirements are not narrowed or thresholds raised.",
+    "who": "Pipelines, transmission/distribution utilities, linear infrastructure; Corps",
+    "agency": "USACE",
+    "sectors": [
+      "transmission",
+      "gas_pipeline",
+      "oil_gas",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Nationwide permits last 10 years, not 5; discharges under 2 acres count as minimal",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Army Corps (USACE)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P037",
+    "anchor": "P037",
+    "section": "Sec. 1205",
+    "title": "Div. A Title II - Clean Water Act",
+    "provision": "404 judicial review: 150-day limit, comment exhaustion, no vacatur absent imminent danger, 180-day remand",
+    "whatChanges": "Challenges to state 404 program approvals, individual/general permits and NWP verifications must be filed within 150 days; for permits with FR draft and >=30-day post-enactment comment period, only commenters on that issue may sue; courts remand and may not vacate/enjoin unless imminent and substantial danger with no other remedy; remand schedule <=180 days.",
+    "who": "404 permittees; challengers; states with assumed programs",
+    "agency": "USACE; EPA; courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment (comment-exhaustion only where comment period post-enactment)",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Clean Water Act permit challenges barred after 150 days; remand within 180 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Army Corps (USACE)",
+      "EPA",
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P038",
+    "anchor": "P038",
+    "section": "Sec. 1301",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "Statutory definition of 'best scientific and commercial data available'",
+    "whatChanges": "Defines the ESA data standard as relevant, objective information available at the time of the agency action, including credible models that account for error and are applied 'without presumptions or policy prescriptions that bias the application'.",
+    "who": "FWS, NMFS; all ESA-affected projects; litigants",
+    "agency": "FWS; NMFS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Endangered Species Act defines best scientific and commercial data as objective information without bias",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS",
+      "NMFS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P039",
+    "anchor": "P039",
+    "section": "Sec. 1302",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "ESA s.7 consultation 90 -> 60 days; applicant-consent extension cap 150 -> 100 days; APA relief after 145 days; must finish with NEPA document",
+    "whatChanges": "Formal consultation period cut from 90 to 60 days; extension that requires applicant consent triggers at 100 days instead of 150; if an agreed period exceeds 145 days without required applicant statement/consent the applicant may sue under 5 USC 706(1); for actions needing an EA/EIS, consultation must conclude by the NEPA s.107(g) document deadline unless Secretary approves an extraordinary-circumstances extension.",
+    "who": "Permit/license applicants; FWS; NMFS; action agencies",
+    "agency": "FWS; NMFS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Endangered species consultation cut from 90 to 60 days; consent extensions start at 100",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS",
+      "NMFS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P040",
+    "anchor": "P040",
+    "section": "Sec. 1303",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "ESA s.7 exemption for highway projects in operational right-of-way",
+    "whatChanges": "Projects categorically excluded under MAP-21 s.1316 (operational right-of-way CE) are exempt from ESA s.7(a)(2)-(4) consultation.",
+    "who": "State DOTs; FHWA; transportation projects",
+    "agency": "DOT; FWS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Highway projects in operational right-of-way exempt from endangered species consultation",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOT",
+      "FWS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P041",
+    "anchor": "P041",
+    "section": "Sec. 1304",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "State assumption of ESA s.7 consultation (new s.7A); proposed rule in 270 days",
+    "whatChanges": "Interior must propose a rule within 270 days (>=60-day comment) for a program assigning FWS s.7(a)-(c) consultation to qualifying states for in-state actions (up to 10-year renewable agreements, state waives sovereign immunity, same deadlines as FWS, federal-court jurisdiction, 4 years of annual audits, termination after 120-day cure). Interior must decide applications within 180 days or it counts as NEPA failure-to-act. Applicants may elect to consult with FWS instead. NMFS responsibilities not covered (Secretary = Interior).",
+    "who": "States (wildlife/environment agencies); FWS; applicants in assuming states",
+    "agency": "DOI/FWS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment; state assumption only after final implementing rule",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-08-30",
+    "deadlineLabel": "about August 30, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Interior proposes a rule within 270 days letting states take over endangered species consultation",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior",
+      "FWS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P042",
+    "anchor": "P042",
+    "section": "Sec. 1305",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "Biological opinions reviewable in D.C. Circuit within 150 days",
+    "whatChanges": "Any person may petition the D.C. Circuit for review of a s.7(b) biological opinion within 150 days after it is made public, unless the related action's venue is set by NEPA s.111 or NHPA 306108(c)(9)(E), which controls.",
+    "who": "Challengers; applicants; FWS/NMFS",
+    "agency": "FWS; NMFS; courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Biological opinions can be challenged in the District of Columbia Circuit within 150 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS",
+      "NMFS",
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P043",
+    "anchor": "P043",
+    "section": "Sec. 1306",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "Listing/delisting must integrate state data",
+    "whatChanges": "Secretary shall accept and integrate state-collected data meeting the best-available-data definition in listing and delisting decisions.",
+    "who": "States; FWS/NMFS; species-range projects",
+    "agency": "FWS; NMFS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Listing and delisting decisions accept and integrate state-collected data",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS",
+      "NMFS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P044",
+    "anchor": "P044",
+    "section": "Sec. 1307",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "ESA s.7 / state program authorization $150M/yr FY2027-2031",
+    "whatChanges": "Authorizes $150,000,000 per year FY2027-FY2031 for s.7 consultations and state s.7A participation.",
+    "who": "FWS; NMFS; states",
+    "agency": "FWS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "subject to appropriations",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Authorizes $150 million a year for 2027 through 2031 for endangered species consultation",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P045",
+    "anchor": "P045",
+    "section": "Sec. 1308",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "NFWF Coastal State Fund $50M/yr FY2028-2032",
+    "whatChanges": "NFWF must establish within 1 year (subject to appropriations) a grant program for coastal states (70% equal, 15% shoreline, 15% coastal-county density; max 5% per state); authorizes $50,000,000 per year FY2028-FY2032; Treasury transfer within 60 days of appropriation.",
+    "who": "Coastal and Great Lakes states",
+    "agency": "NFWF; Treasury",
+    "sectors": [
+      "all"
+    ],
+    "effective": "subject to appropriations",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Coastal state grant program: $50 million a year authorized for fiscal 2028 through 2032",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "NFWF",
+      "Treasury"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P046",
+    "anchor": "P046",
+    "section": "Sec. 1309",
+    "title": "Div. A Title III - Endangered Species Act",
+    "provision": "State Wildlife Action Plans approved within 180 days",
+    "whatChanges": "FWS must act on state comprehensive wildlife plans within 180 days, with conditional authorization and set-aside on submission; report to Congress by June 1 of following year if not approved.",
+    "who": "State wildlife agencies",
+    "agency": "FWS",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Fish and Wildlife Service acts on state wildlife plans within 180 days of submission",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FWS"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P047",
+    "anchor": "P047",
+    "section": "Sec. 1401",
+    "title": "Div. A Title IV - Project Certainty",
+    "provision": "No revocation/stop-work of permits for fully permitted non-federal projects (permits in effect on or after Nov 6, 2026)",
+    "whatChanges": "For non-federally sponsored projects holding all necessary federal authorizations, agencies may not revoke, rescind, suspend, vacate, remand, reopen or materially alter any authorization in effect on or after November 6, 2026, or otherwise interfere with construction/operation, unless: court order; material breach/violation; fraud; immediate, specific, urgent harm based on new information (narrowly tailored); holder request; or 'pursuant to any applicable law or regulation'. Written notice with authority and evidence required first.",
+    "who": "Fully permitted projects of all types, incl. offshore wind, pipelines, transmission, mines",
+    "agency": "All federal agencies (DOI/BOEM, USACE, FERC etc.)",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment; covers authorizations in effect on or after November 6, 2026",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Agencies barred from revoking or changing permits of fully permitted non-federal projects, with exceptions",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P048",
+    "anchor": "P048",
+    "section": "Sec. 1401",
+    "title": "Div. A Title IV - Project Certainty",
+    "provision": "Permit holder remedies: reinstatement, delay costs, bad-faith damages 25-50% of development+construction costs from Judgment Fund",
+    "whatChanges": "Holder may sue in district court where project sits or D.D.C.; agency bears burden of proving an exception. If agency fails: reinstatement, injunction requiring prior court order for future action, attorney fees, delay costs, and on bad faith 25%-50% of all development and construction costs incurred; paid from the Judgment Fund (31 USC 1304) without appropriations; no payment without final judgment or court-approved settlement; Court of Federal Claims jurisdiction barred. Special rule: if a stop-work order in the 2 years before enactment was enjoined/stayed, any new interfering action has no effect without prior order from the same judge.",
+    "who": "Permit holders (notably offshore wind projects previously subject to stop-work orders); Treasury",
+    "agency": "Courts; Treasury (Judgment Fund)",
+    "sectors": [
+      "all",
+      "wind"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Permit holders can sue; bad faith damages are 25 to 50 percent of costs",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts",
+      "Treasury"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P049",
+    "anchor": "P049",
+    "section": "Sec. 1402",
+    "title": "Div. A Title IV - Project Certainty",
+    "provision": "Disparate treatment by energy source: cause of action, 50-100% of construction cost damages",
+    "whatChanges": "Applicants for any of 46 listed project types (onshore/offshore wind, solar, storage, coal, gas, oil, nuclear, geothermal, transmission, pipelines incl. CO2/hydrogen, mining, LNG, CCS, fusion, hydro etc., plus court-certified others) may sue in district court where located or D.D.C. if permits were denied in bad faith, or delayed >60 days past NEPA EA/EIS deadlines or s.1403 deadline, as part of an intentional pattern of disparate treatment (substantial increase vs prior 10 years, persisting 180 days (no EA/EIS) or 280 days (EA/EIS) post-enactment). Prima facie case shifts burden; government must produce 10 years of data or suffer adverse inference. Remedies: injunction, fees, economic damages, plus 50%-100% of reasonably expected construction cost (Judgment Fund, no appropriation needed); must build project or repay; no class actions.",
+    "who": "Developers of every energy type; Treasury; agencies",
+    "agency": "Courts; all permitting agencies",
+    "sectors": [
+      "all",
+      "wind",
+      "solar",
+      "storage",
+      "oil_gas",
+      "gas_pipeline",
+      "nuclear",
+      "geothermal",
+      "hydro",
+      "mining",
+      "transmission"
+    ],
+    "effective": "conduct after enactment; claims not before enactment + 180/280 days",
+    "effectClass": "later_date",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027 or about September 9, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Unequal treatment by energy source: suits for 50 to 100 percent of construction cost",
+    "effectDates": [
+      {
+        "date": "2027-06-01",
+        "label": "about June 1, 2027, for projects with no environmental assessment or impact statement",
+        "note": "claims open for projects with no environmental assessment or impact statement"
+      },
+      {
+        "date": "2027-09-09",
+        "label": "about September 9, 2027, for projects with an environmental assessment or impact statement",
+        "note": "claims open for projects with an environmental assessment or impact statement"
+      }
+    ],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts",
+      "Permitting agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P050",
+    "anchor": "P050",
+    "section": "Sec. 1403",
+    "title": "Div. A Title IV - Project Certainty",
+    "provision": "1-year decision deadline for permits not requiring EA/EIS; sponsor lawsuit",
+    "whatChanges": "All agencies must decide all covered applications not needing an EA/EIS within 1 year of the latest application (clock starts after rehearing where applicable). Applicant may sue in district court where located or D.D.C.; agency excused only on clear and convincing proof (disaster, emergency, fraud, withheld info, appropriations lapse >14 days). Court decides within 120 days; orders decision within 60 days.",
+    "who": "Applicants for CE-level or non-NEPA federal permits; all agencies",
+    "agency": "All federal agencies; courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Agencies decide permits needing no environmental assessment within 1 year; sponsors can sue",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P051",
+    "anchor": "P051",
+    "section": "Sec. 1501",
+    "title": "Div. A Title V - Nuclear Energy Licensing",
+    "provision": "NRC mandatory uncontested hearing eliminated; informal adjudication",
+    "whatChanges": "NRC may issue construction permits, operating licenses, COLs and amendments without a hearing if no affected person requests one, on 30 days' Federal Register notice; any hearing uses informal adjudicatory procedures. Applies to applications pending on or after enactment.",
+    "who": "Reactor applicants (incl. advanced/SMR); intervenors; NRC",
+    "agency": "NRC",
+    "sectors": [
+      "nuclear",
+      "data_center"
+    ],
+    "effective": "applications and proceedings pending on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NRC can issue licenses without a hearing if none is requested; informal hearing procedures",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "NRC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P052",
+    "anchor": "P052",
+    "section": "Sec. 1502",
+    "title": "Div. A Title V - Nuclear Energy Licensing",
+    "provision": "At-risk construction of uranium enrichment facilities before license; NRC rules in 180 days",
+    "whatChanges": "Enrichment facilities may begin construction before an AEA s.53/63 license on the same terms as other fuel cycle facilities; applicant must notify governor, local governments and certain tribes >=15 days before construction; NRC regulations due within 180 days. NEPA and hearing rights preserved.",
+    "who": "Uranium enrichment developers (HALEU/LEU); host states; tribes",
+    "agency": "NRC",
+    "sectors": [
+      "nuclear"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Uranium enrichment plants can start building before a license; NRC rules in 180 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "NRC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P053",
+    "anchor": "P053",
+    "section": "Sec. 1503",
+    "title": "Div. A Title V - Nuclear Energy Licensing",
+    "provision": "NRC reactor/fuel licensing exempt from new NEPA 90/120-day and s.1403 1-year deadlines",
+    "whatChanges": "Amends NEIMA s.102: the NEPA post-EA/EIS authorization deadlines (90/120 days) and the s.1403(b) 1-year deadline do not apply to NRC authorizations for production/utilization facilities, AEA s.53/63/81 licenses, or 10 CFR parts 60/61 (waste disposal).",
+    "who": "Nuclear applicants; NRC",
+    "agency": "NRC",
+    "sectors": [
+      "nuclear"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NRC licensing exempt from the new 90 day, 120 day and 1 year deadlines",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "NRC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P054",
+    "anchor": "P054",
+    "section": "Sec. 1504",
+    "title": "Div. A Title V - Nuclear Energy Licensing",
+    "provision": "NRC career SES pay up to 110% of SES max",
+    "whatChanges": "NRC Chairman may set career appointee basic pay up to 110% of the SES maximum rate, regardless of appointment date; reporting added.",
+    "who": "NRC senior staff",
+    "agency": "NRC",
+    "sectors": [
+      "nuclear"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "NRC career executive pay can reach 110 percent of the senior executive maximum",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "NRC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P055",
+    "anchor": "P055",
+    "section": "Sec. 1601",
+    "title": "Div. A Title VI - Other Environmental Matters",
+    "provision": "Clean Air Act exceptional events incl. prescribed fire; EPA proposed rule 270 days, final +180; 1-year deemed approval",
+    "whatChanges": "Prescribed fire (incl. tribal cultural burning) can be an exceptional event excluded from NAAQS compliance data, including for designations/attainment; EPA must propose rule revisions within 270 days and finalize within 180 days after proposal; state petitions not acted on within 1 year are deemed approved. Stationary-source emissions not newly eligible. Smoke Ready Communities grants (<=90% federal share, <=25% per state), subject to appropriations.",
+    "who": "States; tribes; land managers; nonattainment-area permittees",
+    "agency": "EPA",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment; regulatory changes after rulemaking",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-08-30",
+    "deadlineLabel": "about August 30, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Prescribed fire counts as an exceptional event; EPA proposed rule in 270 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P056",
+    "anchor": "P056",
+    "section": "Sec. 1602",
+    "title": "Div. A Title VI - Other Environmental Matters",
+    "provision": "Brownfields reauthorization $200M/yr FY2027-2031; higher grant caps",
+    "whatChanges": "CERCLA 104(k) authorized at $200,000,000 for each of FY2027-2031 (0.5% for IG oversight); remediation grants up to $1,000,000 per site (was $500,000); multipurpose grants $2,000,000 (was $1,000,000); assessment $500,000 per site; 501(c)(6) groups eligible; up to 10% for demolition; new ranking factors for former military sites and FAST-41-type energy/infrastructure reuse; match waiver for small/disadvantaged communities; state response program funding $60M (FY27) rising to $80M (FY31).",
+    "who": "Local governments, states, tribes, nonprofits, redevelopers (incl. energy/data center siting on brownfields)",
+    "agency": "EPA",
+    "sectors": [
+      "all",
+      "data_center",
+      "manufacturing",
+      "solar"
+    ],
+    "effective": "subject to appropriations",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Brownfields program authorized at $200 million a year through 2031, with larger grant caps",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P057",
+    "anchor": "P057",
+    "section": "Sec. 1602",
+    "title": "Div. A Title VI - Other Environmental Matters",
+    "provision": "Brownfields studies, IG audits and permitting guidance",
+    "whatChanges": "EPA IG audits within 2 years and biennially; GAO revolving-loan-fund report by September 30, 2028; EPA report on TA grants by September 30, 2030 (update September 30, 2032); EPA loan-program feasibility report within 2 years; GAO NPL deletion study (no date); EPA guidance on faster federal permitting/NEPA at brownfield sites within 1 year.",
+    "who": "EPA; GAO; brownfield redevelopers",
+    "agency": "EPA; GAO",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "guidance",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Brownfields audits, reports and permitting guidance, with deadlines from 1 year to 2032",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "EPA",
+      "GAO"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P058",
+    "anchor": "P058",
+    "section": "Sec. 2101(a)-(b)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "FERC backstop siting: corridor (NIETC) prerequisite removed; 'may' -> 'shall'; >=230 kV; 45-day comment",
+    "whatChanges": "Rewrites FPA 216(a) as definitions only (NIETC designation language struck) and 216(b): FERC 'shall', after a >=45-day comment period, issue permits for construction or modification of transmission necessary in the national interest where 216(b)(1) state-failure conditions are met (state 1-year clock now runs from date of filing with the state) and facilities are interstate, consistent with public interest, benefit consumers/improve reliability, are >=230 kV (or needed to interconnect such facilities, or advanced conductors at FERC-set voltage), and for modifications maximize existing towers/ROW. Affected landowners include those within 500 feet.",
+    "who": "Interstate transmission developers; states; landowners within 500 ft; tribes",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "rulemaking",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "FERC backstop siting rules cover transmission of not less than 230 kilovolts",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P059",
+    "anchor": "P059",
+    "section": "Sec. 2101(c)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "State siting preserved except backstop; landowner input; state record; pre-filing timing",
+    "whatChanges": "FERC has no permit authority within a state except under 216(b)(1) conditions; must consult states, agencies, tribes, landowners; must consider landowner input and state record; FERC pre-filing may start before but no later than state application.",
+    "who": "States; landowners; tribes",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "FERC has no siting permit authority within a state except under backstop conditions",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P060",
+    "anchor": "P060",
+    "section": "Sec. 2101(d)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Eminent domain for FERC-permitted lines extended to state-owned land; federal court under FRCP 71.1",
+    "whatChanges": "Strikes 'or a State' from FPA 216(e)(1), removing state-owned property from the exception to permit holders' federal eminent domain (federal property remains excepted), so state land can be condemned for FERC-permitted lines. Condemnation proceedings follow Federal Rule of Civil Procedure 71.1 rather than conforming to state-court practice.",
+    "who": "Landowners; transmission developers; states",
+    "agency": "Federal district courts",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "FERC permitted transmission lines: state land no longer excepted from eminent domain",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P061",
+    "anchor": "P061",
+    "section": "Sec. 2101(e)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Cost allocation for backstop-qualifying lines: beneficiary pays, roughly commensurate; no allocation to non/trivial beneficiaries",
+    "whatChanges": "New FPA 216(f): owners of lines meeting 216(b)(2)-(6) criteria file s.205 tariffs allocating costs to customers that benefit (reliability, congestion, losses, capacity, reserves, generation access) consistent with cost causation, without needing a permit first; exempt (public power/co-op) utilities provide service under s.211A; customers with no or trivial benefit may not be involuntarily allocated costs. OCS transmission eligible.",
+    "who": "Transmission owners; ratepayers; public power; offshore wind transmission",
+    "agency": "FERC",
+    "sectors": [
+      "transmission",
+      "wind"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Backstop-qualifying transmission lines allocate costs to beneficiaries, roughly in proportion to benefits",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P062",
+    "anchor": "P062",
+    "section": "Sec. 2101(f)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "FERC lead agency for transmission permits; 401 and state approvals reviewable in courts of appeals; coordination rules in 18 months",
+    "whatChanges": "FERC is NEPA lead agency for 216(b)/225 facilities (DOI for OCS 8(p)(1)(C) lines); 'Federal authorization' now includes state 401 certifications and other state approvals under federal law (except CZMA); any agency/state action on such authorizations reviewable in the FPA s.313 courts of appeals; coordination regulations/MOU deadlines reset to 18 months after enactment.",
+    "who": "Transmission developers; states; DOE; DOI",
+    "agency": "FERC; DOI",
+    "sectors": [
+      "transmission",
+      "wind"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": true,
+    "deadlineDate": "2028-06-03",
+    "deadlineLabel": "about June 3, 2028",
+    "clockKind": "calendar",
+    "plainTitle": "Deadline for transmission permit coordination rules reset to 18 months after enactment",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "Interior"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P063",
+    "anchor": "P063",
+    "section": "Sec. 2101(h)-(k)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Host-community payments recoverable; ERCOT excluded; public power opt-in; DOE program conforming",
+    "whatChanges": "FPA 219 incentives must allow recovery of prudently incurred payments to jurisdictions impacted by 216/225 lines; 216 does not apply in ERCOT; FERC jurisdiction over 201(f) utilities but exempt transmitting utilities only if they opt in; DOE Transmission Facilitation/loan programs re-pointed from NIETCs to new s.224 congestion areas; interstate compact rules amended.",
+    "who": "Host communities; ERCOT utilities; munis/co-ops; DOE grant programs",
+    "agency": "FERC; DOE",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Host-community payments recoverable; Electric Reliability Council of Texas excluded; public power opts in",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P064",
+    "anchor": "P064",
+    "section": "Sec. 2102(a)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "New FPA 216A: grid capacity work in existing ROW exempt from NEPA and NHPA 106",
+    "whatChanges": "Activities to maintain or increase capacity of existing transmission and distribution facilities within an existing right-of-way or a minimal adjacent area (up to one-quarter mile from the right-of-way boundary) are not 'major Federal actions' under NEPA nor 'undertakings' under NHPA s.106. Covered activities include reconductoring, voltage uprates, circuit additions, advanced transmission technologies and grid-enhancing technologies, storage at or near facilities, and parallel circuits.",
+    "who": "Utilities; transmission owners; storage developers; DOI/USFS ROW holders",
+    "agency": "FERC; land management agencies",
+    "sectors": [
+      "transmission",
+      "storage"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Grid capacity work in existing rights-of-way is not a major federal action under NEPA",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "Land management agencies"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P065",
+    "anchor": "P065",
+    "section": "Sec. 2102(b)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Gas pipeline modernization in existing corridors exempt from NEPA and NHPA 106 (NGA 7(i))",
+    "whatChanges": "Repair, replacement, upgrade, looping, compression and capacity-enhancement of existing interstate gas pipelines and associated facilities within the existing right-of-way or original footprint plus a minimal adjacent area (up to one-quarter mile) is not a NEPA major Federal action nor an NHPA undertaking. The Clean Water Act, Clean Air Act and other laws still apply, and a FERC Natural Gas Act certificate is still required.",
+    "who": "Interstate gas pipelines; FERC; landowners",
+    "agency": "FERC",
+    "sectors": [
+      "gas_pipeline"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Looping, compression and capacity additions to covered gas pipeline facilities get special treatment",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P066",
+    "anchor": "P066",
+    "section": "Sec. 2103 (FPA 224)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "DOE triennial transmission congestion study replaces NIETC designations",
+    "whatChanges": "DOE must study transmission constraints/congestion within 1 year of enactment and every 3 years, with state/tribal comment, and may identify constrained geographic areas (Alaska areas require RCA approval).",
+    "who": "DOE; states; tribes; planning regions",
+    "agency": "DOE",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "DOE studies transmission congestion within 1 year of enactment and every 3 years",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P067",
+    "anchor": "P067",
+    "section": "Sec. 2103 (FPA 225)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Mandatory regional and interregional transmission planning: FERC rule 180 days; plans in 2 years; 4-year cycles",
+    "whatChanges": "FERC must, within 180 days, require each planning region to have a regional process and neighboring regions joint interregional processes with common assumptions, a common benefits list (reliability, congestion, losses, capacity, reserves, generation access), selection criteria, reconductoring/advanced conductor consideration and tribal parity; processes filed within 2 years; cycles at least every 4 years, first within 1 year of approval; up to 6-month extension. Existing FERC orders (FR June 11, 2024; Dec 6, 2024; Apr 28, 2025 - i.e. Order 1920 series) count as compliance for regional planning. Selected projects deemed to meet 216(b)(2)-(6) for backstop permits; plan approvals not NEPA major actions. ERCOT excluded.",
+    "who": "RTOs/ISOs, non-RTO planning regions, transmission owners, states, tribes",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Directs FERC within 180 days to require regional and interregional transmission planning",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P068",
+    "anchor": "P068",
+    "section": "Sec. 2103 (FPA 225(g))",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Interregional cost allocation: beneficiary pays; no-benefit customers protected",
+    "whatChanges": "Owners of facilities selected in approved regional/interregional plans file s.205 tariffs allocating costs to beneficiaries, roughly commensurate with benefits; exempt utilities serve via s.211A; customers with no or trivial benefit may not be involuntarily allocated costs.",
+    "who": "Ratepayers; transmission owners; states",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment (via FERC rule and approved processes)",
+    "effectClass": "conditional",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Interregional transmission costs go to beneficiaries, roughly in proportion to benefits; no-benefit customers protected",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P069",
+    "anchor": "P069",
+    "section": "Sec. 2104 (FPA 226)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "State referral of utility local transmission planning to FERC; ROE cuts, prudence loss, $5M/facility penalties",
+    "whatChanges": "FERC rule within 1 year letting state commissions refer a public utility's local transmission planning; joint FERC/state investigative team; preliminary report within 120 days; FERC notices final report within 14 business days and orders remedies within 120 days (process changes, reduced ROE, loss of prudence presumption, civil penalty up to $5,000,000 per imprudent facility credited to customers).",
+    "who": "Investor-owned transmission owners (local/supplemental projects); state PUCs; ratepayers",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment (procedures after rule)",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "States can refer local transmission planning to FERC; penalties up to $5 million",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P070",
+    "anchor": "P070",
+    "section": "Sec. 2105 (FPA 227)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Federal right of first refusal prohibited for cost-allocated regional/interregional projects",
+    "whatChanges": "Prohibits a federal ROFR for transmission selected for cost allocation in regional or interregional plans, except as provided by FERC rules/orders in effect at enactment. Does not address state ROFR laws.",
+    "who": "Incumbent and competitive transmission developers",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Federal right of first refusal banned for cost-allocated regional and interregional transmission projects",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P071",
+    "anchor": "P071",
+    "section": "Sec. 2106 (FPA 228)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Consolidated generation-interconnection and transmission planning: FERC rule 18 months; filings 2 years; 2-year cycles",
+    "whatChanges": "FERC must within 18 months require each RTO/ISO to file a consolidated interconnection + regional planning process: 20-year joint generation/transmission evaluation; published resource-neutral planned interconnection locations with upfront fixed subregional per-MW fees; single decision point, nonrefundable security and withdrawal penalties; co-optimization for demand growth. Filed within 2 years; run at least every 2 years. FERC may find existing processes compliant.",
+    "who": "RTOs/ISOs; generators, storage, large loads in queues",
+    "agency": "FERC",
+    "sectors": [
+      "transmission",
+      "solar",
+      "wind",
+      "storage",
+      "data_center",
+      "all"
+    ],
+    "effective": "on enactment (via rule)",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2028-06-03",
+    "deadlineLabel": "about June 3, 2028",
+    "clockKind": "calendar",
+    "plainTitle": "Combined generation and transmission planning: FERC rule in 18 months, filings in 2 years",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P072",
+    "anchor": "P072",
+    "section": "Sec. 2107(a)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Data center transmission pricing: FERC revises 1994 policy in 90 days (embedded + incremental cost); NOPR; final rule 1 year after NOPR",
+    "whatChanges": "Within 90 days FERC must revise its 1994 transmission pricing policy to require utilities to charge eligible computational load customers (data centers, AI, crypto mining on the bulk system) embedded cost plus a reasonable assessment of incremental cost, credit incremental payments to revenue requirements, and offer lower cost for non-firm service; and issue a NOPR requiring rate revisions incl. for existing customers; final rule within 1 year after the NOPR. FERC may treat these customers as a class. 'Eligible computational load customer' defined by FERC.",
+    "who": "Data centers, AI campuses, crypto miners and the utilities/RTOs serving them; other ratepayers",
+    "agency": "FERC",
+    "sectors": [
+      "data_center",
+      "transmission"
+    ],
+    "effective": "on enactment; rates change after FERC final rule",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-03-03",
+    "deadlineLabel": "about March 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Directs FERC within 90 days to revise its 1994 transmission pricing policy statement around embedded cost plus a reasonable assessment of incremental cost for data centers",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P073",
+    "anchor": "P073",
+    "section": "Sec. 2107(b) (FPA 229)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Retail ratepayer protection floor for data centers: no subsidy, exit recovery, financial assurance; state open seasons",
+    "whatChanges": "No portion of retail incremental cost (generation, storage, T&D to serve the site) may be recovered from non-data-center customers; recovery continues if the data center exits early; utilities must require financial assurance before building for a data center. States may charge above cost and credit others, run open seasons/competitive solicitations awarding service by greatest ratepayer benefit (not queue order), require bring-your-own new generation, require curtailable/non-firm service, and set less favorable terms than for other industrial loads. Applies to sites interconnecting on/after enactment; pre-enactment state-approved arrangements stay unless the state revises.",
+    "who": "Data center developers/operators; retail utilities; state PUCs; residential and industrial ratepayers",
+    "agency": "States (PUCs); FERC",
+    "sectors": [
+      "data_center",
+      "transmission",
+      "all"
+    ],
+    "effective": "computational load sites interconnecting on or after enactment",
+    "effectClass": "conditional",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "For sites interconnecting on or after enactment, data center incremental costs cannot be shifted to other retail customers; exit costs recovered",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "States (PUCs)",
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P074",
+    "anchor": "P074",
+    "section": "Sec. 2108 (FPA 3, 230)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Behind-the-meter DER aggregations (5 kW-5 MW units, >=100 kW aggregations) must be allowed in RTO markets 18 months after enactment",
+    "whatChanges": "Defines qualifying BTM distributed energy system facilities (storage, fuel cells, generators dispatchable within 15 minutes, 5 kW-5 MW) and aggregations (>=100 kW). From 18 months after enactment RTO rules preventing their participation in energy, capacity or ancillary markets are unjust and unreasonable, as are stricter metering/telemetry, mandatory energy-market participation as precondition for capacity, or forced co-located joint participation. RTO compliance filings within 180 days; FERC acts within 180 days of filing; complaints decided in 180 days. Double compensation banned (RTO settlement-exclusion tariffs in 180 days, disgorgement, up to 3x penalties); annual public report by March 30.",
+    "who": "RTOs/ISOs; DER aggregators; battery/fuel-cell/backup generator owners incl. data centers; distribution utilities",
+    "agency": "FERC",
+    "sectors": [
+      "storage",
+      "solar",
+      "data_center"
+    ],
+    "effective": "enactment + 18 months for market-access mandate",
+    "effectClass": "later_date",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2028-06-03",
+    "deadlineLabel": "about June 3, 2028",
+    "clockKind": "calendar",
+    "plainTitle": "After 18 months, the text deems RTO rules barring behind the meter resources from markets unjust and unreasonable",
+    "effectDates": [
+      {
+        "date": "2028-06-03",
+        "label": "about June 3, 2028",
+        "note": "market-access prohibitions take effect"
+      }
+    ],
+    "deliverables": [
+      {
+        "date": "2027-06-01",
+        "label": "about June 1, 2027",
+        "note": "RTO filings due",
+        "actor": "RTOs and ISOs"
+      }
+    ],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P075",
+    "anchor": "P075",
+    "section": "Sec. 2108(d) (FPA 231)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Distribution utilities in RTO footprints must interconnect market-eligible BTM resources and accept wholesale metering",
+    "whatChanges": "Unless state law/regulator provides otherwise, distribution utilities in organized-market footprints must timely interconnect BTM resources eligible for wholesale markets (allowing export) and accept wholesale metering/telemetry data for retail billing adjustments; FERC enforces with 180-day complaint decisions; voluntary for public power/co-ops (201(f)).",
+    "who": "Distribution utilities; DER owners; states",
+    "agency": "FERC; states",
+    "sectors": [
+      "storage",
+      "solar"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Distribution utilities in RTO regions interconnect behind the meter resources and accept wholesale metering",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "States"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P076",
+    "anchor": "P076",
+    "section": "Sec. 2108(e)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "DOE voluntary streamlined local permitting program for rooftop solar, batteries, EV chargers ($20M/yr FY2026-2031)",
+    "whatChanges": "DOE must within 180 days run a program (online permitting platform, adoption targets, technical assistance, remote/sample-based inspection protocols, AHJ certification and prizes) for distributed solar, batteries >=2 kWh, EV chargers >=2 kW and hydrogen refueling; authorizes $20,000,000 per year FY2026-2031.",
+    "who": "Local permitting authorities; residential/commercial solar and storage installers",
+    "agency": "DOE",
+    "sectors": [
+      "solar",
+      "storage"
+    ],
+    "effective": "on enactment (subject to appropriations)",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "DOE voluntary program for local permitting of solar, batteries and electric vehicle chargers",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P077",
+    "anchor": "P077",
+    "section": "Sec. 2109 (FPA 232)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Grid-enhancing technologies and advanced conductors mandatory when benefit-cost >1; presumption of prudence; FERC rule 1 year",
+    "whatChanges": "FERC must require public utilities to evaluate GETs (dynamic line rating, advanced power flow control, topology optimization, high-performance conductors) and use them, including best-available-class conductors, on new/upgraded/reconductored FERC-jurisdictional transmission whenever benefits exceed costs; costs presumed prudent and just and reasonable; FERC order/rule within 1 year with recurring evaluations, deployment schedules, annual conductor methodology updates with DOE, and penalties incl. ROE reductions.",
+    "who": "Investor-owned transmission owners; advanced conductor and GETs vendors; ratepayers",
+    "agency": "FERC; DOE",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment (implemented via rule)",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "FERC rule in 1 year requires advanced grid technologies where benefits exceed costs",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P078",
+    "anchor": "P078",
+    "section": "Sec. 2110",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Interconnection queues: FERC rulemaking within 1 year on AI/automation in studies; repeated every 4 years",
+    "whatChanges": "FERC must initiate within 1 year a rulemaking revising pro forma LGIP to require transmission providers to share and use AI, machine learning and automation queue-management practices to speed studies; review and finalize at least every 4 years.",
+    "who": "Transmission providers; interconnection customers (generation, storage, large loads)",
+    "agency": "FERC",
+    "sectors": [
+      "solar",
+      "wind",
+      "storage",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "FERC rulemaking on automation in interconnection queue studies in 1 year, every 4 years",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P079",
+    "anchor": "P079",
+    "section": "Sec. 2111 (FPA 233)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Grid data access: bulk-system data within 15 days for interconnection/planning studies; FERC rule 1 year; DOE/FERC automation spec 1 year",
+    "whatChanges": "Transmission providers must maintain study data and may demand it from any bulk-power system user/owner/operator, who must supply it within 15 days (FERC may vary by category) in interoperable formats; failures subject to FPA 316A civil penalties; FERC acts on complaints within 60 days; at least one FERC rule/order within 1 year; FERC and DOE publish reference specification for fully automated interconnection studies within 1 year (updates no more than every 3 years).",
+    "who": "Transmission providers; generators; RTOs; study-software vendors",
+    "agency": "FERC; DOE",
+    "sectors": [
+      "transmission",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Grid users supply study data within 15 days; FERC rule in 1 year",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P080",
+    "anchor": "P080",
+    "section": "Sec. 2112 (FPA 234)",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Power Marketing Administration pay flexibility; restoration of bargaining rights as of March 26, 2025",
+    "whatChanges": "Each PMA Administrator develops a market-based compensation plan within 1 year (implemented within the following year), with civil-service pay chapter exemptions; restores chapter 71 collective bargaining rights for PMA employees as they applied March 26, 2025, and continues CBAs in effect on that date.",
+    "who": "BPA, WAPA, SWPA, SEPA employees and customers",
+    "agency": "DOE (PMAs)",
+    "sectors": [
+      "hydro",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Power marketing administration pay flexibility and restored bargaining rights as of March 26, 2025",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P081",
+    "anchor": "P081",
+    "section": "Sec. 2113-2116",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "FERC fee review every 5 yrs; EIA Form 861 data-center reporting; NGA penalty de novo review; FERC jurisdiction over RTO governance",
+    "whatChanges": "FERC reviews fee sufficiency at least every 5 years; EIA must revise Form 861 to separately report computational load sites at least 90 days before the first April 1 after enactment; NGA civil penalties get FPA 31(d)-style de novo district court review; FPA 205/206 clarified to cover RTO/ISO corporate governance.",
+    "who": "FERC; EIA; data centers; gas companies facing penalties; RTO boards",
+    "agency": "FERC; EIA",
+    "sectors": [
+      "data_center",
+      "gas_pipeline",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": "2027-01-01",
+    "deadlineLabel": "about January 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "FERC fee review every 5 years; data center reporting; FERC role in RTO governance",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "EIA"
+    ],
+    "deadlineWhat": "EIA survey revision due",
+    "deadlineSectors": [
+      "data_center"
+    ]
+  },
+  {
+    "id": "P082",
+    "anchor": "P082",
+    "section": "Sec. 2117",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "DOE Data Center Community Assistance Program and Toolkit within 180 days",
+    "whatChanges": "DOE establishes within 180 days a program giving state, local and tribal governments technical assistance on data center energy, water, ratepayer and economic impacts, a plain-English toolkit, and optional independent review of developer data (voluntary); DOE may not recommend approval or rejection.",
+    "who": "Local governments; data center developers; utilities",
+    "agency": "DOE",
+    "sectors": [
+      "data_center"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "DOE data center community assistance program and toolkit within 180 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P083",
+    "anchor": "P083",
+    "section": "Sec. 2118",
+    "title": "Div. B Title I - Electric Transmission",
+    "provision": "Public power coverage of new FPA sections; no FERC retail/distribution authority",
+    "whatChanges": "Adds new FPA ss.225-234 to the list of provisions applicable to 201(f) entities; title grants FERC no authority over retail sales or local distribution.",
+    "who": "Munis, co-ops, federal utilities; states",
+    "agency": "FERC",
+    "sectors": [
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": true,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Title gives FERC no authority over retail electricity sales or local distribution",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P084",
+    "anchor": "P084",
+    "section": "Sec. 2201",
+    "title": "Div. B Title II Subtitle A - Accelerating Claims",
+    "provision": "150-day statute of limitations for all energy/mineral/CO2/wildfire project authorizations; public in 3 days; 180-day remand",
+    "whatChanges": "Any civil action under federal law challenging a final agency action granting or denying an authorization (leases, ROWs, APDs, mining plans, OCS approvals, geothermal, FLPMA ROWs, ESA s.7/s.10 statements and permits, HFRA projects) for energy, CO2, mineral or wildfire-fuel projects requiring a NEPA document is barred unless filed within 150 days after the decision is made public; agencies must publish within 3 days; expedited review; remand deadline <=180 days; supplemental documents restart as separate actions; sponsors notified within 30 days of suit.",
+    "who": "Oil, gas, coal, mining, renewables, CCS, transmission, geothermal sponsors on federal land; challengers",
+    "agency": "DOI (BLM, BOEM, BSEE, FWS); USDA (USFS); courts",
+    "sectors": [
+      "oil_gas",
+      "mining",
+      "solar",
+      "wind",
+      "geothermal",
+      "transmission",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Energy and mineral project approvals: 150 days to sue, remand fix within 180 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Interior (BOEM)",
+      "Interior (BSEE)",
+      "FWS",
+      "Agriculture (USFS)",
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P085",
+    "anchor": "P085",
+    "section": "Sec. 2211",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "No federal APD for wells on non-federal land where federal minerals <50% of spacing unit",
+    "whatChanges": "Interior may not require a federal permit to drill for MLA leases when the well is on non-federal surface and the federal government owns <50% of minerals in the drilling/spacing unit, or the wellbore on non-federal land/minerals merely enters/produces from or traverses federal minerals; state/tribal rules still apply. Lessee notifies DOI on state APD submission (copy within 5 days) and of approval within 45 days. No BLM bonding, entry, mitigation or reclamation authority over such non-federal land. Not applicable on Indian lands; royalties unchanged.",
+    "who": "Oil and gas operators with checkerboard/minority federal minerals (Permian, Bakken, DJ etc.); BLM; states",
+    "agency": "DOI (BLM)",
+    "sectors": [
+      "oil_gas"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "No federal drilling permit on non-federal land when federal minerals are under 50 percent",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P086",
+    "anchor": "P086",
+    "section": "Sec. 2212",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "Tribal leasing term limits removed; tribes may grant rights-of-way without BIA approval under approved tribal regulations",
+    "whatChanges": "Long-Term Leasing Act extended to all federally recognized tribes (HEARTH-style) and removes lease term caps under 415(h)(1); new s.8 of 1948 ROW Act: tribes may grant ROWs over tribal land for any purpose without Interior approval if under a tribal regulation approved by Interior (decision within 180 days, extendable; approval exempt from NEPA, NHPA 106, ESA; tribal environmental review with public comment required); US not liable for losses; Interior retains enforcement/cancellation.",
+    "who": "Tribes; developers of transmission, pipelines, renewables crossing tribal land; BIA",
+    "agency": "DOI (BIA)",
+    "sectors": [
+      "transmission",
+      "gas_pipeline",
+      "solar",
+      "wind",
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Tribes can grant rights-of-way under approved tribal regulations; lease term caps removed",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BIA)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P087",
+    "anchor": "P087",
+    "section": "Sec. 2213",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "Renewable ROW applications on BLM/USFS land: completeness 30 days; EIS NOI 90 days; cost recovery and decision/deferral 30 days",
+    "whatChanges": "For Energy Act of 2020 'eligible projects' (now including storage), Interior/USDA must declare FLPMA ROW applications complete or list missing items within 30 days; issue EIS NOI within 90 days of completeness; within 30 days of a complete application issue cost-recovery agreement and grant/deny (if NEPA done) or defer with a list of steps and timelines.",
+    "who": "Solar, wind, geothermal, storage developers on federal land",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "solar",
+      "wind",
+      "storage",
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Renewable right-of-way applications checked in 30 days, notice of intent within 90 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P088",
+    "anchor": "P088",
+    "section": "Sec. 2213(c),(e)",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "Renewable low-disturbance categorical exclusions in 180 days; BLM review standards in 2 years",
+    "whatChanges": "DOI and USDA must each develop/adopt CEs within 180 days for low-disturbance renewable activities: disturbances <5 acres already analyzed; repeat activities within 5 years; activities on previously disturbed land analyzed within 5 years; solar PV on structures/parking lots or <10 acres of disturbed land; minor maintenance; geotechnical investigations; met towers. BLM National Renewable Energy Coordination Office to issue project review standards within 2 years.",
+    "who": "Renewable developers on federal land; BLM; USFS",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "solar",
+      "wind",
+      "geothermal",
+      "storage"
+    ],
+    "effective": "on enactment (CEs after agency action)",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Low-disturbance renewable categorical exclusions due in 180 days; BLM review standards in 2 years",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P089",
+    "anchor": "P089",
+    "section": "Sec. 2214",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "Grid project categorical exclusions on federal land within 180 days",
+    "whatChanges": "DOI and USDA must each develop/adopt CEs within 180 days for: transmission/distribution in approved ROW corridors (incl. EPAct s.368 corridors); repair/upgrade/reconductoring/GETs of existing lines and substations in existing ROW or disturbed land; construction/operation/decommissioning of battery or other storage on previously disturbed land.",
+    "who": "Utilities; transmission developers; storage developers on federal land",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "transmission",
+      "storage"
+    ],
+    "effective": "CEs available after agency action",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Categorical exclusions for grid projects on federal land due within 180 days",
+    "effectDates": [],
+    "deliverables": [
+      {
+        "date": "2027-06-01",
+        "label": "about June 1, 2027",
+        "note": "Interior and Agriculture categorical exclusions due"
+      }
+    ],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P090",
+    "anchor": "P090",
+    "section": "Sec. 2215",
+    "title": "Div. B Title II Subtitle B - Onshore Energy Leasing and Permitting",
+    "provision": "Hardrock mining: unlimited 5-acre mill sites in plan of operations ($400/yr fee); acquired-land hardrock leasing; Abandoned Hardrock Mine Fund",
+    "whatChanges": "Claimants may locate as many mill sites (max 5 acres each, no mineral rights, not patentable) as reasonably necessary within an approved plan of operations, on mineral or nonmineral public land (responds to Rosemont); $400 per mill site annual maintenance fee (subject to appropriations acts) by September 1; hardrock minerals leasable on acquired lands; mill-site fees and acquired-land hardrock lease receipts go to a new Abandoned Hardrock Mine Fund for IIJA 40704 reclamation without further appropriation. Withdrawals and other laws preserved.",
+    "who": "Hardrock/critical mineral miners on BLM/USFS land; states with AML programs",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "mining"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "recurring",
+    "plainTitle": "Hardrock mill sites up to 5 acres each in operating plans, $400 annual fee",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P091",
+    "anchor": "P091",
+    "section": "Sec. 2221",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "Geothermal observation test projects: CE within 1 year; casual use not major action",
+    "whatChanges": "New GSA s.30: exploratory test/monitoring wells on leased land (<12-inch casing, <=10 acres disturbance each, max 100 acres, no permanent roads, completed <1 year, restoration within 3 years) get a categorical exclusion to be developed within 1 year (also excluded from 'major Federal action' by Sec. 1102); casual-use activities are not major federal actions (notice of intent required).",
+    "who": "Geothermal (incl. enhanced/closed-loop) developers; BLM; USFS",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Geothermal observation test wells: categorical exclusion developed within 1 year",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P092",
+    "anchor": "P092",
+    "section": "Sec. 2222",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "Geothermal royalty 10-year reduced-rate period runs from each facility's in-service date",
+    "whatChanges": "The reduced royalty rates of GSA 5(a)(1) apply for the 10 years following the in-service date of each geothermal electric generating facility (new facility if no shared turbines), instead of the first 10 years of production under the lease.",
+    "who": "Geothermal power producers on federal leases",
+    "agency": "DOI (ONRR/BLM)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Geothermal reduced royalty period of 10 years runs from each facility's in-service date",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (ONRR)",
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P093",
+    "anchor": "P093",
+    "section": "Sec. 2223",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "Annual geothermal lease sales (was biennial) with replacement sales; drilling permit completeness 30 days, decision/deferral 30 days, 10 days after steps",
+    "whatChanges": "BLM must hold geothermal lease sales every year (instead of every 2 years) and a same-year replacement sale if cancelled or delayed; geothermal drilling permit applications declared complete/incomplete within 30 days; within 30 days of completeness issue or defer with steps and agency timelines (not exceeding NEPA s.107(g) deadlines); deferred permits decided within 10 days after steps completed.",
+    "who": "Geothermal developers; BLM",
+    "agency": "DOI (BLM)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "recurring",
+    "plainTitle": "Geothermal lease sales yearly, not every 2 years; permit completeness in 30 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P094",
+    "anchor": "P094",
+    "section": "Sec. 2224",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "BLM Geothermal Ombudsman and Permitting Task Force within 60 days",
+    "whatChanges": "Interior must appoint a Geothermal Ombudsman and establish a Geothermal Permitting Task Force within 60 days; cross-office staff assignments; retention allowances up to 25% of basic pay (subject to appropriations); annual report.",
+    "who": "Geothermal applicants; BLM field offices",
+    "agency": "DOI (BLM)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-02-01",
+    "deadlineLabel": "about February 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Interior appoints a geothermal ombudsman and permitting task force within 60 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P095",
+    "anchor": "P095",
+    "section": "Sec. 2225-2226",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "No federal geothermal drilling permit on non-federal surface where federal share <50%; must process applications despite pending litigation (60 days after reviews)",
+    "whatChanges": "New GSA s.31 mirrors Sec. 2211 for geothermal (federal resource <50%, or wellbore entering/traversing federal estate from non-federal land; notices within 5/45 days; not on Indian land; royalties unchanged). New GSA 4(i): unless a court vacates or enjoins, Interior must approve or deny geothermal permits, sundry notices, ROWs etc. under valid leases within 60 days after completing NEPA/ESA/NHPA requirements, notwithstanding pending civil actions.",
+    "who": "Geothermal developers; BLM",
+    "agency": "DOI (BLM)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "No federal geothermal drilling permit under 50 percent federal share; decisions in 60 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P096",
+    "anchor": "P096",
+    "section": "Sec. 2227-2228",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "Geothermal cost recovery through Sept 30, 2033; Gold Book update for geothermal",
+    "whatChanges": "Interior may charge geothermal applicants/lessees for processing and inspection costs through September 30, 2033 (reductions for hardship; collections usable only as provided in appropriations acts); report within 5 years. Interior must identify geothermal standard procedures within 1 year and publish an updated 'Gold Book' within 270 days thereafter; review every 5 years.",
+    "who": "Geothermal lessees; BLM",
+    "agency": "DOI (BLM)",
+    "sectors": [
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Geothermal processing and inspection cost recovery allowed through September 30, 2033",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P097",
+    "anchor": "P097",
+    "section": "Sec. 2229",
+    "title": "Div. B Title II Subtitle C - Geothermal",
+    "provision": "EPAct 2005 s.390 oil, gas and geothermal activities become non-major federal actions; no NEPA for those needing APDs; 5->10 yr look-back; 20-mile geothermal lines",
+    "whatChanges": "Converts EPAct s.390 statutory categorical exclusions for oil and gas into 'not a major Federal action' and extends them to geothermal (MLA or GSA exploration/development on BLM/USFS land); the s.390(b)(4) look-back for drilling in a developed field with prior NEPA is extended from 5 to 10 years; adds geothermal transmission/distribution lines up to 20 miles in a ROW corridor approved within 10 years; s.390(b) activities requiring an APD or geothermal drilling permit have no NEPA requirements (APD itself still required).",
+    "who": "Onshore oil and gas and geothermal operators on federal land; BLM; USFS; NEPA litigants",
+    "agency": "DOI (BLM); USDA (USFS)",
+    "sectors": [
+      "oil_gas",
+      "geothermal"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Listed oil, gas and geothermal activities treated as not a major federal action; look back period rises from 5 to 10 years",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BLM)",
+      "Agriculture (USFS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P098",
+    "anchor": "P098",
+    "section": "Sec. 2231",
+    "title": "Div. B Title II Subtitle D - Hydropower",
+    "provision": "FERC hydropower market-barriers report in 270 days",
+    "whatChanges": "FERC with DOE must report within 270 days (after technical conference and draft comment) on RTO, FERC and other barriers to conventional, pumped storage, conduit and emerging hydropower and compensation mechanisms.",
+    "who": "Hydropower and pumped storage owners/developers; RTOs",
+    "agency": "FERC; DOE",
+    "sectors": [
+      "hydro",
+      "storage"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": "2027-08-30",
+    "deadlineLabel": "about August 30, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "FERC and DOE report on hydropower market barriers within 270 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P099",
+    "anchor": "P099",
+    "section": "Sec. 2232",
+    "title": "Div. B Title II Subtitle D - Hydropower",
+    "provision": "FPA 4(e) mandatory conditions must be reasonably related to project effects",
+    "whatChanges": "Federal land-management agency conditions on hydropower licenses for reservations must be 'reasonably related to the effects of the project'.",
+    "who": "Hydropower licensees; USFS, BLM, BIA, other conditioning agencies; tribes",
+    "agency": "FERC; DOI; USDA",
+    "sectors": [
+      "hydro"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Land agency conditions on hydropower licenses limited to those reasonably related to project effects",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC",
+      "Interior",
+      "Agriculture"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P100",
+    "anchor": "P100",
+    "section": "Sec. 2233",
+    "title": "Div. B Title II Subtitle D - Hydropower",
+    "provision": "Hydro maintenance/alterations: only substantial alterations need FERC approval; NOPR in 90 days, final rule 180 days later",
+    "whatChanges": "FERC approval required only for substantial alterations not in conformity with approved plans; no approval for routine maintenance, repair, replacement or emergency temporary variances (extreme weather, disasters, equipment failure). FERC must issue a NOPR within 90 days (building on Docket RM26-3-000) and a final rule within 180 days after the NOPR. Dam safety authority preserved.",
+    "who": "Hydropower licensees; FERC",
+    "agency": "FERC",
+    "sectors": [
+      "hydro"
+    ],
+    "effective": "on enactment; standards via rule",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-03-03",
+    "deadlineLabel": "about March 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Hydropower routine maintenance needs no FERC approval; proposed rule within 90 days",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P101",
+    "anchor": "P101",
+    "section": "Sec. 2234",
+    "title": "Div. B Title II Subtitle D - Hydropower",
+    "provision": "Micro hydrokinetic (<=5 MW, non-impoundment) expedited 10-20 yr licenses; FERC decision in 1 year; rules with CEs in 180 days",
+    "whatChanges": "New FPA s.38: wave, tidal, current and in-stream hydrokinetic projects up to 5 MW (no impoundment) may get 10-20 year licenses via expedited process (application within 1 year of notice of intent; FERC final action within 1 year of application; joint agency schedule); FERC regulations with NEPA CEs within 180 days; report within 5 years or after 50 projects operate 1 year.",
+    "who": "Marine and river hydrokinetic developers",
+    "agency": "FERC",
+    "sectors": [
+      "hydro"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2027-06-01",
+    "deadlineLabel": "about June 1, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "Hydrokinetic projects to 5 megawatts get 10 to 20 year licenses in 1 year",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P102",
+    "anchor": "P102",
+    "section": "Sec. 2241-2242",
+    "title": "Div. B Title II Subtitle E - Hiring and Retention",
+    "provision": "FERC market-based pay plan within 1 year; FERC security staff",
+    "whatChanges": "FERC Chairman must develop and implement a compensation plan within 1 year, free of GS classification/pay caps, benchmarked to public and private labor markets; FERC may authorize employees to perform law enforcement duties to protect Commissioners.",
+    "who": "FERC staff; regulated entities (processing capacity)",
+    "agency": "FERC",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": "2027-12-03",
+    "deadlineLabel": "about December 3, 2027",
+    "clockKind": "calendar",
+    "plainTitle": "FERC develops a market-based pay plan within 1 year and may authorize security duties",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "FERC"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P103",
+    "anchor": "P103",
+    "section": "Sec. 2251",
+    "title": "Div. B Title II Subtitle F - Offshore Energy",
+    "provision": "OCSLA 8(p): 'unreasonable interference' standard; transmission ROWs through National Marine Sanctuaries; sanctuary permit term = ROW term",
+    "whatChanges": "OCS renewable/alternative-use approvals must prevent 'unreasonable interference with other uses' (was 'interference with reasonable uses'); Interior may, with Commerce, grant transmission ROWs within National Marine Sanctuaries, and sanctuary permits for cables last for the ROW term. IRA s.50265 offshore wind leasing conditions (tied to oil and gas leasing) unchanged.",
+    "who": "Offshore wind and offshore transmission developers; fisheries; NOAA",
+    "agency": "DOI (BOEM); Commerce (NOAA)",
+    "sectors": [
+      "wind",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Offshore renewable approvals prevent unreasonable interference with other uses; transmission rights-of-way through marine sanctuaries",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BOEM)",
+      "Commerce (NOAA)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P104",
+    "anchor": "P104",
+    "section": "Sec. 2252",
+    "title": "Div. B Title II Subtitle F - Offshore Energy",
+    "provision": "Offshore transmission: preferred OCS routes in 2 years; DOI lead agency; final ROW rule in 2 years; competitive or noncompetitive ROWs",
+    "whatChanges": "DOI and DOE identify preferred OCS cable routes and optimal points of interconnection within 2 years (review every 3 years); DOI is lead agency coordinating all federal authorizations for offshore transmission; DOI final OCSLA rule on offshore transmission authorizations within 2 years; OCSLA 8(p)(3) amended so ROWs may be issued competitively or noncompetitively (leases/easements remain competitive).",
+    "who": "Offshore wind, backbone transmission developers; coastal states; fisheries",
+    "agency": "DOI (BOEM); DOE",
+    "sectors": [
+      "wind",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "rulemaking",
+    "noLabel": false,
+    "deadlineDate": "2028-12-03",
+    "deadlineLabel": "about December 3, 2028",
+    "clockKind": "calendar",
+    "plainTitle": "Offshore transmission: preferred cable routes and final rule due in 2 years, Interior leads",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (BOEM)",
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P105",
+    "anchor": "P105",
+    "section": "Sec. 2261",
+    "title": "Div. B Title II Subtitle G - DOE Nuclear Transparency Act",
+    "provision": "DOE must post nuclear facility safety directive changes, safety analyses and authorizations within 72 hours; annual report Jan 31",
+    "whatChanges": "For Hazard Category 1-3 DOE nuclear facilities (incl. reactors authorized by DOE under AEA 110a, e.g. pilot programs), DOE posts announcements within 72 hours of altering directives/safety standards, issuing (preliminary) documented safety analyses (with redactions), or entering authorization agreements; annual report to Congress by January 31.",
+    "who": "DOE-authorized advanced reactor developers; DOE",
+    "agency": "DOE",
+    "sectors": [
+      "nuclear"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "recurring",
+    "plainTitle": "DOE posts nuclear facility safety changes within 72 hours and reports each January 31",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "DOE"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P106",
+    "anchor": "P106",
+    "section": "Sec. 2301(a)",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "SHPO/THPO program evaluations every 2 years; funding suspension and federal takeover for missed consultation timelines",
+    "whatChanges": "State programs evaluated every 2 years (was 4); a SHPO that does not regularly meet consultation timelines/metrics is inconsistent; disapproval suspends HPF grants and agreements; if not fixed within 2 years Interior assumes SHPO functions; fiscal audits at least every 4 years. New 54 USC 302707 applies parallel evaluation to tribal programs (THPOs) every 2 years, with written determination, technical assistance, >=180 days to submit a corrective plan, 2-year cure, then suspension of contracts/HPF grants; reinstatement process; agencies' duty to consult tribes preserved.",
+    "who": "State Historic Preservation Officers; Tribal Historic Preservation Officers; tribes",
+    "agency": "DOI (NPS); ACHP",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "guidance",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "recurring",
+    "plainTitle": "State historic preservation program evaluations every 2 years; funding suspended if timelines missed",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (NPS)",
+      "ACHP"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P107",
+    "anchor": "P107",
+    "section": "Sec. 2301(b)",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "NHPA s.106 narrowed: 'undertaking' requires federal permit + substantial control; excludes loans/grants (except DOT >$10M), routine work, ongoing operations",
+    "whatChanges": "Codifies definitions: undertaking = project needing a federal permit/license/approval and subject to substantial federal control; excludes portions without federal control, projects whose only federal involvement is a loan, loan guarantee, grant or other financial assistance (unless historic-preservation purpose; DOT projects >$10,000,000 still covered), routine repair/maintenance, surveys, safety alterations, non-discretionary acts, special use permit renewals/transfers, implementation of executed agreements, and continued operation after determination. Adverse effect limited to reasonably foreseeable, proximately caused direct alterations; visual/atmospheric/audible effects excluded unless they directly and significantly diminish eligibility; temporary effects excluded. APE excludes areas affected only by non-federal portions.",
+    "who": "All federally permitted projects, notably wind/solar/transmission with visual effects; tribes; SHPOs",
+    "agency": "All agencies; ACHP",
+    "sectors": [
+      "all",
+      "wind",
+      "solar",
+      "transmission"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Historic preservation review limited to projects with federal permit and substantial federal control",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "ACHP"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P108",
+    "anchor": "P108",
+    "section": "Sec. 2301(b)",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "s.106 timelines: undertaking determination 30 d; info 30 d; report 60 d; determination 90 d; +60 d consultation; ACHP 45 d; final 30 d; non-response 30/45 d",
+    "whatChanges": "Agency decides within 30 days whether an undertaking; solicits SHPO/THPO/tribe/NHO/local input with 30-day window; completes report and initiates consultation within 60 days; within 90 days decides (no properties; effects don't make property ineligible; or agency may in its sole discretion find other considerations outweigh preservation) or reaches agreement; if none, 60 more days consultation, then ACHP formal comments within 45 days and agency final determination within 30 days, which satisfies s.106. SHPO/THPO/tribal silence >30 days lets agency proceed; no substantive objection within 45 days -> proceed; agency may substitute ACHP for unresponsive SHPO/THPO. Mitigation limited to prudent, feasible measures within the APE. Phased determinations for corridors.",
+    "who": "SHPOs; THPOs; tribes; Native Hawaiian organizations; local governments; applicants",
+    "agency": "All agencies; ACHP",
+    "sectors": [
+      "all",
+      "transmission",
+      "wind",
+      "solar"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Historic preservation review timeline: 30, 60 and 90 day steps",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "ACHP"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P109",
+    "anchor": "P109",
+    "section": "Sec. 2301(b)",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "s.106 tied to NEPA schedule; applicant lawsuits for missed deadline; NEPA lead agency is s.106 lead; state/tribal program alternatives override federal",
+    "whatChanges": "For projects needing a NEPA document, s.106 consultation starts with NEPA review and must finish by the NEPA s.107(g) deadline (Interior may extend for extraordinary circumstances); otherwise SES supervisors spend >=50% of workweek remedying; applicants may sue in district court where project sits (decision 120 days; agency action within 90 days of order). NEPA lead agency presumed s.106 lead; Interior designates if agencies don't within 15 days. Draft NEPA documents may serve as the s.106 report. Agencies must develop program alternatives with ACHP; SHPO/THPO program alternatives take precedence over federal ones for same undertakings. Later National Register listings do not reopen review.",
+    "who": "Applicants; agencies; SHPOs/THPOs",
+    "agency": "All agencies; DOI; ACHP",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment",
+    "effectClass": "on_enactment_deliverable",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Historic preservation review runs with NEPA schedule; applicants can sue over missed deadlines",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "All federal agencies",
+      "Interior",
+      "ACHP"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P110",
+    "anchor": "P110",
+    "section": "Sec. 2301(b)",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "s.106 judicial review: 150 days, courts of appeals, direct harm, comment exhaustion, remand without vacatur",
+    "whatChanges": "s.106 claims barred unless filed within 150 days after the later of public release or notice to consulting parties, by a party with direct harm, and (for post-enactment comment periods) by a substantive commenter on the same issue (SHPO/THPO/tribe/local government exempt from harm/comment tests if they gave detailed written notice in consultation); original jurisdiction in the court of appeals for the circuit where the undertaking is located (NGA/FPA review preserved); substantial deference; only remedy remand without vacatur or injunction with <=180-day fix; preliminary injunctions only for likely violations of laws other than NHPA and NEPA; non-signatories cannot challenge programmatic agreement implementation.",
+    "who": "Tribes, preservation groups, local governments, project sponsors",
+    "agency": "Courts",
+    "sectors": [
+      "all"
+    ],
+    "effective": "on enactment (comment-exhaustion only for post-enactment comment periods)",
+    "effectClass": "conditional",
+    "movingClass": "courts",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Historic preservation claims barred after 150 days; direct harm required; remand without vacatur",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Courts"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P111",
+    "anchor": "P111",
+    "section": "Sec. 2302",
+    "title": "Div. B Title III - Historic Preservation",
+    "provision": "Historic Preservation Fund $200M/yr FY2027-2036; THPO database grants $20M/yr FY2027-2030",
+    "whatChanges": "Authorizes $200,000,000 per year FY2027-2036 for the Historic Preservation Fund (from HPF balance as of Sept 30, 2026 or general fund); new competitive grants for THPOs to build online databases of tribal program records and properties of traditional religious/cultural importance accessible to agencies and SHPOs for s.106 (FOIA-exempt; no forced public disclosure), $20,000,000 per year FY2027-2030; THPO grant reports within 90 days after fiscal year.",
+    "who": "SHPOs, THPOs, tribes",
+    "agency": "DOI (NPS)",
+    "sectors": [
+      "all"
+    ],
+    "effective": "subject to appropriations",
+    "effectClass": "conditional",
+    "movingClass": "appropriations",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": "per_project",
+    "plainTitle": "Historic Preservation Fund authorizes $200 million a year for 2027 through 2036",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Interior (NPS)"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  },
+  {
+    "id": "P112",
+    "anchor": "P112",
+    "section": "Sec. 3001",
+    "title": "Div. C - Survivor Justice Tax Prevention Act",
+    "provision": "Tax exclusion for non-punitive damages for sexual acts/contact (non-permitting)",
+    "whatChanges": "IRC 104(a)(2) excludes from gross income non-punitive damages received on account of sexual acts or sexual contact regardless of medical records; applies to decisions/agreements after enactment. Non-energy rider retaining H.R. 2347's original purpose.",
+    "who": "Taxpayers receiving such damages; IRS",
+    "agency": "Treasury/IRS",
+    "sectors": [],
+    "effective": "amounts received under decisions made and agreements entered into after enactment",
+    "effectClass": "conditional",
+    "movingClass": "none",
+    "noLabel": false,
+    "deadlineDate": null,
+    "deadlineLabel": null,
+    "clockKind": null,
+    "plainTitle": "Non-punitive damages for sexual acts or contact excluded from gross income; unrelated to permitting",
+    "effectDates": [],
+    "deliverables": [],
+    "agencyDisplay": [
+      "Treasury"
+    ],
+    "deadlineWhat": null,
+    "deadlineSectors": null
+  }
+]

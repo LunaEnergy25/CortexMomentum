@@ -11,7 +11,8 @@ export function captureUtm(search: string): void {
   const found: Utm = {};
   for (const k of KEYS) {
     const v = params.get(k);
-    if (v) found[k] = v.slice(0, 120);
+    const clean = v ? v.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 60) : "";
+    if (clean) found[k] = clean;
   }
   if (!Object.keys(found).length) return;
   try {

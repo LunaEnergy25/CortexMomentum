@@ -44,6 +44,17 @@ export default function InterconnectPage() {
             <p className="text-slate-300 leading-relaxed">{snapshot.summary}</p>
           </Link>
         )}
+        <Link
+          href="/interconnect/baaja"
+          className="block border border-slate-800 bg-slate-900/40 hover:border-slate-600 hover:bg-slate-900/70 transition-colors rounded-sm p-7 mb-8"
+        >
+          <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">Permitting law &middot; timeline</p>
+          <p className="text-xl font-serif font-semibold text-white mb-3 leading-snug">BAAJA: what happens next</p>
+          <p className="text-slate-300 text-base leading-relaxed mb-4">
+            The timeline for the new permitting law, 2027 to 2028, and what each date puts back on the table.
+          </p>
+          <p className="text-xs text-slate-500">Dated gates, with calendar files for each seat</p>
+        </Link>
         <div className="grid md:grid-cols-2 gap-6">
           {threads.map((t) => (
             <Link

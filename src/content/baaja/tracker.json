@@ -1,0 +1,1450 @@
+{
+  "meta": {
+    "asOf": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "title": "The new federal permitting law: dated gates, 2027-2028",
+    "dek": "What the law signed on December 3, 2026 (BAAJA, H.R. 2347) sets for utility, developer, data-center and grid-tech teams, and when each step comes due.",
+    "copyVersion": "ae8771fd00"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-10",
+      "text": "Page first published with the enacted text."
+    }
+  ],
+  "seats": [
+    {
+      "id": "utility",
+      "label": "Utility teams"
+    },
+    {
+      "id": "developer",
+      "label": "Developers"
+    },
+    {
+      "id": "datacenter",
+      "label": "Data-center teams"
+    },
+    {
+      "id": "vendor",
+      "label": "Storage and grid-tech vendors"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G001",
+      "date": "2027-01-01",
+      "dateLabel": "about January 1, 2027",
+      "title": "EIA revises its utility survey (Form 861) to report data-center sites separately",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "utility",
+        "datacenter"
+      ],
+      "reopens": {
+        "utility": [],
+        "developer": [],
+        "datacenter": [],
+        "vendor": []
+      }
+    },
+    {
+      "id": "G002",
+      "date": "2027-01-02",
+      "dateLabel": "about January 2, 2027",
+      "title": "Agencies list their categorical exclusions with CEQ",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "developer"
+      ],
+      "reopens": {
+        "utility": [],
+        "developer": [
+          "The text provides that an agency may adopt another agency's listed categorical exclusion after consultation and public documentation, so which exclusion applies to a pending application is back on the table."
+        ],
+        "datacenter": [],
+        "vendor": []
+      }
+    },
+    {
+      "id": "G003",
+      "date": "2027-03-03",
+      "dateLabel": "about March 3, 2027",
+      "title": "FERC revises data-center transmission pricing policy and issues a proposed rule",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "utility",
+        "datacenter",
+        "vendor"
+      ],
+      "reopens": {
+        "utility": [
+          "Once FERC publishes its proposal, data center customers' firm versus nonfirm service choice is the question the proposal puts to large load account and rates teams, as the law directs FERC to revise its 1994 transmission pricing policy statement around embedded plus incremental cost and a lower cost nonfirm option."
+        ],
+        "developer": [],
+        "datacenter": [
+          "Once FERC publishes its proposal, a data center's transmission charges and its firm versus nonfirm decision are the questions the proposal puts to the serving utility, as the law directs FERC to revise its 1994 transmission pricing policy statement around embedded plus incremental cost, with lower cost for nonfirm service."
+        ],
+        "vendor": [
+          "Data center customers' choice of nonfirm transmission service is back on the table once FERC publishes its proposal, because the law directs FERC to revise its 1994 transmission pricing policy statement, and what lower cost nonfirm service means in price terms depends on that revision."
+        ]
+      }
+    },
+    {
+      "id": "G004",
+      "date": "2027-06-01",
+      "dateLabel": "about June 1, 2027",
+      "title": "Agency review procedure updates, federal-land categorical exclusions, FERC regional and interregional planning rule, RTO behind-the-meter filings, DOE data-center community program; first disparate-treatment claims for projects with no environmental review",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "reopens": {
+        "utility": [
+          "Transmission planners and rates teams face reopened planning assumptions and cost allocation with the RTO and neighboring regions, as the law sets a FERC rule on regional and interregional planning with a common list of benefits and selected line costs allocated to beneficiaries."
+        ],
+        "developer": [
+          "How a permitting agency handles a pending application reopens for development teams, as agencies are due to update review procedures within 180 days of enactment and Interior and Agriculture are due to adopt federal land exclusions for low disturbance renewables, storage on disturbed land and grid work in existing rights of way."
+        ],
+        "datacenter": [
+          "For onsite units of 5 kilowatts to 5 megawatts, in aggregations of 100 kilowatts or more, market access becomes a question with each RTO, as the law sets RTO compliance filings on removing barriers that keep qualifying behind the meter batteries and fuel cells out of energy, capacity and ancillary markets."
+        ],
+        "vendor": [
+          "Each RTO's market access terms for aggregated behind the meter batteries and fuel cells of 5 kilowatts to 5 megawatts, in aggregations of 100 kilowatts or more, are back on the table because RTO compliance filings on removing the barriers that keep them out of wholesale markets are due."
+        ]
+      }
+    },
+    {
+      "id": "G005",
+      "date": "2027-09-09",
+      "dateLabel": "about September 9, 2027",
+      "title": "Disparate-treatment claims open for projects needing an environmental assessment or impact statement",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "developer"
+      ],
+      "reopens": {
+        "utility": [],
+        "developer": [
+          "The text creates a damages claim of 50 to 100 percent of the total reasonably expected cost of construction against a permitting agency that denies a project's permits in bad faith or delays them, where that conduct is part of an intentional pattern of disparate treatment by energy source."
+        ],
+        "datacenter": [],
+        "vendor": []
+      }
+    },
+    {
+      "id": "G006",
+      "date": "2027-12-03",
+      "dateLabel": "about December 3, 2027",
+      "title": "FERC rules on state referral of local transmission planning, grid-enhancing technologies and grid data; interconnection-queue rulemaking starts; pilot of a shared federal permitting data system",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "reopens": {
+        "utility": [
+          "The state commission's decision to refer a public utility's local transmission planning to a joint FERC and state review is back on the table because the law sets a FERC rule, due within one year, creating that referral route."
+        ],
+        "developer": [
+          "For developers waiting on interconnection studies, the utility's and RTO's study process is back in question, as the law starts a FERC rulemaking on AI and automation in queue studies and sets a 15 day duty to supply requested grid data."
+        ],
+        "datacenter": [
+          "For sites counting on new generation or storage, the transmission provider's study process for those interconnection requests reopens, as the law starts a FERC rulemaking to revise the pro forma Large Generator Interconnection Procedures with AI, machine learning and automation in queue studies."
+        ],
+        "vendor": [
+          "A transmission owning utility's choice of line technology and conductors turns on a benefit and cost comparison, as the law calls for a FERC order or rule on using grid enhancing advanced transmission technologies, including best available class conductors, whenever benefits would exceed costs.",
+          "Study software and grid data vendors see the transmission provider's interconnection study method reopen, as the law starts a FERC rulemaking on AI and automation in queue studies and sets a grid data rule."
+        ]
+      }
+    },
+    {
+      "id": "G007",
+      "date": "2027-12-31",
+      "dateLabel": "December 31, 2027",
+      "title": "Deadline for state rules on extra water-quality certification materials",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "developer"
+      ],
+      "reopens": {
+        "utility": [],
+        "developer": [
+          "A state water agency's decision on what a certification applicant submits beyond the law's list is back on the table because the law sets a date for state regulations on additional materials."
+        ],
+        "datacenter": [],
+        "vendor": []
+      }
+    },
+    {
+      "id": "G008",
+      "date": "2028-06-03",
+      "dateLabel": "about June 3, 2028",
+      "title": "FERC consolidated interconnection and planning rule due; the text deems RTO rules that keep qualifying behind-the-meter units out of markets not just and reasonable",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "reopens": {
+        "utility": [
+          "How generation and storage developers bring interconnection requests in each RTO reopens for utility interconnection and planning teams, as the law sets a FERC rule for a consolidated process with published interconnection locations, upfront fixed per megawatt fees and a single decision point."
+        ],
+        "developer": [
+          "Siting and queue strategy meet a new RTO process with published generation and storage interconnection locations, an upfront fixed per megawatt fee for each location and a single decision point, under a FERC rule due 18 months after enactment."
+        ],
+        "datacenter": [
+          "From 18 months after enactment, RTO rules that keep a site's qualifying onsite units of 5 kilowatts to 5 megawatts, in aggregations of 100 kilowatts or more, out of wholesale markets are deemed not just and reasonable, which reopens each RTO's market terms for those units."
+        ],
+        "vendor": [
+          "Generation and storage developers' route into each RTO reopens, as the law sets a FERC rule for a consolidated interconnection and planning process with published generation and storage interconnection locations, upfront per megawatt fees and a single decision point."
+        ]
+      }
+    },
+    {
+      "id": "G009",
+      "date": "2028-12-03",
+      "dateLabel": "about December 3, 2028",
+      "title": "RTO consolidated interconnection and planning filings and regional planning process filings due",
+      "status": "upcoming",
+      "statusAsOf": "2026-12-10",
+      "seats": [],
+      "reopens": {
+        "utility": [],
+        "developer": [],
+        "datacenter": [],
+        "vendor": []
+      }
+    }
+  ],
+  "notDecided": [
+    {
+      "id": "P004",
+      "plainTitle": "Federal agencies update NEPA procedures within 180 days of enactment",
+      "section": "Sec. 1103",
+      "provision": "Agency NEPA procedures update within 180 days",
+      "movingClass": "rulemaking",
+      "agency": "All agencies; CEQ",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "All federal agencies, CEQ"
+    },
+    {
+      "id": "P020",
+      "plainTitle": "Agencies list categorical exclusions to CEQ within 30 days; public record and cross-agency adoption",
+      "section": "Sec. 1108",
+      "provision": "CE inventory to CEQ in 30 days; public CE record; cross-agency CE adoption",
+      "movingClass": "guidance",
+      "agency": "CEQ; all agencies",
+      "deadlineLabel": "about January 2, 2027",
+      "nextDateLabel": "about January 2, 2027",
+      "nextActor": "CEQ, All federal agencies"
+    },
+    {
+      "id": "P025",
+      "plainTitle": "NEPA data standards in 60 days, agency plans in 90, guidance in 120",
+      "section": "Sec. 1121",
+      "provision": "eNEPA data standards (60 d), guidance (120 d), agency gap reports (90 d), implementation (180 d)",
+      "movingClass": "guidance",
+      "agency": "CEQ; OMB; GSA; FPISC",
+      "deadlineLabel": "about February 1, 2027",
+      "nextDateLabel": "about February 1, 2027",
+      "nextActor": "CEQ, OMB, GSA, FPISC"
+    },
+    {
+      "id": "P026",
+      "plainTitle": "Permitting data system and portal: pilot within 1 year, full by December 1, 2028",
+      "section": "Sec. 1121",
+      "provision": "ePermit unified interagency data system and authorization portal (pilot 1 yr; full by Dec 1, 2028); CEQ authorization $5M/yr",
+      "movingClass": "appropriations",
+      "agency": "CEQ; GSA",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "CEQ, GSA"
+    },
+    {
+      "id": "P028",
+      "plainTitle": "Permitting Improvement Fund authorizes $20 million a year for fiscal years 2027 through 2033",
+      "section": "Sec. 1133",
+      "provision": "Permitting Improvement Fund: $20M/yr FY2027-2033 (authorization)",
+      "movingClass": "appropriations",
+      "agency": "CEQ",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P030",
+      "plainTitle": "New requirements for finalizing water quality criteria and defining waters of the United States",
+      "section": "Sec. 1201",
+      "provision": "Water quality criteria via APA rulemaking; WOTUS definition and criteria reviewable in courts of appeals",
+      "movingClass": "rulemaking",
+      "agency": "EPA",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P032",
+      "plainTitle": "Water quality certification: set steps and a one year limit, then waiver",
+      "section": "Sec. 1202",
+      "provision": "401 procedures: prefiling meeting 30/60 d; receipt 3 d; completeness 90 d; max 1 year then waiver",
+      "movingClass": "rulemaking",
+      "agency": "EPA; states/tribes; federal licensing agencies",
+      "deadlineLabel": "December 31, 2027",
+      "nextDateLabel": "December 31, 2027",
+      "nextActor": "EPA, States and tribes, Federal licensing agencies"
+    },
+    {
+      "id": "P034",
+      "plainTitle": "State water discharge permits run 10 years instead of five",
+      "section": "Sec. 1203",
+      "provision": "NPDES permit term 5 -> 10 years (state programs)",
+      "movingClass": "rulemaking",
+      "agency": "EPA; states",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P041",
+      "plainTitle": "Interior proposes a rule within 270 days letting states take over endangered species consultation",
+      "section": "Sec. 1304",
+      "provision": "State assumption of ESA s.7 consultation (new s.7A); proposed rule in 270 days",
+      "movingClass": "rulemaking",
+      "agency": "DOI/FWS",
+      "deadlineLabel": "about August 30, 2027",
+      "nextDateLabel": "about August 30, 2027",
+      "nextActor": "Interior, FWS"
+    },
+    {
+      "id": "P044",
+      "plainTitle": "Authorizes $150 million a year for 2027 through 2031 for endangered species consultation",
+      "section": "Sec. 1307",
+      "provision": "ESA s.7 / state program authorization $150M/yr FY2027-2031",
+      "movingClass": "appropriations",
+      "agency": "FWS",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P045",
+      "plainTitle": "Coastal state grant program: $50 million a year authorized for fiscal 2028 through 2032",
+      "section": "Sec. 1308",
+      "provision": "NFWF Coastal State Fund $50M/yr FY2028-2032",
+      "movingClass": "appropriations",
+      "agency": "NFWF; Treasury",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "NFWF, Treasury"
+    },
+    {
+      "id": "P051",
+      "plainTitle": "NRC can issue licenses without a hearing if none is requested; informal hearing procedures",
+      "section": "Sec. 1501",
+      "provision": "NRC mandatory uncontested hearing eliminated; informal adjudication",
+      "movingClass": "rulemaking",
+      "agency": "NRC",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P052",
+      "plainTitle": "Uranium enrichment plants can start building before a license; NRC rules in 180 days",
+      "section": "Sec. 1502",
+      "provision": "At-risk construction of uranium enrichment facilities before license; NRC rules in 180 days",
+      "movingClass": "rulemaking",
+      "agency": "NRC",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "NRC"
+    },
+    {
+      "id": "P055",
+      "plainTitle": "Prescribed fire counts as an exceptional event; EPA proposed rule in 270 days",
+      "section": "Sec. 1601",
+      "provision": "Clean Air Act exceptional events incl. prescribed fire; EPA proposed rule 270 days, final +180; 1-year deemed approval",
+      "movingClass": "rulemaking",
+      "agency": "EPA",
+      "deadlineLabel": "about August 30, 2027",
+      "nextDateLabel": "about August 30, 2027",
+      "nextActor": "EPA"
+    },
+    {
+      "id": "P056",
+      "plainTitle": "Brownfields program authorized at $200 million a year through 2031, with larger grant caps",
+      "section": "Sec. 1602",
+      "provision": "Brownfields reauthorization $200M/yr FY2027-2031; higher grant caps",
+      "movingClass": "appropriations",
+      "agency": "EPA",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P057",
+      "plainTitle": "Brownfields audits, reports and permitting guidance, with deadlines from 1 year to 2032",
+      "section": "Sec. 1602",
+      "provision": "Brownfields studies, IG audits and permitting guidance",
+      "movingClass": "guidance",
+      "agency": "EPA; GAO",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "EPA, GAO"
+    },
+    {
+      "id": "P058",
+      "plainTitle": "FERC backstop siting rules cover transmission of not less than 230 kilovolts",
+      "section": "Sec. 2101(a)-(b)",
+      "provision": "FERC backstop siting: corridor (NIETC) prerequisite removed; 'may' -> 'shall'; >=230 kV; 45-day comment",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P061",
+      "plainTitle": "Backstop-qualifying transmission lines allocate costs to beneficiaries, roughly in proportion to benefits",
+      "section": "Sec. 2101(e)",
+      "provision": "Cost allocation for backstop-qualifying lines: beneficiary pays, roughly commensurate; no allocation to non/trivial beneficiaries",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P062",
+      "plainTitle": "Deadline for transmission permit coordination rules reset to 18 months after enactment",
+      "section": "Sec. 2101(f)",
+      "provision": "FERC lead agency for transmission permits; 401 and state approvals reviewable in courts of appeals; coordination rules in 18 months",
+      "movingClass": "rulemaking",
+      "agency": "FERC; DOI",
+      "deadlineLabel": "about June 3, 2028",
+      "nextDateLabel": "about June 3, 2028",
+      "nextActor": "FERC, Interior"
+    },
+    {
+      "id": "P067",
+      "plainTitle": "Directs FERC within 180 days to require regional and interregional transmission planning",
+      "section": "Sec. 2103 (FPA 225)",
+      "provision": "Mandatory regional and interregional transmission planning: FERC rule 180 days; plans in 2 years; 4-year cycles",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P068",
+      "plainTitle": "Interregional transmission costs go to beneficiaries, roughly in proportion to benefits; no-benefit customers protected",
+      "section": "Sec. 2103 (FPA 225(g))",
+      "provision": "Interregional cost allocation: beneficiary pays; no-benefit customers protected",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P069",
+      "plainTitle": "States can refer local transmission planning to FERC; penalties up to $5 million",
+      "section": "Sec. 2104 (FPA 226)",
+      "provision": "State referral of utility local transmission planning to FERC; ROE cuts, prudence loss, $5M/facility penalties",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P071",
+      "plainTitle": "Combined generation and transmission planning: FERC rule in 18 months, filings in 2 years",
+      "section": "Sec. 2106 (FPA 228)",
+      "provision": "Consolidated generation-interconnection and transmission planning: FERC rule 18 months; filings 2 years; 2-year cycles",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about June 3, 2028",
+      "nextDateLabel": "about June 3, 2028",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P072",
+      "plainTitle": "Directs FERC within 90 days to revise its 1994 transmission pricing policy statement around embedded cost plus a reasonable assessment of incremental cost for data centers",
+      "section": "Sec. 2107(a)",
+      "provision": "Data center transmission pricing: FERC revises 1994 policy in 90 days (embedded + incremental cost); NOPR; final rule 1 year after NOPR",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about March 3, 2027",
+      "nextDateLabel": "about March 3, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P074",
+      "plainTitle": "After 18 months, the text deems RTO rules barring behind the meter resources from markets unjust and unreasonable",
+      "section": "Sec. 2108 (FPA 3, 230)",
+      "provision": "Behind-the-meter DER aggregations (5 kW-5 MW units, >=100 kW aggregations) must be allowed in RTO markets 18 months after enactment",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "RTOs and ISOs"
+    },
+    {
+      "id": "P076",
+      "plainTitle": "DOE voluntary program for local permitting of solar, batteries and electric vehicle chargers",
+      "section": "Sec. 2108(e)",
+      "provision": "DOE voluntary streamlined local permitting program for rooftop solar, batteries, EV chargers ($20M/yr FY2026-2031)",
+      "movingClass": "appropriations",
+      "agency": "DOE",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "DOE"
+    },
+    {
+      "id": "P077",
+      "plainTitle": "FERC rule in 1 year requires advanced grid technologies where benefits exceed costs",
+      "section": "Sec. 2109 (FPA 232)",
+      "provision": "Grid-enhancing technologies and advanced conductors mandatory when benefit-cost >1; presumption of prudence; FERC rule 1 year",
+      "movingClass": "rulemaking",
+      "agency": "FERC; DOE",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "FERC, DOE"
+    },
+    {
+      "id": "P078",
+      "plainTitle": "FERC rulemaking on automation in interconnection queue studies in 1 year, every 4 years",
+      "section": "Sec. 2110",
+      "provision": "Interconnection queues: FERC rulemaking within 1 year on AI/automation in studies; repeated every 4 years",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P079",
+      "plainTitle": "Grid users supply study data within 15 days; FERC rule in 1 year",
+      "section": "Sec. 2111 (FPA 233)",
+      "provision": "Grid data access: bulk-system data within 15 days for interconnection/planning studies; FERC rule 1 year; DOE/FERC automation spec 1 year",
+      "movingClass": "rulemaking",
+      "agency": "FERC; DOE",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "FERC, DOE"
+    },
+    {
+      "id": "P082",
+      "plainTitle": "DOE data center community assistance program and toolkit within 180 days",
+      "section": "Sec. 2117",
+      "provision": "DOE Data Center Community Assistance Program and Toolkit within 180 days",
+      "movingClass": "appropriations",
+      "agency": "DOE",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "DOE"
+    },
+    {
+      "id": "P086",
+      "plainTitle": "Tribes can grant rights-of-way under approved tribal regulations; lease term caps removed",
+      "section": "Sec. 2212",
+      "provision": "Tribal leasing term limits removed; tribes may grant rights-of-way without BIA approval under approved tribal regulations",
+      "movingClass": "rulemaking",
+      "agency": "DOI (BIA)",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P088",
+      "plainTitle": "Low-disturbance renewable categorical exclusions due in 180 days; BLM review standards in 2 years",
+      "section": "Sec. 2213(c),(e)",
+      "provision": "Renewable low-disturbance categorical exclusions in 180 days; BLM review standards in 2 years",
+      "movingClass": "rulemaking",
+      "agency": "DOI (BLM); USDA (USFS)",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "Interior (BLM), Agriculture (USFS)"
+    },
+    {
+      "id": "P089",
+      "plainTitle": "Categorical exclusions for grid projects on federal land due within 180 days",
+      "section": "Sec. 2214",
+      "provision": "Grid project categorical exclusions on federal land within 180 days",
+      "movingClass": "rulemaking",
+      "agency": "DOI (BLM); USDA (USFS)",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "Interior (BLM), Agriculture (USFS)"
+    },
+    {
+      "id": "P090",
+      "plainTitle": "Hardrock mill sites up to 5 acres each in operating plans, $400 annual fee",
+      "section": "Sec. 2215",
+      "provision": "Hardrock mining: unlimited 5-acre mill sites in plan of operations ($400/yr fee); acquired-land hardrock leasing; Abandoned Hardrock Mine Fund",
+      "movingClass": "appropriations",
+      "agency": "DOI (BLM); USDA (USFS)",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P091",
+      "plainTitle": "Geothermal observation test wells: categorical exclusion developed within 1 year",
+      "section": "Sec. 2221",
+      "provision": "Geothermal observation test projects: CE within 1 year; casual use not major action",
+      "movingClass": "rulemaking",
+      "agency": "DOI (BLM); USDA (USFS)",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "Interior (BLM), Agriculture (USFS)"
+    },
+    {
+      "id": "P094",
+      "plainTitle": "Interior appoints a geothermal ombudsman and permitting task force within 60 days",
+      "section": "Sec. 2224",
+      "provision": "BLM Geothermal Ombudsman and Permitting Task Force within 60 days",
+      "movingClass": "appropriations",
+      "agency": "DOI (BLM)",
+      "deadlineLabel": "about February 1, 2027",
+      "nextDateLabel": "about February 1, 2027",
+      "nextActor": "Interior (BLM)"
+    },
+    {
+      "id": "P096",
+      "plainTitle": "Geothermal processing and inspection cost recovery allowed through September 30, 2033",
+      "section": "Sec. 2227-2228",
+      "provision": "Geothermal cost recovery through Sept 30, 2033; Gold Book update for geothermal",
+      "movingClass": "appropriations",
+      "agency": "DOI (BLM)",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "Interior (BLM)"
+    },
+    {
+      "id": "P100",
+      "plainTitle": "Hydropower routine maintenance needs no FERC approval; proposed rule within 90 days",
+      "section": "Sec. 2233",
+      "provision": "Hydro maintenance/alterations: only substantial alterations need FERC approval; NOPR in 90 days, final rule 180 days later",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about March 3, 2027",
+      "nextDateLabel": "about March 3, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P101",
+      "plainTitle": "Hydrokinetic projects to 5 megawatts get 10 to 20 year licenses in 1 year",
+      "section": "Sec. 2234",
+      "provision": "Micro hydrokinetic (<=5 MW, non-impoundment) expedited 10-20 yr licenses; FERC decision in 1 year; rules with CEs in 180 days",
+      "movingClass": "rulemaking",
+      "agency": "FERC",
+      "deadlineLabel": "about June 1, 2027",
+      "nextDateLabel": "about June 1, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P102",
+      "plainTitle": "FERC develops a market-based pay plan within 1 year and may authorize security duties",
+      "section": "Sec. 2241-2242",
+      "provision": "FERC market-based pay plan within 1 year; FERC security staff",
+      "movingClass": "appropriations",
+      "agency": "FERC",
+      "deadlineLabel": "about December 3, 2027",
+      "nextDateLabel": "about December 3, 2027",
+      "nextActor": "FERC"
+    },
+    {
+      "id": "P104",
+      "plainTitle": "Offshore transmission: preferred cable routes and final rule due in 2 years, Interior leads",
+      "section": "Sec. 2252",
+      "provision": "Offshore transmission: preferred OCS routes in 2 years; DOI lead agency; final ROW rule in 2 years; competitive or noncompetitive ROWs",
+      "movingClass": "rulemaking",
+      "agency": "DOI (BOEM); DOE",
+      "deadlineLabel": "about December 3, 2028",
+      "nextDateLabel": "about December 3, 2028",
+      "nextActor": "Interior (BOEM), DOE"
+    },
+    {
+      "id": "P106",
+      "plainTitle": "State historic preservation program evaluations every 2 years; funding suspended if timelines missed",
+      "section": "Sec. 2301(a)",
+      "provision": "SHPO/THPO program evaluations every 2 years; funding suspension and federal takeover for missed consultation timelines",
+      "movingClass": "guidance",
+      "agency": "DOI (NPS); ACHP",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    },
+    {
+      "id": "P111",
+      "plainTitle": "Historic Preservation Fund authorizes $200 million a year for 2027 through 2036",
+      "section": "Sec. 2302",
+      "provision": "Historic Preservation Fund $200M/yr FY2027-2036; THPO database grants $20M/yr FY2027-2030",
+      "movingClass": "appropriations",
+      "agency": "DOI (NPS)",
+      "deadlineLabel": null,
+      "nextDateLabel": null,
+      "nextActor": null
+    }
+  ],
+  "sources": [
+    {
+      "id": "utility-1",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "label": "The law's full text as signed (H.R. 2347, the Senate-passed version the House agreed to without change)",
+      "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.pdf",
+      "group": "primary"
+    },
+    {
+      "id": "utility-2",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "label": "The White House, \"Congressional Bill H.R. 2347 Signed into Law,\" December 3, 2026",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+      "group": "primary"
+    },
+    {
+      "id": "utility-3",
+      "seats": [
+        "utility",
+        "datacenter",
+        "vendor"
+      ],
+      "label": "FERC, 1994 transmission pricing policy statement, October 26, 1994",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1994-11-03/html/94-27091.htm",
+      "group": "primary"
+    },
+    {
+      "id": "utility-7",
+      "seats": [
+        "utility",
+        "developer",
+        "datacenter",
+        "vendor"
+      ],
+      "label": "FERC, \"Electric Power Markets: ERCOT.\"",
+      "url": "https://www.ferc.gov/industries-data/electric/electric-power-markets/ercot",
+      "group": "primary"
+    },
+    {
+      "id": "developer-4",
+      "seats": [
+        "developer",
+        "vendor"
+      ],
+      "label": "FERC, \"Explainer on the Interconnection Final Rule\" (Order No. 2023)",
+      "url": "https://www.ferc.gov/explainer-interconnection-final-rule",
+      "group": "primary"
+    },
+    {
+      "id": "vendor-4",
+      "seats": [
+        "vendor"
+      ],
+      "label": "FERC, \"FERC Order No. 2222 Explainer: Facilitating Participation in Electricity Markets by Distributed Energy Resources.\"",
+      "url": "https://www.ferc.gov/ferc-order-no-2222-explainer-facilitating-participation-electricity-markets-distributed-energy",
+      "group": "primary"
+    },
+    {
+      "id": "vendor-8",
+      "seats": [
+        "vendor"
+      ],
+      "label": "FERC, Implementation of Dynamic Line Ratings, advance notice of proposed rulemaking, Federal Register, July 15, 2024",
+      "url": "https://www.federalregister.gov/documents/2024/07/15/2024-14666/implementation-of-dynamic-line-ratings",
+      "group": "primary"
+    },
+    {
+      "id": "vendor-11",
+      "seats": [
+        "vendor"
+      ],
+      "label": "ERCOT, news release, June 18, 2026, on PUCT approval of ERCOT's large-load batch study process",
+      "url": "https://www.ercot.com/news/release/06182026-puct-approves-ercots",
+      "group": "primary"
+    },
+    {
+      "id": "utility-4",
+      "seats": [
+        "utility",
+        "datacenter"
+      ],
+      "label": "White & Case, \"FERC orders grid operators to promptly revise or justify interconnection rules for data centres,\" June 2026; FERC fact sheet on items E-7 to E-12, June 18, 2026",
+      "url": "https://www.whitecase.com/insight-alert/ferc-orders-grid-operators-promptly-revise-or-justify-interconnection-rules-data",
+      "group": "background"
+    },
+    {
+      "id": "utility-5",
+      "seats": [
+        "utility",
+        "datacenter"
+      ],
+      "label": "Grid Strategies, \"Grid Funding from Data Centers in BAAJA,\" 2026, as reported by TechTarget",
+      "url": "https://gridstrategiesllc.com/grid-funding-from-data-centers-in-baaja/",
+      "group": "background"
+    },
+    {
+      "id": "utility-6",
+      "seats": [
+        "utility",
+        "vendor"
+      ],
+      "label": "White & Case, \"Transmission planning reforms finalized: FERC Order No. 1920,\" May 2024",
+      "url": "https://www.whitecase.com/insight-alert/transmission-planning-reforms-finalized-ferc-order-no-1920",
+      "group": "background"
+    },
+    {
+      "id": "developer-3",
+      "seats": [
+        "developer"
+      ],
+      "label": "Akin Gump, \"A Look at the Permitting Provisions in the Fiscal Responsibility Act,\" 2023",
+      "url": "https://www.akingump.com/en/insights/alerts/a-look-at-the-permitting-provisions-in-the-fiscal-responsibility-act",
+      "group": "background"
+    },
+    {
+      "id": "developer-5",
+      "seats": [
+        "developer",
+        "vendor"
+      ],
+      "label": "Orrick, \"FERC Finalizes Rule Adopting Interconnection Reforms,\" August 2023",
+      "url": "https://www.orrick.com/en/Insights/2023/08/FERC-Finalizes-Rule-Adopting-Interconnection-Reforms",
+      "group": "background"
+    },
+    {
+      "id": "vendor-5",
+      "seats": [
+        "vendor"
+      ],
+      "label": "JD Supra, \"DER Aggregations in RTO/ISO Markets: An Update.\"",
+      "url": "https://jdsupra.com/legalnews/der-aggregations-in-rto-iso-markets-an-6757679",
+      "group": "background"
+    }
+  ],
+  "textVersion": [
+    {
+      "id": "G000",
+      "text": "H.R. 2347; Senate text first introduced as S. 5653 and materially changed before passage. The version read here is the Senate-passed text (S.Amdt. 6883, passed the Senate 11/19/2026), which the House agreed to without change on 12/01/2026; it was signed into law on December 3, 2026."
+    },
+    {
+      "id": "P113",
+      "text": "Data center cost provisions are in Sec. 2107 (FERC pricing policy and the new Federal Power Act section)."
+    },
+    {
+      "id": "P114",
+      "text": "The text provides that challenges to biological opinions must generally be filed within 150 days (Sec. 1305, new ESA section 7(n))."
+    }
+  ],
+  "sectors": [
+    {
+      "id": "transmission",
+      "label": "Transmission",
+      "count": 33
+    },
+    {
+      "id": "wind",
+      "label": "Wind",
+      "count": 14
+    },
+    {
+      "id": "solar",
+      "label": "Solar",
+      "count": 13
+    },
+    {
+      "id": "geothermal",
+      "label": "Geothermal",
+      "count": 12
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "count": 11
+    },
+    {
+      "id": "gas_pipeline",
+      "label": "Gas pipelines",
+      "count": 9
+    },
+    {
+      "id": "data_center",
+      "label": "Data centers",
+      "count": 8
+    },
+    {
+      "id": "hydro",
+      "label": "Hydropower",
+      "count": 8
+    },
+    {
+      "id": "oil_gas",
+      "label": "Oil and gas",
+      "count": 6
+    },
+    {
+      "id": "nuclear",
+      "label": "Nuclear",
+      "count": 6
+    },
+    {
+      "id": "mining",
+      "label": "Mining",
+      "count": 4
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing",
+      "count": 2
+    },
+    {
+      "id": "all",
+      "label": "Every project",
+      "count": 65
+    }
+  ],
+  "sectorReads": {
+    "transmission": {
+      "lines": [
+        {
+          "rowId": "T001",
+          "text": "Directs FERC to issue backstop permits for interstate lines of 230 kilovolts or more when state conditions are met, and drops corridor designation.",
+          "medium": true,
+          "ledger": [
+            "P058"
+          ]
+        },
+        {
+          "rowId": "T053",
+          "text": "Requires FERC within 180 days to order regional and interregional planning, with processes filed within 2 years; costs go to beneficiaries, not customers with no or trivial benefit.",
+          "medium": false,
+          "ledger": [
+            "P067",
+            "P068"
+          ]
+        },
+        {
+          "rowId": "T003",
+          "text": "Treats capacity work on existing lines inside the existing right of way, such as reconductoring, as outside NEPA and federal historic review.",
+          "medium": true,
+          "ledger": [
+            "P064"
+          ]
+        },
+        {
+          "rowId": "T063",
+          "text": "Directs use of grid enhancing advanced transmission technologies, including transmission conductors in the best available class, whenever the benefits of doing so would exceed the costs.",
+          "medium": false,
+          "ledger": [
+            "P077"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T004",
+        "text": "about March 3, 2027: FERC revises its data center transmission pricing policy and issues a proposed rule",
+        "medium": false,
+        "ledger": [
+          "G003",
+          "P072"
+        ]
+      },
+      "nextDateNote": {
+        "text": "Provision P081 lists about January 1, 2027 under this sector; that date applies only to its EIA survey item for data center sites.",
+        "ledger": [
+          "P081",
+          "G001"
+        ]
+      }
+    },
+    "wind": {
+      "lines": [
+        {
+          "rowId": "T054",
+          "text": "Bars agencies from revoking or suspending permits in effect on or after November 6, 2026 for fully permitted non federal projects, except on listed grounds such as a court order, fraud, material breach, urgent harm, the holder's request, or as applicable law or regulation allows; for bad faith, sets damages of 25 to 50 percent of development and construction costs.",
+          "medium": false,
+          "ledger": [
+            "P047",
+            "P048"
+          ]
+        },
+        {
+          "rowId": "T006",
+          "text": "Gives Interior and DOE 2 years to identify preferred offshore cable routes, names Interior lead agency, and lets cable rights of way issue competitively or not.",
+          "medium": false,
+          "ledger": [
+            "P104"
+          ]
+        },
+        {
+          "rowId": "T007",
+          "text": "Narrows the federal historic review law to projects with a federal permit and substantial federal control, and excludes visual effects unless they directly and significantly diminish eligibility.",
+          "medium": false,
+          "ledger": [
+            "P107"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T008",
+        "text": "about June 1, 2027: Interior and Agriculture adopt categorical exclusions for low disturbance renewable work; first disparate treatment claims open for projects with no environmental review",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P088",
+          "P049"
+        ]
+      }
+    },
+    "solar": {
+      "lines": [
+        {
+          "rowId": "T009",
+          "text": "Has Interior and Agriculture adopt categorical exclusions within 180 days for low disturbance renewable work, including solar on structures, parking lots or under 10 acres of disturbed land.",
+          "medium": false,
+          "ledger": [
+            "P088"
+          ]
+        },
+        {
+          "rowId": "T055",
+          "text": "For behind the meter systems of 5 kilowatts to 5 megawatts in aggregations of 100 kilowatts or more, the text deems RTO rules barring them from energy, capacity or ancillary markets unjust and unreasonable from 18 months after enactment.",
+          "medium": false,
+          "ledger": [
+            "P074"
+          ]
+        },
+        {
+          "rowId": "T011",
+          "text": "Requires Interior and Agriculture to declare eligible federal right of way applications complete within 30 days, with an environmental impact statement notice due 90 days after completeness.",
+          "medium": false,
+          "ledger": [
+            "P087"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T012",
+        "text": "about June 1, 2027: Interior and Agriculture adopt categorical exclusions for low disturbance renewable work; DOE runs its local permitting program for solar and batteries",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P088",
+          "P076"
+        ]
+      }
+    },
+    "geothermal": {
+      "lines": [
+        {
+          "rowId": "T013",
+          "text": "Runs the reduced geothermal royalty rate for 10 years from each facility's in service date, instead of the first 10 years of production under the lease.",
+          "medium": false,
+          "ledger": [
+            "P092"
+          ]
+        },
+        {
+          "rowId": "T014",
+          "text": "Sets annual BLM geothermal lease sales, up from every 2 years, with a same year replacement sale and drilling permit completeness decisions within 30 days.",
+          "medium": false,
+          "ledger": [
+            "P093"
+          ]
+        },
+        {
+          "rowId": "T056",
+          "text": "Treats listed geothermal exploration and development activities on BLM and Forest Service land as not a major federal action, with no NEPA requirements for the listed activities that need a drilling permit.",
+          "medium": false,
+          "ledger": [
+            "P097"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T016",
+        "text": "about February 1, 2027: Interior appoints a Geothermal Ombudsman and sets up a Geothermal Permitting Task Force",
+        "medium": false,
+        "ledger": [
+          "P094"
+        ]
+      }
+    },
+    "storage": {
+      "lines": [
+        {
+          "rowId": "T057",
+          "text": "For behind the meter storage of 5 kilowatts to 5 megawatts in aggregations of 100 kilowatts or more, the text deems RTO rules barring it from energy, capacity or ancillary markets unjust and unreasonable from 18 months after enactment.",
+          "medium": false,
+          "ledger": [
+            "P074"
+          ]
+        },
+        {
+          "rowId": "T018",
+          "text": "Requires FERC within 18 months to order each RTO to run a combined interconnection and planning process with published locations and fixed per megawatt fees.",
+          "medium": false,
+          "ledger": [
+            "P071"
+          ]
+        },
+        {
+          "rowId": "T019",
+          "text": "Requires Interior and Agriculture to adopt categorical exclusions within 180 days for storage on previously disturbed federal land and for grid work in approved corridors.",
+          "medium": false,
+          "ledger": [
+            "P089"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T020",
+        "text": "about June 1, 2027: Interior and Agriculture adopt categorical exclusions for storage on disturbed federal land; RTO filings on behind the meter market access",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P089",
+          "P074"
+        ]
+      }
+    },
+    "gas_pipeline": {
+      "lines": [
+        {
+          "rowId": "T021",
+          "text": "Treats repair, replacement and capacity additions to existing interstate gas pipelines in their right of way as outside NEPA and federal historic review.",
+          "medium": true,
+          "ledger": [
+            "P065"
+          ]
+        },
+        {
+          "rowId": "T022",
+          "text": "Limits state water quality certification for interstate gas pipelines to direct point source discharges, with action required within 9 months.",
+          "medium": false,
+          "ledger": [
+            "P033"
+          ]
+        },
+        {
+          "rowId": "T023",
+          "text": "Requires the Corps of Engineers to maintain nationwide permit 12 for pipelines and utility lines under 2 acres, and extends general permits from 5 to 10 years.",
+          "medium": false,
+          "ledger": [
+            "P036"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T058",
+        "text": "about June 1, 2027: first disparate treatment claims open for projects with no environmental review",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P049"
+        ]
+      },
+      "nextDateNote": {
+        "text": "Provision P081 lists about January 1, 2027 under this sector; that date applies only to its EIA survey item for data center sites.",
+        "ledger": [
+          "P081",
+          "G001"
+        ]
+      }
+    },
+    "data_center": {
+      "lines": [
+        {
+          "rowId": "T064",
+          "text": "Directs FERC within 90 days to revise its 1994 transmission pricing policy statement around embedded cost plus a reasonable assessment of incremental cost for data centers.",
+          "medium": false,
+          "ledger": [
+            "P072"
+          ]
+        },
+        {
+          "rowId": "T059",
+          "text": "For sites interconnecting on or after enactment, bars recovery of retail incremental costs of serving a data center from other customers, continues recovery if the site exits, and requires financial assurance before the utility builds.",
+          "medium": false,
+          "ledger": [
+            "P073"
+          ]
+        },
+        {
+          "rowId": "T060",
+          "text": "For behind the meter systems of 5 kilowatts to 5 megawatts in aggregations of 100 kilowatts or more, the text deems RTO rules barring them from energy, capacity or ancillary markets unjust and unreasonable from 18 months after enactment.",
+          "medium": false,
+          "ledger": [
+            "P074"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T061",
+        "text": "about January 1, 2027: the Energy Information Administration revises its utility survey (Form 861) to report data center sites separately; about March 3, 2027: FERC revises its data center transmission pricing policy statement and issues a proposed rule",
+        "medium": false,
+        "ledger": [
+          "G001",
+          "P081",
+          "G003",
+          "P072"
+        ]
+      }
+    },
+    "hydro": {
+      "lines": [
+        {
+          "rowId": "T029",
+          "text": "Requires federal land agency conditions on hydropower licenses to be reasonably related to the effects of the project.",
+          "medium": false,
+          "ledger": [
+            "P099"
+          ]
+        },
+        {
+          "rowId": "T030",
+          "text": "Limits FERC approval of hydropower alterations to substantial ones outside approved plans, with a proposed rule in 90 days and a final rule 180 days later.",
+          "medium": false,
+          "ledger": [
+            "P100"
+          ]
+        },
+        {
+          "rowId": "T031",
+          "text": "Sets a federal agency review period of up to 1 year for state water quality certification, after which certification is waived, and a completeness decision within 90 days.",
+          "medium": false,
+          "ledger": [
+            "P032"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T032",
+        "text": "about March 3, 2027: FERC issues a proposed rule on hydropower maintenance and alterations",
+        "medium": false,
+        "ledger": [
+          "P100"
+        ]
+      }
+    },
+    "oil_gas": {
+      "lines": [
+        {
+          "rowId": "T033",
+          "text": "Bars a federal drilling permit for wells on non federal surface where federal minerals are under 50 percent of the spacing unit; state and tribal rules still apply.",
+          "medium": false,
+          "ledger": [
+            "P085"
+          ]
+        },
+        {
+          "rowId": "T034",
+          "text": "Extends the look back for drilling in a developed field with prior NEPA review from 5 to 10 years, and treats listed activities as not major federal actions.",
+          "medium": false,
+          "ledger": [
+            "P097"
+          ]
+        },
+        {
+          "rowId": "T035",
+          "text": "Bars challenges to federal energy project authorizations filed more than 150 days after the decision is public, and caps remand periods at 180 days.",
+          "medium": false,
+          "ledger": [
+            "P084"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T036",
+        "text": "about June 1, 2027: first disparate treatment claims open for projects with no environmental review",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P049"
+        ]
+      }
+    },
+    "nuclear": {
+      "lines": [
+        {
+          "rowId": "T037",
+          "text": "Lets NRC issue construction permits and licenses without a hearing if no affected person requests one, on 30 days of Federal Register notice; any hearing uses informal procedures.",
+          "medium": false,
+          "ledger": [
+            "P051"
+          ]
+        },
+        {
+          "rowId": "T038",
+          "text": "Allows construction of enrichment facilities before a license, with at least 15 days notice to state, local and certain tribal governments; NRC regulations are due within 180 days.",
+          "medium": false,
+          "ledger": [
+            "P052"
+          ]
+        },
+        {
+          "rowId": "T039",
+          "text": "Exempts NRC reactor and fuel licensing from the new 90 and 120 day authorization deadlines and the 1 year deadline.",
+          "medium": false,
+          "ledger": [
+            "P053"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T040",
+        "text": "about June 1, 2027: NRC regulations on construction of enrichment facilities before a license are due",
+        "medium": false,
+        "ledger": [
+          "P052"
+        ]
+      }
+    },
+    "mining": {
+      "lines": [
+        {
+          "rowId": "T041",
+          "text": "Lets claimants locate as many 5 acre mill sites as reasonably necessary within an approved plan of operations, with a $400 annual fee per site.",
+          "medium": false,
+          "ledger": [
+            "P090"
+          ]
+        },
+        {
+          "rowId": "T042",
+          "text": "Limits the EPA veto under Clean Water Act section 404(c) to the period between a complete application and permit issuance, for applications submitted after enactment.",
+          "medium": false,
+          "ledger": [
+            "P035"
+          ]
+        },
+        {
+          "rowId": "T043",
+          "text": "Lets mining applicants sue over bad faith denials or delays that form a pattern of disparate treatment, with damages of 50 to 100 percent of construction cost.",
+          "medium": false,
+          "ledger": [
+            "P049"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T044",
+        "text": "about June 1, 2027: first disparate treatment claims open for projects with no environmental review",
+        "medium": false,
+        "ledger": [
+          "G004",
+          "P049"
+        ]
+      }
+    },
+    "manufacturing": {
+      "lines": [
+        {
+          "rowId": "T045",
+          "text": "Extends the state program Clean Water Act discharge permit term from five years to 10 years.",
+          "medium": true,
+          "ledger": [
+            "P034"
+          ]
+        },
+        {
+          "rowId": "T046",
+          "text": "Authorizes brownfields grants at $200,000,000 per year for fiscal 2027 to 2031, with remediation grants up to $1,000,000 per site, up from $500,000.",
+          "medium": false,
+          "ledger": [
+            "P056"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T047",
+        "text": "No sector specific date in the text; first general date: about January 2, 2027: agencies list their categorical exclusions with CEQ",
+        "medium": false,
+        "ledger": [
+          "G002",
+          "P020"
+        ]
+      }
+    },
+    "all": {
+      "lines": [
+        {
+          "rowId": "T048",
+          "text": "Sets 1 year for an environmental assessment and 2 years for an environmental impact statement, counted from the determination or the application complete notice, whichever is earlier.",
+          "medium": false,
+          "ledger": [
+            "P013",
+            "P014"
+          ]
+        },
+        {
+          "rowId": "T065",
+          "text": "Sets a 150 day limit for filing NEPA claims after an authorization is made public, for claims filed on or after enactment.",
+          "medium": false,
+          "ledger": [
+            "P022"
+          ]
+        },
+        {
+          "rowId": "T050",
+          "text": "Limits the remedy for a NEPA violation to remand without vacating, with up to 180 days to fix the review while the permit stays in effect.",
+          "medium": false,
+          "ledger": [
+            "P024"
+          ]
+        }
+      ],
+      "nextDate": {
+        "rowId": "T051",
+        "text": "about January 2, 2027: agencies list their categorical exclusions with CEQ",
+        "medium": false,
+        "ledger": [
+          "G002",
+          "P020"
+        ]
+      }
+    }
+  },
+  "seatNotes": {
+    "utility": [
+      {
+        "label": "Not tied to a date",
+        "text": "Large load account teams face new terms for data center sites interconnecting on or after enactment, as the law bars allocating or recovering a site's retail incremental cost in the rates of any customer other than the site's own computational load owner or operator.",
+        "ledger": [
+          "P073",
+          "S044"
+        ]
+      }
+    ]
+  }
+}
