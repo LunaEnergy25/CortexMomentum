@@ -1,6 +1,6 @@
 "use client";
 
-import { BookLink } from "@/components/CtaLinks";
+import { BookLink, ReadLink } from "@/components/CtaLinks";
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 
@@ -26,9 +26,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'Two parallel frames, one for each side that had to say yes.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A FOAK Private Credit fund offered a lower cost of capital, yet the market actively filtered out its term sheets. Standard diagnostics failed to uncover why due to the B2B &quot;Observer Effect&quot;&mdash;developers posture rather than reveal their true bottlenecks to capital providers.</p>
-        <p><strong className="text-white">The Architecture:</strong> We read the dark-funnel attention signal &mdash; the ratio of silent reactors to public commenters &mdash; bypassing sanitized market data. The root cause surfaced: the market was frozen between opposing boardroom fears. Founders were wary of cap-table dilution, while PE gatekeepers were wary of execution failure.</p>
-        <p><strong className="text-white">The Impact:</strong> We ran two parallel frames for the two audiences that had to say yes &mdash; &quot;cap-table protection&quot; for founders, &quot;risk-adjusted capital efficiency&quot; for the PE gatekeepers &mdash; so the facility could clear both reads.</p>
+        <p><strong className="text-white">The Situation:</strong> A FOAK Private Credit fund offered a lower cost of capital, yet the market actively filtered out its term sheets. Standard diagnostics failed to uncover why because developers tend to posture with capital providers rather than reveal their real bottlenecks.</p>
+        <p><strong className="text-white">What We Did:</strong> We read how competing credit arguments landed in public industry discussion (Layer-1 attention signal &mdash; not an interview finding). The pattern pointed to a likely root cause: a market frozen between opposing boardroom fears. Founders were wary of cap-table dilution, while PE gatekeepers were wary of execution failure.</p>
+        <p><strong className="text-white">The Outcome:</strong> We ran two parallel frames for the two audiences that had to say yes &mdash; &quot;cap-table protection&quot; for founders, &quot;risk-adjusted capital efficiency&quot; for the PE gatekeepers &mdash; so the facility could clear both reads.</p>
       </div>
     )
   },
@@ -40,9 +40,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'The supply-chain-risk reframe was adopted as the client’s internal committee narrative.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> Elephantech secured early capital based on flawless physics, but the enterprise pipeline stalled. The sales team relied on a monolithic pitch focused on &quot;Sustainability.&quot; Enterprise procurement&mdash;incentivized by supply chain stability&mdash;blocked the technology as an unnecessary &quot;Green Premium.&quot; Simultaneously, Quality Engineers viewed the drastic reduction in copper as a severe risk to system reliability.</p>
-        <p><strong className="text-white">The Architecture:</strong> Cortex Momentum deployed a Strategic GTM sprint. Bypassing the monolithic pitch, we built a 3-Track Bifurcated system. Recognizing that B2B buyers don&apos;t buy &quot;Better&quot;&mdash;they buy &quot;Safer,&quot; we moved &quot;Sustainability&quot; to a secondary validator. The commercial engine was anchored entirely to &quot;Silver Volatility Hedging,&quot; positioning the innovation as a hedge against supply-chain risk.</p>
-        <p><strong className="text-white">The Impact:</strong> Across comparable posts, the &quot;Supply Chain Risk&quot; frame drew more attention than the account&apos;s &quot;Green Tech&quot; baseline (Layer-1 attention signal &mdash; not a demand measure). The reframed brief was adopted as the client&apos;s internal committee narrative &mdash; the framing the buyer could defend on operational risk rather than career risk.</p>
+        <p><strong className="text-white">The Situation:</strong> Elephantech secured early capital based on flawless physics, but the enterprise pipeline stalled. The sales team relied on a single pitch focused on &quot;Sustainability.&quot; Enterprise procurement&mdash;incentivized by supply chain stability&mdash;blocked the technology as an unnecessary &quot;Green Premium.&quot; Simultaneously, Quality Engineers viewed the drastic reduction in copper as a severe risk to system reliability.</p>
+        <p><strong className="text-white">What We Did:</strong> Cortex Momentum ran a focused GTM sprint. Moving past a one-size-fits-all pitch, we built three positioning tracks for the different roles that had to sign off. Recognizing that enterprise committees weigh operational risk ahead of upside, we moved &quot;Sustainability&quot; to a secondary validator and anchored the lead narrative to &quot;Silver Volatility Hedging,&quot; positioning the technology as a hedge against supply-chain risk.</p>
+        <p><strong className="text-white">The Outcome:</strong> Across comparable posts, the &quot;Supply Chain Risk&quot; frame drew more attention than the account&apos;s &quot;Green Tech&quot; baseline (Layer-1 attention signal &mdash; not a demand measure). The reframed brief was adopted as the client&apos;s internal committee narrative &mdash; the framing the buyer could defend on operational risk rather than career risk.</p>
       </div>
     )
   },
@@ -54,9 +54,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'A 48-hour read that moved the lead hook from cost to permitting speed.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> ClimateHive was leading a highly visible capital raise for EarthGrid&apos;s proprietary plasma boring technology. A critical &quot;Investor Skepticism&quot; gap emerged: Investors were engaging, but the technical validation that operators bring was absent from the conversation. Without industry experts present to verify the complex electrical physics, conservative investors viewed the technology as a high-risk &quot;Science Project.&quot;</p>
-        <p><strong className="text-white">The Architecture:</strong> We ran a 48-hour read of how the plasma boring thesis landed &mdash; tracking the comment-to-reaction ratio as a proxy for active engagement versus passive awareness. The Permitting Speed frame drew active debate; the Boring Cost frame drew passive likes. That gap was the signal.</p>
-        <p><strong className="text-white">The Impact:</strong> In 48 hours, the &quot;Permitting Speed&quot; frame drew an unusually high comment-to-reaction ratio for the account&apos;s baseline &mdash; active debate, not passive likes. That attention signal was strong enough to justify shifting the lead hook from &quot;Boring Cost&quot; to &quot;Permitting Speed&quot; (Layer-1 attention; demand confirmation requires interviews).</p>
+        <p><strong className="text-white">The Situation:</strong> ClimateHive was leading a highly visible capital raise for EarthGrid&apos;s proprietary plasma boring technology. A critical &quot;Investor Skepticism&quot; gap emerged: Investors were engaging, but the technical validation that operators bring was absent from the conversation. Without industry experts present to verify the complex electrical physics, conservative investors viewed the technology as a high-risk &quot;Science Project.&quot;</p>
+        <p><strong className="text-white">What We Did:</strong> We ran a 48-hour read of how the plasma boring thesis landed &mdash; comparing comments to reactions as a proxy for active engagement versus passive awareness. The Permitting Speed frame drew active debate; the Boring Cost frame drew passive likes. That gap was the signal.</p>
+        <p><strong className="text-white">The Outcome:</strong> In 48 hours, the &quot;Permitting Speed&quot; frame drew an unusually high share of comments to reactions for the account&apos;s baseline &mdash; active debate, not passive likes. That attention signal was strong enough to justify shifting the lead hook from &quot;Boring Cost&quot; to &quot;Permitting Speed&quot; (Layer-1 attention; demand confirmation requires interviews).</p>
       </div>
     )
   },
@@ -68,9 +68,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'A board-ready pivot direction under a 45-day board clock.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A renewable natural gas (RNG) company watched its core market implode as prices crashed. Investors imposed a spending freeze, and the board delivered an ultimatum: find a viable new business model in 45 days. The sales team relied on outdated market data, while enterprise procurement blocked deals because the ROI timeline misaligned with buyers&apos; requirements.</p>
-        <p><strong className="text-white">The Architecture:</strong> Against the client&apos;s own quoted ~3-month, six-figure traditional study, Cortex Momentum ran a first-read sprint, mapping regulatory and compliance drivers across the sector to surface high-potential commercial-signal vectors.</p>
-        <p><strong className="text-white">The Impact:</strong> We delivered a board-ready pivot direction in days, surfacing European Sustainable Aviation Fuel (SAF) regulation as a high-potential commercial-signal vector to validate with buyer interviews. The client re-prioritized an opportunity its board had put on a 45-day clock.</p>
+        <p><strong className="text-white">The Situation:</strong> A renewable natural gas (RNG) company watched its core market implode as prices crashed. Investors imposed a spending freeze, and the board delivered an ultimatum: find a viable new business model in 45 days. The sales team relied on outdated market data, while enterprise procurement blocked deals because the ROI timeline misaligned with buyers&apos; requirements.</p>
+        <p><strong className="text-white">What We Did:</strong> Against the client&apos;s own quoted ~3-month, six-figure traditional study, Cortex Momentum ran a first-read sprint, mapping regulatory and compliance drivers across the sector to surface candidate commercial pathways.</p>
+        <p><strong className="text-white">The Outcome:</strong> We delivered a board-ready pivot direction in days, surfacing European Sustainable Aviation Fuel (SAF) regulation as a candidate commercial pathway to validate with buyer interviews. The client re-prioritized an opportunity its board had put on a 45-day clock.</p>
       </div>
     )
   },
@@ -82,9 +82,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'Analyzed over 200 project RFPs to set GTM priorities before runway ran out.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A pre-revenue, engineer-led cleantech SaaS startup developed a promising MVP for microgrid developers but had only six months of runway remaining. Drowning in industry noise, they were unable to separate signal from noise and lacked the commercial hooks that actually resonate with enterprise buyers.</p>
-        <p><strong className="text-white">The Architecture:</strong> We analyzed their target market. We processed over 200 project RFPs to identify timing patterns, mapped 15 competitor positioning strategies, and interviewed 12 potential buyers.</p>
-        <p><strong className="text-white">The Impact:</strong> We pinpointed Brownfield redevelopment as the priority niche. Across the 12 buyer interviews, deal velocity outranked cost savings as the stated decision driver (n=12 &mdash; directional, not market-wide), so we rebuilt the messaging architecture around Speed, Compliance, and Guarantees. This is what a demand finding looks like when interviews &mdash; not attention alone &mdash; back it.</p>
+        <p><strong className="text-white">The Situation:</strong> A pre-revenue, engineer-led cleantech SaaS startup developed a promising MVP for microgrid developers but had only six months of runway remaining. Drowning in industry noise, they lacked the commercial framing that actually resonates with enterprise buyers.</p>
+        <p><strong className="text-white">What We Did:</strong> We analyzed their target market, processed over 200 project RFPs to identify timing patterns, mapped 15 competitor positioning strategies, and interviewed 12 potential buyers.</p>
+        <p><strong className="text-white">The Outcome:</strong> We pinpointed Brownfield redevelopment as the priority niche. Across the 12 buyer interviews, deal velocity outranked cost savings as the stated decision driver (n=12 &mdash; directional, not market-wide), so we rebuilt the messaging around Speed, Compliance, and Guarantees. This is what a demand finding looks like when interviews &mdash; not attention alone &mdash; back it.</p>
       </div>
     )
   },
@@ -96,9 +96,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'Defensible risk-adjusted band of $38\u2013$42/MWh modeled for the 2027 ERCOT market.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A disruptive wind energy startup developed technology to build gigawatt-scale projects faster than legacy competitors. The CEO was consumed by financing rounds and lacked the bandwidth to build a data-backed price point for the 2027 Texas ERCOT market.</p>
-        <p><strong className="text-white">The Architecture:</strong> Cortex Momentum analyzed the complex energy market, specifically evaluating hyperscaler, data center, and Department of Defense market opportunities to map the path of least commercial resistance.</p>
-        <p><strong className="text-white">The Impact:</strong> We modeled a defensible risk-adjusted band of $38&ndash;$42/MWh from comparable-PPA inputs, and prioritized data-center offtakers as the lead segment to test first on a &quot;speed-to-deployment&quot; thesis &mdash; to confirm with offtaker interviews. That gave the CEO a defensible pricing anchor ahead of their commercial hires.</p>
+        <p><strong className="text-white">The Situation:</strong> A wind energy company developed technology to build gigawatt-scale projects faster than legacy competitors. The CEO was consumed by financing rounds and lacked the bandwidth to build a data-backed price point for the 2027 Texas ERCOT market.</p>
+        <p><strong className="text-white">What We Did:</strong> Cortex Momentum analyzed the regional power market, specifically evaluating hyperscaler, data center, and Department of Defense offtake paths to identify the clearest commercial entry point.</p>
+        <p><strong className="text-white">The Outcome:</strong> We modeled a defensible risk-adjusted band of $38&ndash;$42/MWh from comparable-PPA inputs, and prioritized data-center offtakers as the lead segment to test first on a &quot;speed-to-deployment&quot; thesis &mdash; to confirm with offtaker interviews. That gave the CEO a defensible pricing anchor ahead of their commercial hires.</p>
       </div>
     )
   },
@@ -110,9 +110,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'Cut investor outreach from 250 general VCs to 25 highly targeted family offices.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A deep-tech company was navigating the &quot;Funding Gap&quot; between Seed and Series A. Operating in a strategic void, they were preparing to pitch a generic, monolithic deck to over 250+ investors, risking alienation of conservative capital.</p>
-        <p><strong className="text-white">The Architecture:</strong> We replaced inefficient outreach with a data-driven intelligence strategy, mapping public statements of potential strategic investors to explicitly filter out misaligned capital.</p>
-        <p><strong className="text-white">The Impact:</strong> The narrowing filter &mdash; from ~250 generalist VCs to 25 thesis-aligned family offices &mdash; is a targeting output, not a raise outcome. We mapped public statements of potential investors to explicitly filter misaligned capital. The raise itself was the client&apos;s next step.</p>
+        <p><strong className="text-white">The Situation:</strong> A deep-tech company was navigating the &quot;Funding Gap&quot; between Seed and Series A. They were preparing to pitch a single generalist deck to over 250 investors, risking alienation of conservative capital.</p>
+        <p><strong className="text-white">What We Did:</strong> We replaced broad outreach with targeted investor mapping, reviewing public statements of prospective strategic investors to filter out misaligned capital.</p>
+        <p><strong className="text-white">The Outcome:</strong> The narrowing filter &mdash; from ~250 generalist VCs to 25 thesis-aligned family offices &mdash; is a targeting output, not a raise outcome. We mapped public statements of potential investors to explicitly filter misaligned capital. The raise itself was the client&apos;s next step.</p>
       </div>
     )
   },
@@ -124,9 +124,9 @@ const caseStudiesData: CaseStudy[] = [
     result: 'Client reported ~40% gross margins following a targeted, metro-segmented price change (client-reported).',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
-        <p><strong className="text-white">The Friction:</strong> A pioneering solar hardware startup had no formal commercial background and no clear path to market. Sales efforts were scattered nationwide to early adopters, resulting in thin margins, high friction, and no budget for customer acquisition.</p>
-        <p><strong className="text-white">The Architecture:</strong> Cortex Momentum analyzed the entire US market to pinpoint optimal geographic targeting based on income brackets, EV adoption rates, and local compliance incentives.</p>
-        <p><strong className="text-white">The Impact:</strong> We pinpointed 3 high-potential metro areas, identified their ideal first-customer profile, and informed a targeted, metro-segmented price change. The client reported gross margins in the ~40% range following the change (client-reported; Cortex informed the targeting and did not measure the margin outcome).</p>
+        <p><strong className="text-white">The Situation:</strong> A solar hardware startup had no formal commercial background and no clear path to market. Sales efforts were scattered nationwide to early adopters, resulting in thin margins, high friction, and no budget for customer acquisition.</p>
+        <p><strong className="text-white">What We Did:</strong> Cortex Momentum analyzed the US market to pinpoint priority geographic segments based on household income brackets, EV adoption rates, and local compliance incentives.</p>
+        <p><strong className="text-white">The Outcome:</strong> We pinpointed 3 high-potential metro areas, identified their ideal first-customer profile, and informed a targeted, metro-segmented price change. The client reported gross margins in the ~40% range following the change (client-reported; Cortex informed the targeting and did not measure the margin outcome).</p>
       </div>
     )
   }
@@ -243,12 +243,22 @@ export default function CaseStudiesPage() {
             </p>
           </div>
 
-          <BookLink
-            from="case-studies"
-            className="inline-block bg-white text-slate-950 px-12 py-6 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
-          >
-            Book a call
-          </BookLink>
+          <div className="space-y-4">
+            <ReadLink
+              from="case-studies"
+              className="inline-block bg-white text-slate-950 px-10 py-5 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
+            >
+              Get a free 1-page sector read
+            </ReadLink>
+            <p>
+              <BookLink
+                from="case-studies"
+                className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4"
+              >
+                or book a 30-min scope call
+              </BookLink>
+            </p>
+          </div>
           <p className="text-slate-500 text-sm max-w-xl mx-auto leading-relaxed pt-2">
             Not at a live decision yet?{" "}
             <a href="/interconnect" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">See the energy threads we&apos;re tracking &rarr;</a>

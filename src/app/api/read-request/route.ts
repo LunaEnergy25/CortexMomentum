@@ -1,5 +1,5 @@
 import { after, NextResponse } from "next/server";
-import { ALERT_ONLY_KEY, SECTORS, SEAT_BRIEFS } from "@/lib/sectors";
+import { ALERT_ONLY_KEY, READ_FROM_SOURCES, SECTORS, SEAT_BRIEFS } from "@/lib/sectors";
 import { logEvent } from "@/lib/serverEvents";
 
 /* One-page read requests. Inserts into Supabase public.site_read_requests with
@@ -23,7 +23,12 @@ const LIMITS = {
 type Field = keyof typeof LIMITS;
 
 /* `source` is chosen here, not trusted: known form sources only. */
-const SOURCES = new Set(["hub", "read-page", "home", "baaja", "baaja-alert", "baaja-brief-alert"]);
+const SOURCES = new Set<string>([
+  ...READ_FROM_SOURCES,
+  "baaja",
+  "baaja-alert",
+  "baaja-brief-alert",
+]);
 const SOURCE_PATTERN = /^(snapshot|thread)-[a-z0-9-]{1,60}$/;
 
 const CONTACT = /^[^@\s]+@[^@\s]+\.[^@\s]+$|^(https?:\/\/)?([a-z]{2,3}\.)?linkedin\.com\//i;

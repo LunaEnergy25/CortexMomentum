@@ -61,10 +61,10 @@ export default function Home() {
               from="home-bottom"
               className="inline-block bg-white text-slate-950 px-8 md:px-12 py-6 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
             >
-              Get a free 1-page read on your deal
+              Get a free 1-page sector read
             </ReadLink>
             <p>
-              <BookLink from="home-bottom" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+              <BookLink from="home-bottom" className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
                 or book a 30-min scope call
               </BookLink>
             </p>

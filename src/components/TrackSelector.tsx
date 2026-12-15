@@ -1,6 +1,6 @@
 "use client";
 
-import { BookLink } from "@/components/CtaLinks";
+import { BookLink, ReadLink } from "@/components/CtaLinks";
 import { useState } from "react";
 
 type TrackId = "gtm" | "dd" | "capital";
@@ -67,12 +67,20 @@ function GtmContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <BookLink
-          from="home-gtm"
-          className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
-        >
-          Book a call
-        </BookLink>
+        <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <ReadLink
+            from="home-gtm"
+            className="inline-flex items-center justify-center min-h-[48px] bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm w-full sm:w-auto"
+          >
+            Get a free 1-page sector read
+          </ReadLink>
+          <BookLink
+            from="home-gtm"
+            className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4"
+          >
+            or book a 30-min scope call
+          </BookLink>
+        </div>
         <p className="text-slate-400 text-sm">30 minutes. We map what the committee is actually afraid of. If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.</p>
       </div>
     </div>
@@ -118,12 +126,20 @@ function DdContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <BookLink
-          from="home-dd"
-          className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
-        >
-          Book a call
-        </BookLink>
+        <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <ReadLink
+            from="home-dd"
+            className="inline-flex items-center justify-center min-h-[48px] bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm w-full sm:w-auto"
+          >
+            Get a free 1-page sector read
+          </ReadLink>
+          <BookLink
+            from="home-dd"
+            className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4"
+          >
+            or book a 30-min scope call
+          </BookLink>
+        </div>
         <p className="text-slate-400 text-sm">We scope the read to the specific decision you&apos;re carrying.</p>
       </div>
     </div>
@@ -160,12 +176,20 @@ function CapitalContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <BookLink
-          from="home-capital"
-          className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
-        >
-          Book a call
-        </BookLink>
+        <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <ReadLink
+            from="home-capital"
+            className="inline-flex items-center justify-center min-h-[48px] bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm w-full sm:w-auto"
+          >
+            Get a free 1-page sector read
+          </ReadLink>
+          <BookLink
+            from="home-capital"
+            className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4"
+          >
+            or book a 30-min scope call
+          </BookLink>
+        </div>
         <p className="text-slate-400 text-sm">We scope the read to the transaction in front of you.</p>
       </div>
     </div>
@@ -173,7 +197,7 @@ function CapitalContent() {
 }
 
 export default function TrackSelector() {
-  const [active, setActive] = useState<TrackId | null>(null);
+  const [active, setActive] = useState<TrackId | null>("gtm");
 
   return (
     <section className="bg-slate-900/40 py-20 md:py-28 px-6 border-b border-slate-800">

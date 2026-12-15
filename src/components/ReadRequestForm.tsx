@@ -5,16 +5,18 @@ import posthog from "posthog-js";
 import { BookLink, useAttributionQuery } from "@/components/CtaLinks";
 import { sectorReadHref } from "@/lib/links";
 import { readUtm } from "@/lib/utm";
-import { SECTORS, SECTOR_READS } from "@/lib/sectors";
+import { READ_FROM_SOURCES, SECTORS, SECTOR_READS } from "@/lib/sectors";
 
 /* On-site request for a one-page sector read. Three fields. The read (a
    static PDF per sector, public/reads) opens as soon as the form is sent,
    and still opens if the request fails to save. Attribution tags (src, utm_*)
    travel in the page URL and go along as hidden fields (lib/utm). */
 
-const input =
-  "w-full bg-slate-950 border border-slate-700 rounded-sm px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-slate-400";
-const label = "block text-sm font-medium text-slate-300 mb-2";
+const ALLOWED_FROM = new Set<string>(READ_FROM_SOURCES);
+
+const inputBase =
+  "w-full bg-slate-950 border border-slate-700 rounded-sm px-4 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-slate-400";
+const labelBase = "block text-sm font-medium text-slate-300";
 
 export interface FormOption { value: string; label: string }
 /* Every string is optional: unset ones keep the wording the sector-read form
@@ -54,6 +56,8 @@ export default function ReadRequestForm({
   alertOnlyOptions = [],
   extraNote = "",
   fullWidthSubmit = false,
+  compact = false,
+  onSectorChange,
   onEvent,
 }: {
   source: string;
@@ -73,6 +77,10 @@ export default function ReadRequestForm({
   extraNote?: string;
   /** Submit button spans the width on phones. */
   fullWidthSubmit?: boolean;
+  /** Tighter vertical spacing so the submit button stays above desktop/mobile folds. */
+  compact?: boolean;
+  /** Optional callback when the user switches sectors, used by live preview cards. */
+  onSectorChange?: (sector: string) => void;
   /** Optional hook for page-level measurement; receives no typed text. */
   onEvent?: (name: "submitted" | "error" | "alert_opt_in", data: Record<string, unknown>) => void;
 }) {
@@ -101,12 +109,14 @@ export default function ReadRequestForm({
   const alertOnly = showAlertOptIn && alertOnlyOptions.includes(chosen);
   const briefShown = !showAlertOptIn || (briefOn && !alertOnly);
   const chosenLabel = options.find((o) => o.value === chosen)?.label ?? chosen;
+  const input = `${inputBase} ${compact ? "py-2.5 text-sm sm:text-base" : "py-3"}`;
+  const label = `${labelBase} ${compact ? "mb-1.5" : "mb-2"}`;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = new FormData(e.currentTarget);
     const fromParam = !keepSource ? new URLSearchParams(window.location.search).get("from") : null;
-    const from = fromParam && ["home", "hub", "read-page"].includes(fromParam) ? fromParam : source;
+    const from = fromParam && ALLOWED_FROM.has(fromParam) ? fromParam : source;
     const alertTicked = showAlertOptIn && (alertOnly || form.get("alert") === "on");
     const briefTicked = !showAlertOptIn || (!alertOnly && form.get("brief") === "on");
     if (!alertTicked && !briefTicked) {
@@ -142,7 +152,7 @@ export default function ReadRequestForm({
           hp_field: form.get("hp_field"),
           ...props,
           decision,
-          from: fromParam ?? source,
+          from,
         }),
       });
       if (!res.ok) {
@@ -178,7 +188,7 @@ export default function ReadRequestForm({
       target="_blank"
       rel="noopener"
       onClick={() => posthog.capture("read_pdf_opened", { sector: chosen, page: window.location.pathname, ...readUtm() })}
-      className="inline-block bg-white text-slate-950 px-6 py-3 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
+      className="inline-flex items-center justify-center min-h-[48px] bg-white text-slate-950 px-6 py-3 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
     >
       {copy.openLabel ?? "Open your one-page read (PDF)"}
     </a>
@@ -217,7 +227,10 @@ export default function ReadRequestForm({
         name="sector"
         required
         value={chosen}
-        onChange={(e) => setChosen(e.target.value)}
+        onChange={(e) => {
+          setChosen(e.target.value);
+          onSectorChange?.(e.target.value);
+        }}
         className={input}
       >
         <option value="" disabled>Choose one</option>
@@ -244,7 +257,7 @@ export default function ReadRequestForm({
   );
   const contactField = (
     <div>
-      <label htmlFor={`contact-${source}`} className={label}>{copy.contactLabel ?? "Where should we send the January scorecard?"}</label>
+      <label htmlFor={`contact-${source}`} className={label}>{copy.contactLabel ?? "Your work email or LinkedIn URL"}</label>
       <input
         id={`contact-${source}`}
         name="contact"
@@ -262,7 +275,7 @@ export default function ReadRequestForm({
   );
 
   return (
-    <form onSubmit={onSubmit} className="space-y-5 text-left">
+    <form onSubmit={onSubmit} className={`${compact ? "space-y-4" : "space-y-5"} text-left`}>
       {showAlertOptIn ? (
         <>
           {contactField}
@@ -272,8 +285,8 @@ export default function ReadRequestForm({
       ) : (
         <>
           {selectField}
-          {decisionField}
           {contactField}
+          {decisionField}
         </>
       )}
       {showAlertOptIn && (
@@ -321,16 +334,16 @@ export default function ReadRequestForm({
         <label htmlFor={`hp-${source}`}>Leave this empty</label>
         <input id={`hp-${source}`} name="hp_field" tabIndex={-1} autoComplete="new-password" />
       </div>
-      <p className="text-sm text-slate-400">
-        {copy.note ?? "The read opens right away. In January we score these calls, hits and misses both, and send you that one update. Nothing else unless you write to us."}{" "}
+      <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+        {copy.note ?? "Your PDF link appears here when you send the form. Nothing is emailed automatically. We may follow up personally, and will stop if you ask."}{" "}
         <a href="/privacy" className="underline underline-offset-4 hover:text-slate-200">Privacy</a>
       </p>
       <button
         type="submit"
         disabled={state === "sending"}
-        className={`${fullWidthSubmit ? "block w-full sm:inline-block sm:w-auto" : "inline-block"} bg-white text-slate-950 px-6 py-3 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm disabled:opacity-60`}
+        className={`${fullWidthSubmit ? "flex w-full sm:inline-flex sm:w-auto" : "inline-flex"} items-center justify-center min-h-[48px] bg-white text-slate-950 px-6 py-3 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm disabled:opacity-60 cursor-pointer`}
       >
-        {state === "sending" ? "Opening…" : copy.submit ?? "Get the one-page read"}
+        {state === "sending" ? "Sending…" : copy.submit ?? "Get the 1-page read (PDF)"}
       </button>
       {state === "error" && (
         <div className="space-y-3">

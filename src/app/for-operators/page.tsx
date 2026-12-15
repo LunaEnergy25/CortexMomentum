@@ -47,7 +47,7 @@ export default function ForOperatorsPage() {
           </p>
 
           <p className="text-lg md:text-xl text-white leading-relaxed max-w-3xl mb-10">
-            A free 1-page commercial read on your sector or live deal&mdash;built so you can pressure-test buyer skepticism before committing budget, or hand directly to an internal sponsor.
+            A free 1-page commercial read on your sector&mdash;a PDF you can open as soon as you send the form, so you can pressure-test buyer skepticism before committing budget, or hand directly to an internal sponsor.
           </p>
 
           <div className="text-center">
@@ -55,10 +55,10 @@ export default function ForOperatorsPage() {
               from="for-operators"
               className="inline-block bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
             >
-              Request your free 1-page read
+              Get your free 1-page sector read
             </ReadLink>
             <p className="mt-4">
-              <BookLink from="for-operators" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+              <BookLink from="for-operators" className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
                 or book a 30-min scope call
               </BookLink>
             </p>
@@ -96,10 +96,10 @@ export default function ForOperatorsPage() {
             from="for-operators"
             className="inline-block bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
           >
-            Request your free 1-page read
+            Get your free 1-page sector read
           </ReadLink>
           <p className="mt-4">
-            <BookLink from="for-operators" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+            <BookLink from="for-operators" className="inline-flex items-center min-h-[44px] py-2 text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
               or book a 30-min scope call
             </BookLink>
           </p>
