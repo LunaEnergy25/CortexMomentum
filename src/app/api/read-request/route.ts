@@ -1,10 +1,12 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { ALERT_ONLY_KEY, SECTORS, SEAT_BRIEFS } from "@/lib/sectors";
+import { logEvent } from "@/lib/serverEvents";
 
 /* One-page read requests. Inserts into Supabase public.site_read_requests with
    the public anon key: that role may only INSERT into this table (no SELECT, no
    other tables). Duplicate same-day requests from one contact are absorbed by a
-   unique index. If the env vars are missing, returns 503 and the form falls
+   unique index. Each stored request also writes a funnel row to public.events
+   (no contact details). If the env vars are missing, returns 503 and the form falls
    back to a prefilled email. */
 
 const LIMITS = {
@@ -100,6 +102,18 @@ export async function POST(req: Request) {
     const code = await res.json().then((j) => j?.code).catch(() => undefined);
     console.error("read-request store failed", res.status, code);
     return NextResponse.json({ ok: false, error: "store_failed" }, { status: 502 });
+  }
+  if (res.ok) {
+    after(() =>
+      logEvent({
+        event: "read_request_submitted",
+        src: data.src,
+        utm_source: row.utm_source,
+        utm_medium: row.utm_medium,
+        utm_campaign: row.utm_campaign,
+        from: data.from,
+      }),
+    );
   }
   return NextResponse.json({ ok: true });
 }

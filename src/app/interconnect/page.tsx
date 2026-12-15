@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { formatAsOf, getQuarterlies, getThreads } from "@/lib/threads";
 import ReadRequestForm from "@/components/ReadRequestForm";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 
 export const metadata: Metadata = {
   title: "The Interconnect | Cortex Momentum",
@@ -83,9 +83,9 @@ export default function InterconnectPage() {
           </div>
           <p className="text-slate-400 text-sm mt-6">
             Rather talk it through?{" "}
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={link}>
+            <BookLink from="interconnect" className={link}>
               Book a call
-            </a>
+            </BookLink>
           </p>
         </div>
       </section>

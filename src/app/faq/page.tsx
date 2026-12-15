@@ -1,10 +1,11 @@
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import type { Metadata } from "next";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "FAQ | Cortex Momentum",
-  description: "Straight answers on what Cortex Momentum is and isn't: data, independence, why a days-long first read isn't shallow, retainers, and cost.",
+  description: "Straight answers on what Cortex Momentum is and isn't: data, independence, why a days-long first read isn't shallow, scope, and cost.",
   alternates: { canonical: "/faq" },
 };
 
@@ -30,8 +31,8 @@ const faqs = [
     a: "For diligence engagements we disclose and wall off any prior or concurrent operating-company work touching the target or its direct competitors. The commercial read is delivered independent of any go-to-market engagement.",
   },
   {
-    q: "What does it cost?",
-    a: "Engagements range from a rapid Layer-1 signal scan to a standing intelligence retainer, scoped to the decision in front of you. We share scope and a range on a short call — there's no pricing menu because the work is scoped to the question.",
+    q: "How are engagements structured and what does it cost?",
+    a: "Engagements start with a free 1-page commercial read on your sector or live deal. When you have an active committee window or GTM bottleneck to solve, our primary engagement is a fixed-scope 30-day sprint, with scope and fee on /pricing—covering a buyer skepticism map, a market map of the arguments each seat rewards, and message tests on your outreach and committee framing. Further work, if useful, is scoped separately after the sprint.",
   },
   {
     q: "Why this practice and not a larger research firm or advisory?",
@@ -60,19 +61,17 @@ export default function FaqPage() {
           {faqs.map((f) => (
             <div key={f.q} className="border-b border-slate-800 pb-12">
               <dt className="text-xl md:text-2xl font-serif text-white font-semibold mb-4">{f.q}</dt>
-              <dd className="text-lg text-slate-200 leading-relaxed">{f.a}</dd>
+              <dd className="text-lg text-slate-200 leading-relaxed">{f.a.split("/pricing").flatMap((t, i) => (i ? [<Link key={i} href="/pricing" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">/pricing</Link>, t] : [t]))}</dd>
             </div>
           ))}
         </dl>
         <div className="mt-12">
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <BookLink
+            from="faq"
             className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
           >
             Book a call
-          </a>
+          </BookLink>
         </div>
       </div>
     </main>

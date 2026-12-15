@@ -1,4 +1,4 @@
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink, ReadLink } from "@/components/CtaLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -52,21 +52,21 @@ export default function Home() {
               We take a small number of engagements where the work can move a decision in front of you &mdash; a deal in committee, a thesis to stress-test, or a market to read before you commit.
             </p>
             <p className="text-lg text-slate-300 leading-relaxed">
-              If you&apos;re purely awareness-building with no decision attached, we&apos;ll tell you we&apos;re not the right spend.
+              If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.
             </p>
           </div>
 
           <div className="pt-4 space-y-4">
-            <a
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-white text-slate-950 px-12 py-6 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
+            <ReadLink
+              from="home-bottom"
+              className="inline-block bg-white text-slate-950 px-8 md:px-12 py-6 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
             >
-              Book a call
-            </a>
-            <p className="text-slate-400 text-sm max-w-xl mx-auto leading-relaxed">
-              30 minutes. If it isn&apos;t a fit, we&apos;ll say so.
+              Get a free 1-page read on your deal
+            </ReadLink>
+            <p>
+              <BookLink from="home-bottom" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+                or book a 30-min scope call
+              </BookLink>
             </p>
             <p className="text-slate-400 text-sm max-w-xl mx-auto leading-relaxed pt-2">
               Not at a decision yet?{" "}

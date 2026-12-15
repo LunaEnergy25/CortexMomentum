@@ -2,15 +2,15 @@
 
 import { useState, type ReactNode } from "react";
 import posthog from "posthog-js";
-import { BOOKING_URL, sectorReadHref } from "@/lib/links";
+import { BookLink, useAttributionQuery } from "@/components/CtaLinks";
+import { sectorReadHref } from "@/lib/links";
 import { readUtm } from "@/lib/utm";
 import { SECTORS, SECTOR_READS } from "@/lib/sectors";
 
 /* On-site request for a one-page sector read. Three fields. The read (a
    static PDF per sector, public/reads) opens as soon as the form is sent,
-   and still opens if the request fails to save. UTM tags come
-   from the page URL, or from the landing page earlier in the same tab
-   (lib/utm), so a DM link keeps its attribution if the visitor clicks around. */
+   and still opens if the request fails to save. Attribution tags (src, utm_*)
+   travel in the page URL and go along as hidden fields (lib/utm). */
 
 const input =
   "w-full bg-slate-950 border border-slate-700 rounded-sm px-4 py-3 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-slate-400";
@@ -76,6 +76,7 @@ export default function ReadRequestForm({
   /** Optional hook for page-level measurement; receives no typed text. */
   onEvent?: (name: "submitted" | "error" | "alert_opt_in", data: Record<string, unknown>) => void;
 }) {
+  const attribution = [...new URLSearchParams(useAttributionQuery())];
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const valid = (v?: string) => !!v && options.some((o) => o.value === v);
   const [chosen, setChosen] = useState(valid(sector) ? (sector as string) : "");
@@ -129,7 +130,7 @@ export default function ReadRequestForm({
       source: !showAlertOptIn ? from : alertTicked && briefTicked ? `${from}-brief-alert` : alertTicked ? `${from}-alert` : from,
       sector: form.get("sector"),
       page: window.location.pathname,
-      ...readUtm(),
+      ...Object.fromEntries(attribution.map(([k]) => [k, form.get(k)])),
     };
     setState("sending");
     try {
@@ -141,6 +142,7 @@ export default function ReadRequestForm({
           hp_field: form.get("hp_field"),
           ...props,
           decision,
+          from: fromParam ?? source,
         }),
       });
       if (!res.ok) {
@@ -200,7 +202,7 @@ export default function ReadRequestForm({
             <strong className="text-white">If this bears on a decision you&apos;re making.</strong> A 30-minute call is for one
             thing: you bring the decision and its date, and we&apos;ll tell you what this read changes about it, and what it
             can&apos;t tell you. If the honest answer is that you don&apos;t need us, we&apos;ll say so.{" "}
-            <a href={BOOKING_URL} className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">Book a call</a>.
+            <BookLink from="read-post-submit" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">Book a call</BookLink>.
           </p>
         )}
       </div>
@@ -314,6 +316,7 @@ export default function ReadRequestForm({
           )}
         </fieldset>
       )}
+      {attribution.map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
       <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true" inert>
         <label htmlFor={`hp-${source}`}>Leave this empty</label>
         <input id={`hp-${source}`} name="hp_field" tabIndex={-1} autoComplete="new-password" />

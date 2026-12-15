@@ -4,14 +4,19 @@ import posthog from 'posthog-js';
 import { PostHogProvider } from 'posthog-js/react';
 import { usePathname, useSearchParams } from 'next/navigation';
 import { useEffect } from 'react';
-import { captureUtm, readUtm } from '@/lib/utm';
-import { BOOKING_URL } from '@/lib/links';
+import { readUtm } from '@/lib/utm';
+import { isBookingHref } from '@/lib/links';
 
 const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
 
-if (typeof window !== 'undefined' && POSTHOG_KEY) {
+// Client intake pages are private: their URL is a credential, so nothing is captured there.
+const isPrivate = (path: string) => path.startsWith('/intake/');
+
+if (typeof window !== 'undefined' && POSTHOG_KEY && !isPrivate(window.location.pathname)) {
   posthog.init(POSTHOG_KEY, {
-    api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST,
+    // Served through this site (rewrites in next.config.ts) to PostHog US.
+    api_host: '/ingest',
+    ui_host: 'https://us.posthog.com',
     person_profiles: 'identified_only',
     capture_pageview: false,
     // Cookieless by design: no persistent identifiers in the browser, so no consent banner is needed.
@@ -27,8 +32,8 @@ export function PostHogPageView() {
   const searchParams = useSearchParams();
 
   useEffect(() => {
-    if (pathname && typeof window !== 'undefined') {
-      captureUtm(window.location.search);
+    if (pathname && typeof window !== 'undefined' && !isPrivate(pathname)) {
+      readUtm(); // hold the landing tags for later client-side navigations
       let url = window.origin + pathname;
       if (searchParams && searchParams.toString()) {
         url = url + `?${searchParams.toString()}`;
@@ -39,12 +44,12 @@ export function PostHogPageView() {
     }
   }, [pathname, searchParams]);
 
-  // The booking page can't carry UTMs, so record the click with the page and DM tag.
+  // Client-side view of booking clicks; /go/book also logs each one server-side.
   useEffect(() => {
     function onClick(e: MouseEvent) {
       if (e.type === 'auxclick' && e.button !== 1) return;
       const a = (e.target as Element | null)?.closest?.('a');
-      if (a && a.href.startsWith(BOOKING_URL)) {
+      if (a && isBookingHref(a.href)) {
         posthog.capture('book_call_clicked', { page: window.location.pathname, ...readUtm() });
       }
     }

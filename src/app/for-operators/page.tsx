@@ -1,7 +1,8 @@
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink, ReadLink } from "@/components/CtaLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import SprintOffer from "@/app/pricing/SprintOffer";
 
 export const metadata: Metadata = {
   title: "For Operators — Deal Rescue | Cortex Momentum",
@@ -22,7 +23,7 @@ export default function ForOperatorsPage() {
             For Operators
           </p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-semibold text-white tracking-tight leading-[1.1] mb-10">
-            Your engineering is proven. The deal is still stuck in committee.
+            Your technical case is strong. The deal is still stuck in committee.
           </h1>
 
           {/* Proof stat */}
@@ -45,83 +46,34 @@ export default function ForOperatorsPage() {
             </Link>
           </p>
 
+          <p className="text-lg md:text-xl text-white leading-relaxed max-w-3xl mb-10">
+            A free 1-page commercial read on your sector or live deal&mdash;built so you can pressure-test buyer skepticism before committing budget, or hand directly to an internal sponsor.
+          </p>
+
           <div className="text-center">
-            <a
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
+            <ReadLink
+              from="for-operators"
+              className="inline-block bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
             >
-              Book a call
-            </a>
+              Request your free 1-page read
+            </ReadLink>
+            <p className="mt-4">
+              <BookLink from="for-operators" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+                or book a 30-min scope call
+              </BookLink>
+            </p>
             <p className="mt-4 text-slate-400 text-sm">
-              30 minutes. Mapping the specific dynamics stalling your deal. If it isn&apos;t a fit, we&apos;ll say so.
+              Calls are 30 minutes. If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.
             </p>
           </div>
         </div>
       </section>
 
-      {/* 45-day sprint */}
+      {/* 30-day sprint */}
       <section className="px-6 py-20 md:py-28 bg-slate-900/40 border-b border-slate-800">
         <div className="max-w-3xl mx-auto">
-          <p className="text-sm font-medium tracking-widest uppercase text-cyan-400 mb-4">
-            The Engagement
-          </p>
-          <h2 className="text-3xl md:text-4xl font-serif font-semibold text-white tracking-tight mb-6">
-            The 45-day sprint
-          </h2>
-          <p className="text-slate-300 text-lg leading-relaxed mb-12">
-            A fixed-scope engagement &mdash; not an open-ended marketing retainer. We diagnose the
-            bottleneck, build the narrative assets, and integrate them into your team&apos;s workflow.
-            When we exit, your commercial team owns everything below.
-          </p>
+          <SprintOffer />
 
-          <div className="space-y-8">
-            <div className="flex gap-6 items-start">
-              <span className="text-cyan-400 font-serif text-2xl font-semibold leading-none mt-1 shrink-0">
-                01
-              </span>
-              <div>
-                <p className="text-white font-semibold text-lg leading-snug">
-                  Evaluator-ready technical briefs
-                </p>
-                <p className="text-slate-300 mt-2 leading-relaxed">
-                  Seat-specific documents that translate your engineering proof into the risk language
-                  each committee role actually uses to decide.
-                </p>
-              </div>
-            </div>
-
-            <div className="flex gap-6 items-start">
-              <span className="text-cyan-400 font-serif text-2xl font-semibold leading-none mt-1 shrink-0">
-                02
-              </span>
-              <div>
-                <p className="text-white font-semibold text-lg leading-snug">
-                  Procurement-defense battlecards
-                </p>
-                <p className="text-slate-300 mt-2 leading-relaxed">
-                  Built from real objection patterns &mdash; not hypotheticals &mdash; so your champion
-                  enters every room prepared for the questions that kill late-stage deals.
-                </p>
-              </div>
-            </div>
-
-            <div className="flex gap-6 items-start">
-              <span className="text-cyan-400 font-serif text-2xl font-semibold leading-none mt-1 shrink-0">
-                03
-              </span>
-              <div>
-                <p className="text-white font-semibold text-lg leading-snug">
-                  A pricing case that holds up in committee
-                </p>
-                <p className="text-slate-300 mt-2 leading-relaxed">
-                  A structured value narrative that holds up under procurement pressure, so your
-                  champion can defend the price with evidence.
-                </p>
-              </div>
-            </div>
-          </div>
 
           <div className="mt-12">
             <Link
@@ -140,17 +92,19 @@ export default function ForOperatorsPage() {
           <h2 className="text-3xl md:text-4xl font-serif font-semibold text-white tracking-tight mb-8">
             Your next committee is closer than the last one.
           </h2>
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
+          <ReadLink
+            from="for-operators"
+            className="inline-block bg-white text-slate-950 px-8 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
           >
-            Book a call
-          </a>
+            Request your free 1-page read
+          </ReadLink>
+          <p className="mt-4">
+            <BookLink from="for-operators" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+              or book a 30-min scope call
+            </BookLink>
+          </p>
           <p className="mt-6 text-slate-300 text-sm leading-relaxed">
-            We take a small number of engagements where the work can move a decision in front of
-            you. If you&apos;re purely awareness-building, we&apos;ll tell you we&apos;re not the right spend.
+            We take a small number of engagements where the work can move a decision in front of you. If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.
           </p>
           <p className="mt-4 text-slate-400 text-sm">
             Not at a live deal yet?{" "}

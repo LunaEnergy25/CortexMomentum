@@ -1,12 +1,12 @@
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import TheInstrument from "@/components/sections/TheInstrument";
 
 export const metadata: Metadata = {
-  title: "How It Works — The Standing Instrument | Cortex Momentum",
-  description: "The measurement system behind every Cortex Momentum read: what a standing instrument is, and why attention is not demand. Every figure scoped to its evidence.",
+  title: "How It Works | Cortex Momentum",
+  description: "Commercial intelligence built to survive committee review: independent buyer and market evidence your committee can check line by line, and why attention is not demand.",
   alternates: { canonical: "/methodology" },
 };
 
@@ -17,10 +17,10 @@ export default function MethodologyPage() {
       <div className="max-w-3xl mx-auto px-6 pt-32 pb-8 text-center">
         <p className="text-sm font-medium tracking-widest uppercase text-cyan-400 mb-4">How It Works</p>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-semibold text-white tracking-tight leading-tight mb-6">
-          The measurement system behind every read
+          Commercial intelligence built to survive committee review
         </h1>
         <p className="text-xl text-slate-300 leading-relaxed">
-          Not a dashboard you can buy. A standing instrument we&apos;ve run for years &mdash; and the discipline that keeps every figure honest.
+          Independent buyer and market evidence your committee can check line by line.
         </p>
       </div>
       <TheInstrument />
@@ -34,15 +34,13 @@ export default function MethodologyPage() {
           <p className="text-slate-400 text-lg leading-relaxed mb-10">
             Bring a deal in committee, a thesis to stress-test, or a transaction to read. We scope the engagement to the specific decision in front of you.
           </p>
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <BookLink
+            from="methodology"
             className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
           >
             Book a call
-          </a>
-          <p className="text-slate-500 text-sm mt-4">30 minutes. If it isn&apos;t a fit, we&apos;ll say so.</p>
+          </BookLink>
+          <p className="text-slate-500 text-sm mt-4">Calls are 30 minutes. If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.</p>
           <p className="mt-6">
             <Link href="/case-studies" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4 text-sm">
               Or see the full engagement record &rarr;

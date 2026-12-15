@@ -1,6 +1,6 @@
 "use client";
 
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 
@@ -65,7 +65,7 @@ const caseStudiesData: CaseStudy[] = [
     category: 'Energy & Infrastructure',
     badge: 'RENEWABLE NATURAL GAS',
     metric: '5 Days',
-    result: 'Board-ready pivot direction delivered in 5 days, under a board-imposed 45-day clock.',
+    result: 'Board-ready pivot direction in days under a 45-day board clock.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
         <p><strong className="text-white">The Friction:</strong> A renewable natural gas (RNG) company watched its core market implode as prices crashed. Investors imposed a spending freeze, and the board delivered an ultimatum: find a viable new business model in 45 days. The sales team relied on outdated market data, while enterprise procurement blocked deals because the ROI timeline misaligned with buyers&apos; requirements.</p>
@@ -241,19 +241,16 @@ export default function CaseStudiesPage() {
               read before you commit.
             </p>
             <p className="text-lg text-slate-300 leading-relaxed">
-              If you&apos;re purely awareness-building with no decision attached,
-              we&apos;ll tell you we&apos;re not the right spend.
+              If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.
             </p>
           </div>
 
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <BookLink
+            from="case-studies"
             className="inline-block bg-white text-slate-950 px-12 py-6 font-semibold text-xl tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm shadow-xl w-full md:w-auto transform hover:-translate-y-1"
           >
             Book a call
-          </a>
+          </BookLink>
           <p className="text-slate-500 text-sm max-w-xl mx-auto leading-relaxed pt-2">
             Not at a live decision yet?{" "}
             <a href="/interconnect" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">See the energy threads we&apos;re tracking &rarr;</a>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { formatAsOf } from "@/lib/threads";
 import ReadRequestForm from "@/components/ReadRequestForm";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 
 /* Shared reading layout for Interconnect thread pages and quarterly snapshots:
    byline + as-of date up top, prose body, then two closing asks: the
@@ -73,9 +73,9 @@ export default function ReadLayout({
           </div>
           <p className="text-slate-300 leading-relaxed">
             Rather talk it through? If a decision is riding on this and it has a date, that&apos;s worth 30 minutes. I&apos;ll bring how I&apos;m reading it; you bring what you&apos;re seeing that I&apos;m not.{" "}
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={link}>
+            <BookLink from="interconnect-read" className={link}>
               Book a call
-            </a>
+            </BookLink>
             .
           </p>
         </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import { useState } from "react";
 
 type TrackId = "gtm" | "dd" | "capital";
@@ -67,15 +67,13 @@ function GtmContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <a
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BookLink
+          from="home-gtm"
           className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
         >
           Book a call
-        </a>
-        <p className="text-slate-400 text-sm">30 minutes. We map what the committee is actually afraid of. If it isn&apos;t a fit, we&apos;ll say so.</p>
+        </BookLink>
+        <p className="text-slate-400 text-sm">30 minutes. We map what the committee is actually afraid of. If a lighter sector read or future check-in serves you better than a sprint, we&apos;ll point you straight to it.</p>
       </div>
     </div>
   );
@@ -95,10 +93,10 @@ function DdContent() {
 
       <div className="grid md:grid-cols-3 gap-6">
         <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-sm">
-          <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-2">RNG Pivot</p>
-          <p className="text-3xl font-serif text-white mb-3">5 Days</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-2">Renewable Fuels</p>
+          <p className="text-3xl font-serif text-white mb-3">Board-ready</p>
           <p className="text-slate-300 text-base leading-relaxed">
-            Board-imposed 45-day clock, investors frozen. Board-ready pivot direction in 5 days &mdash; surfacing European SAF regulation as the highest-signal vector to validate with buyer interviews.
+            A renewable fuels operator: board-ready pivot direction in days under a 45-day board clock.
           </p>
         </div>
         <div className="bg-slate-900/60 border border-slate-800 p-6 rounded-sm">
@@ -120,14 +118,12 @@ function DdContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <a
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BookLink
+          from="home-dd"
           className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
         >
           Book a call
-        </a>
+        </BookLink>
         <p className="text-slate-400 text-sm">We scope the read to the specific decision you&apos;re carrying.</p>
       </div>
     </div>
@@ -164,14 +160,12 @@ function CapitalContent() {
       </div>
 
       <div className="space-y-3 text-center">
-        <a
-          href={BOOKING_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BookLink
+          from="home-capital"
           className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
         >
           Book a call
-        </a>
+        </BookLink>
         <p className="text-slate-400 text-sm">We scope the read to the transaction in front of you.</p>
       </div>
     </div>
