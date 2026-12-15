@@ -162,12 +162,10 @@ export default function CaseStudiesPage() {
           </h1>
           <p className="text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
             Selected engagements across energy, deep-tech, and industrials. Each
-            was read through our <strong className="text-white">standing instrument</strong> &mdash; the
-            measurement system we keep running year-round over a real energy and
-            deep-tech audience, watching how energy and deep-tech professionals respond to a
-            company&apos;s commercial pitch, including those who read without
-            engaging and never show up in normal metrics. Because it&apos;s already built and
-            calibrated, the slow setup is done &mdash; so the first read (the
+            drew on the market read we keep running year-round across energy and
+            deep-tech, tracking how professionals in the sector respond to a
+            company&apos;s commercial pitch and where the pushback sits. Because the
+            baseline work is already done, the first read (the
             initial attention picture, not the full engagement)
             came back in days, not the weeks a from-scratch study needs.
           </p>

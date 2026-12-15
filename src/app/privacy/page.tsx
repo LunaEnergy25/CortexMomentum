@@ -49,7 +49,7 @@ export default function PrivacyPage() {
 
                 <h2 className={h2}>Website analytics</h2>
         <p className={p}>
-          This site uses PostHog to understand how visitors use it: pages viewed, referrer, device and approximate location. It records clicks and other on-page interactions, and it records sessions: a replay of how pages are scrolled and clicked during a visit, with anything typed into form fields hidden. Recordings are kept for 30 days. It is configured not to store cookies or other identifiers in your browser, and we don&apos;t use it to identify you.
+          This site uses PostHog to understand how visitors use it: pages viewed, referrer, device and approximate location. It records clicks and other on-page interactions, and it records sessions: a replay of how pages are scrolled and clicked during a visit, with anything typed into form fields hidden. Session recordings are kept for 30 days. Page views and other usage events are kept for 12 months, then deleted in batches. It is configured not to store cookies or other identifiers in your browser, and we don&apos;t use it to identify you.
         </p>
 
         <h2 className={h2}>Where it comes from</h2>
@@ -58,7 +58,6 @@ export default function PrivacyPage() {
           <li><strong className="text-white">From public professional sources:</strong> LinkedIn profiles, company websites, and public activity on LinkedIn posts.</li>
           <li><strong className="text-white">From business-contact data providers:</strong> they supply work contact details for professionals in our sector.</li>
         </ul>
-        <p className={p}>Our first message to you tells you where your details came from.</p>
 
         <h2 className={h2}>Why we use it, and on what basis</h2>
         <ul className={ul}>
@@ -91,6 +90,8 @@ export default function PrivacyPage() {
         <h2 className={h2}>How long we keep it</h2>
         <ul className={ul}>
           <li><strong className="text-white">Contact and correspondence records</strong>, including requests made through this site, are reviewed after at most 24 months without contact, and deleted when no longer needed.</li>
+          <li><strong className="text-white">Client intake answers</strong> are kept for the length of your engagement. After that, your client agreement governs whether they are returned or deleted.</li>
+          <li><strong className="text-white">Website analytics:</strong> session recordings for 30 days; page views and other usage events for 12 months.</li>
           <li><strong className="text-white">If you ask us not to contact you,</strong> we keep a minimal suppression record (your email address and the date) so that we can honour the request.</li>
         </ul>
 
