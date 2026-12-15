@@ -30,8 +30,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} ${merriweather.variable} bg-slate-950 text-slate-300 antialiased selection:bg-white selection:text-slate-900`}>
+    <html lang="en" className={`${inter.variable} ${merriweather.variable} scroll-smooth`}>
+      <body className="bg-slate-950 text-slate-300 antialiased selection:bg-white selection:text-slate-900">
         <CSPostHogProvider>
           <Suspense fallback={null}>
             <PostHogPageView />

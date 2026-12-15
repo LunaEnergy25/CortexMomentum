@@ -33,7 +33,7 @@ import {
   APPLICATION_LINE,
   type Gate,
 } from "@/lib/baaja";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import BaajaShell, { callout, card, h2, h3, link, prose, section } from "@/components/baaja/BaajaShell";
 import Selectors from "@/components/baaja/Selectors";
 import ChangedBadge from "@/components/baaja/ChangedBadge";
@@ -450,9 +450,9 @@ export default function BaajaPage() {
             <BaajaForm />
           </div>
           <p className="mt-6 print:hidden">
-            <a href={BOOKING_URL} data-track="booking" data-track-location="bridge" target="_blank" rel="noopener noreferrer" className={link}>
+            <BookLink from="baaja" data-track="booking" data-track-location="bridge" className={link}>
               Book a call
-            </a>
+            </BookLink>
           </p>
         </section>
 

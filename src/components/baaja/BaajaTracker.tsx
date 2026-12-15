@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { BOOKING_URL } from "@/lib/links";
+import { isBookingHref } from "@/lib/links";
 import { initCtx, printState, quiet, setSel, track } from "@/lib/baajaTrack";
 
 /* Reading-behaviour measurement for the BAAJA pages. One component, event
@@ -67,7 +67,7 @@ export default function BaajaTracker({
         track(d.trackDir === "provisions_to_hub" ? "baaja_provisions_to_hub" : "baaja_hub_to_provisions", { provision_id: open || null });
       }
       const a2 = t.closest<HTMLAnchorElement>("a[href]");
-      if (a2 && kind !== "post-submit-call" && a2.href.startsWith(BOOKING_URL)) {
+      if (a2 && kind !== "post-submit-call" && isBookingHref(a2.href)) {
         track("baaja_booking_click", { location: d.trackLocation || (a2.closest("nav") ? "nav" : "bridge") });
       }
       const gate = t.closest<HTMLElement>('[data-track="gate"]');

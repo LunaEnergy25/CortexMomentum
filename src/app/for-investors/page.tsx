@@ -1,4 +1,4 @@
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
@@ -69,14 +69,12 @@ export default function ForInvestorsPage() {
           </p>
 
           <div className="text-center">
-            <a
-              href={BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <BookLink
+              from="for-investors"
               className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
             >
               Book a call
-            </a>
+            </BookLink>
             <p className="text-slate-400 text-sm mt-4">
               Not at a live deal yet?{" "}
               <a href="/interconnect" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
@@ -109,14 +107,12 @@ export default function ForInvestorsPage() {
           <h2 className="text-3xl md:text-4xl font-serif text-white font-semibold tracking-tight mb-8">
             Read the market before you commit the capital.
           </h2>
-          <a
-            href={BOOKING_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+          <BookLink
+            from="for-investors"
             className="inline-block bg-white text-slate-950 px-10 py-4 font-semibold tracking-wide hover:bg-slate-200 transition-all duration-300 rounded-sm"
           >
             Book a call
-          </a>
+          </BookLink>
           <p className="mt-6">
             <Link href="/case-studies" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4 text-sm">
               See the full engagement record &rarr;

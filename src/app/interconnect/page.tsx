@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { formatAsOf, getQuarterlies, getThreads } from "@/lib/threads";
 import ReadRequestForm from "@/components/ReadRequestForm";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 
 export const metadata: Metadata = {
   title: "The Interconnect | Cortex Momentum",
@@ -83,9 +83,9 @@ export default function InterconnectPage() {
           </div>
           <p className="text-slate-400 text-sm mt-6">
             Rather talk it through?{" "}
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={link}>
+            <BookLink from="interconnect" className={link}>
               Book a call
-            </a>
+            </BookLink>
           </p>
         </div>
       </section>
@@ -111,7 +111,7 @@ export default function InterconnectPage() {
       <section className="max-w-3xl mx-auto px-6 pt-4 pb-16">
         <h2 className={h2}>Where it comes from</h2>
         <p className="text-slate-300 leading-relaxed">
-          The Interconnect is built on our market-listening instrument: a 35,000+ professional audience, with our reads reaching 200,000+ LinkedIn members each quarter, read against continuously refreshed baselines. It reports attention, not demand. Figures are documented and available on request.
+          The Interconnect is built on our market-listening instrument, which reads each signal against continuously refreshed baselines. It reports attention, not demand. Figures are documented and available on request.
         </p>
       </section>
     </main>

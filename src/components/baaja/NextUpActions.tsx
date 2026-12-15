@@ -3,7 +3,7 @@
 import { useState } from "react";
 import posthog from "posthog-js";
 import { CalLink } from "@/components/baaja/Links";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import { readUtm } from "@/lib/utm";
 import { ALERT_ONLY_KEY } from "@/lib/sectors";
 import { CALL_LINE } from "@/lib/baajaShared";
@@ -112,9 +112,9 @@ export default function NextUpActions({
               <p className="text-slate-200 text-sm leading-relaxed">Done. We email you when a date on this page moves for {seatLabel}.</p>
               <p className="text-slate-300 text-sm leading-relaxed">
                 {CALL_LINE}{" "}
-                <a href={BOOKING_URL} data-track="post-submit-call" target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+                <BookLink from="baaja-next-up" data-track="post-submit-call" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
                   Book a call
-                </a>
+                </BookLink>
               </p>
             </div>
           ) : (

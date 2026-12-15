@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import ReadRequestForm from "@/components/ReadRequestForm";
 import { ALERT_ONLY_KEY, SEAT_BRIEFS } from "@/lib/sectors";
-import { BOOKING_URL } from "@/lib/links";
+import { BookLink } from "@/components/CtaLinks";
 import { CALL_LINE } from "@/lib/baajaShared";
 import { ALERT_EVENT, SELECT_EVENT, getSel, lengthBucket, track } from "@/lib/baajaTrack";
 
@@ -84,9 +84,9 @@ export default function BaajaForm() {
             {answer
               ? `You named: ${answer}. A 20 minute call can cover what the buyers on the other side of that gate would say, and what it would change.`
               : CALL_LINE}{" "}
-            <a href={BOOKING_URL} data-track="post-submit-call" target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+            <BookLink from="baaja-post-submit" data-track="post-submit-call" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
               Book a call
-            </a>
+            </BookLink>
           </p>
         ),
       }}
