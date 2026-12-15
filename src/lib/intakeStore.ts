@@ -1,5 +1,5 @@
 import "server-only";
-import { adminFetch } from "@/lib/supabaseAdmin";
+import { intakeFetch } from "@/lib/supabaseAdmin";
 import { TOKEN, type Answers } from "@/lib/intakeSchema";
 
 export interface IntakeSession {
@@ -12,7 +12,7 @@ export interface IntakeSession {
 export async function getSession(token: string): Promise<IntakeSession | null> {
   if (!TOKEN.test(token)) return null;
   const now = encodeURIComponent(new Date().toISOString());
-  const res = await adminFetch(`intake_sessions?token=eq.${token}&expires_at=gt.${now}&select=preseed,answers_by_id,status`);
+  const res = await intakeFetch(`intake_sessions?token=eq.${token}&expires_at=gt.${now}&select=preseed,answers_by_id,status`);
   if (!res.ok) throw new Error(`intake store read failed: ${res.status}`);
   const rows = (await res.json()) as IntakeSession[];
   return rows[0] ?? null;
@@ -22,7 +22,7 @@ export async function getSession(token: string): Promise<IntakeSession | null> {
 export async function saveSession(token: string, answers: Answers, completedAt: string | null): Promise<boolean> {
   const now = new Date().toISOString();
   const filter = `token=eq.${token}&status=neq.completed&expires_at=gt.${encodeURIComponent(now)}`;
-  const res = await adminFetch(`intake_sessions?${filter}&select=status`, {
+  const res = await intakeFetch(`intake_sessions?${filter}&select=status`, {
     method: "PATCH",
     headers: { Prefer: "return=representation" },
     body: JSON.stringify({

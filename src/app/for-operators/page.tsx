@@ -7,7 +7,7 @@ import SprintOffer from "@/app/pricing/SprintOffer";
 export const metadata: Metadata = {
   title: "For Operators — Deal Rescue | Cortex Momentum",
   description:
-    "Enterprise deals stall in committee — not because your engineering failed, but because every committee member evaluates through a different lens of personal risk. We surface the frame and build the assets your champion deploys to win the vote.",
+    "Enterprise deals stall in committee — not because your engineering failed, but because every committee member evaluates through a different lens of personal risk. We map buyer skepticism across those seats, map the arguments each seat rewards, and test your messages before they go out.",
   alternates: { canonical: "/for-operators" },
 };
 
@@ -38,9 +38,9 @@ export default function ForOperatorsPage() {
           <p className="text-lg md:text-xl text-slate-300 leading-relaxed max-w-3xl mb-10">
             The pilot data is clean and your champion is sold &mdash; and the deal still stalls, because
             each person on the buying committee evaluates through a different lens of personal risk, and
-            your champion walks in meeting objections nobody briefed them on. We find which commercial
-            frame earns attention, confirm in interviews what each person actually weighs, then build the assets your champion deploys to win
-            the consensus.{" "}
+            your champion walks in meeting objections nobody briefed them on. We map the skepticism across
+            the seats weighing your deal, map the arguments each seat rewards, and test your outreach and
+            committee framing before it goes out.{" "}
             <Link href="/methodology" className="text-cyan-300 hover:text-cyan-200 transition-colors underline underline-offset-4">
               How the read works &rarr;
             </Link>

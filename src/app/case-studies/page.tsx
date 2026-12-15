@@ -64,13 +64,13 @@ const caseStudiesData: CaseStudy[] = [
     id: 4,
     category: 'Energy & Infrastructure',
     badge: 'RENEWABLE NATURAL GAS',
-    metric: '5 Days',
-    result: 'Board-ready pivot direction in days under a 45-day board clock.',
+    metric: 'In days',
+    result: 'A board-ready pivot direction under a 45-day board clock.',
     content: (
       <div className="space-y-6 text-slate-300 leading-relaxed text-lg">
         <p><strong className="text-white">The Friction:</strong> A renewable natural gas (RNG) company watched its core market implode as prices crashed. Investors imposed a spending freeze, and the board delivered an ultimatum: find a viable new business model in 45 days. The sales team relied on outdated market data, while enterprise procurement blocked deals because the ROI timeline misaligned with buyers&apos; requirements.</p>
-        <p><strong className="text-white">The Architecture:</strong> Against the client&apos;s own quoted ~3-month, six-figure traditional study, Cortex Momentum ran a 5-day first-read sprint, mapping regulatory and compliance drivers across the sector to surface high-potential commercial-signal vectors.</p>
-        <p><strong className="text-white">The Impact:</strong> In 5 days we delivered a board-ready pivot direction, surfacing European Sustainable Aviation Fuel (SAF) regulation as a high-potential commercial-signal vector to validate with buyer interviews. The client re-prioritized an opportunity its board had put on a 45-day clock.</p>
+        <p><strong className="text-white">The Architecture:</strong> Against the client&apos;s own quoted ~3-month, six-figure traditional study, Cortex Momentum ran a first-read sprint, mapping regulatory and compliance drivers across the sector to surface high-potential commercial-signal vectors.</p>
+        <p><strong className="text-white">The Impact:</strong> We delivered a board-ready pivot direction in days, surfacing European Sustainable Aviation Fuel (SAF) regulation as a high-potential commercial-signal vector to validate with buyer interviews. The client re-prioritized an opportunity its board had put on a 45-day clock.</p>
       </div>
     )
   },

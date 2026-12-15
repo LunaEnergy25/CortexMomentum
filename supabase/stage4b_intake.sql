@@ -1,22 +1,10 @@
--- Stage 4B: server-side funnel events and private client intake sessions.
--- RLS is on with no policies and the public roles are revoked: only the
--- service-role key (server side) can read or write these tables.
+-- Stage 4B, file 2 of 2: private client intake sessions.
+-- Run in the NEW DEDICATED INTAKE Supabase project (INTAKE_SUPABASE_URL).
+-- Never run it in the site project: client answers stay isolated from site data.
+-- Safe to re-run. RLS is on with no policies and the public roles are revoked:
+-- only the service-role key (server side) can read or write this table.
 
-create table if not exists public.events (
-  id bigserial primary key,
-  event text not null,
-  source text,
-  source_detail text,
-  utm_source text,
-  utm_medium text,
-  utm_campaign text,
-  "from" text,
-  ts timestamptz not null default now()
-);
-alter table public.events enable row level security;
-revoke all on public.events from anon, authenticated;
-grant select, insert, update, delete on public.events to service_role;
-grant usage, select on sequence public.events_id_seq to service_role;
+create extension if not exists pgcrypto with schema extensions;
 
 create table if not exists public.intake_sessions (
   token text primary key,

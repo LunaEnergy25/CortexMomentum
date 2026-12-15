@@ -111,7 +111,7 @@ export default function InterconnectPage() {
       <section className="max-w-3xl mx-auto px-6 pt-4 pb-16">
         <h2 className={h2}>Where it comes from</h2>
         <p className="text-slate-300 leading-relaxed">
-          The Interconnect is built on our market-listening instrument: a 35,000+ professional audience, with our reads reaching 200,000+ LinkedIn members each quarter, read against continuously refreshed baselines. It reports attention, not demand. Figures are documented and available on request.
+          The Interconnect is built on our market-listening instrument, which reads each signal against continuously refreshed baselines. It reports attention, not demand. Figures are documented and available on request.
         </p>
       </section>
     </main>
